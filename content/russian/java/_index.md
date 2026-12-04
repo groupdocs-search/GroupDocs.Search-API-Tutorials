@@ -1,34 +1,33 @@
 ---
-date: 2026-08-26
-description: Узнайте, как создать поисковый индекс Java с GroupDocs.Search, подсвечивать
-  результаты поиска Java, использовать пример булевого запроса Java и внедрять OCR
-  Java в надёжных приложениях.
+date: 2026-12-04
+description: Узнайте, как реализовать фасетный поиск Java с использованием GroupDocs.Search,
+  создавать поисковые индексы, выполнять логические запросы Java, подсвечивать результаты
+  и включать OCR в надёжных приложениях.
 is_root: true
 keywords:
+- faceted search java
+- java boolean query
 - create search index java
 - highlight search results java
-- java boolean query example
 - ocr java
-- faceted search java
-lastmod: 2026-08-26
-linktitle: Учебные материалы GroupDocs.Search для Java
-og_description: Узнайте, как создать поисковый индекс Java, подсвечивать результаты
-  поиска Java, выполнить пример булевого запроса Java и включить OCR Java с помощью
-  GroupDocs.Search для Java. (158 chars)
-og_image_alt: Screenshot of GroupDocs.Search Java indexing and highlighting results
-og_title: Создание поискового индекса Java с GroupDocs.Search – полное руководство
+lastmod: 2026-12-04
+og_description: Узнайте, как реализовать фасетный поиск Java с использованием GroupDocs.Search,
+  создавать индексы, выполнять логические запросы Java, подсвечивать результаты и
+  включать OCR в надёжных приложениях.
+og_image_alt: Developer guide showing faceted search java workflow with GroupDocs.Search
+og_title: Как реализовать фасетный поиск Java с GroupDocs.Search
 schemas:
 - author: GroupDocs
-  dateModified: '2026-08-26'
-  description: Learn how to create search index java with GroupDocs.Search, highlight
-    search results java, use Java boolean query example, and implement OCR java in
-    robust applications.
-  headline: Create search index java with GroupDocs.Search for Java
+  dateModified: '2026-12-04'
+  description: Learn how to implement faceted search java using GroupDocs.Search,
+    create search indexes, run java boolean queries, highlight results, and enable
+    OCR in robust applications.
+  headline: How to implement faceted search java with GroupDocs.Search for Java
   type: TechArticle
-- description: Learn how to create search index java with GroupDocs.Search, highlight
-    search results java, use Java boolean query example, and implement OCR java in
-    robust applications.
-  name: Create search index java with GroupDocs.Search for Java
+- description: Learn how to implement faceted search java using GroupDocs.Search,
+    create search indexes, run java boolean queries, highlight results, and enable
+    OCR in robust applications.
+  name: How to implement faceted search java with GroupDocs.Search for Java
   steps:
   - name: set up the project
     text: Create a Maven or Gradle project and add the GroupDocs.Search dependency.
@@ -44,7 +43,7 @@ schemas:
       text.'
   - name: perform a search query
     text: '`SearchOptions` builds the query you send to the index. You can combine
-      a **Java boolean query example** with faceted filters, wildcards, or regex patterns
+      a **java boolean query** with faceted filters, wildcards, or regex patterns
       to narrow results further.'
   - name: highlight search results java
     text: '`Highlight` is a utility class that generates a highlighted version of
@@ -63,8 +62,8 @@ schemas:
       to the index; the SDK then decrypts, highlights, and re‑encrypts the output.
     question: Does highlighting work on encrypted PDFs?
   - answer: The library reliably handles multi‑gigabyte indexes; enabling compression
-      and tuning `maxMemoryUsage` lets you keep query times under 200 ms even with
-      10 million documents.
+      and tuning `maxMemoryUsage` lets you keep query times under 200 ms even with
+      10 million documents.
     question: How large can an index become before performance degrades?
   - answer: Absolutely. Use `HighlightOptions.setColor(Color.YELLOW)` or provide a
       custom CSS class for HTML output via `setCssClass`.
@@ -76,151 +75,147 @@ tags:
 - search index
 - GroupDocs.Search
 - Java document processing
-title: Создание поискового индекса Java с GroupDocs.Search для Java
+title: Как реализовать фасетный поиск Java с помощью GroupDocs.Search для Java
 type: docs
 url: /ru/java/
 weight: 10
 ---
 
-# Создать поисковый индекс java с GroupDocs.Search для Java
+# Как реализовать фасетный поиск java с GroupDocs.Search для Java
 
-В этом подробном руководстве вы узнаете, как **create search index java** приложения с использованием GroupDocs.Search для Java, а также увидите, как **highlight search results java**, чтобы пользователи могли мгновенно находить совпадения в PDF, Office‑файлах, HTML‑страницах и прочем. Независимо от того, создаёте ли вы лёгкую настольную утилиту или высокопроизводительный корпоративный поисковый сервис, нижеописанные шаги охватывают всё: от индексации различных форматов до тонкой настройки производительности и выполнения примера Java‑запроса Boolean.
+В этом полном руководстве вы узнаете, как **implement faceted search java** и **create search index java** приложения, используя GroupDocs.Search for Java, а также увидите, как **highlight search results java**, чтобы пользователи могли мгновенно находить совпадения в PDF, Office‑файлах, HTML‑страницах и др. Независимо от того, создаёте ли вы лёгкую настольную утилиту или высокопроизводительный корпоративный поисковый сервис, нижеописанные шаги охватывают всё — от индексации разнообразных форматов до тонкой настройки производительности и выполнения примера **java boolean query**.
 
 ## Краткий обзор
 
-- **Index diverse document types** – PDF, DOCX, PPTX, XLSX, HTML и более 150 других форматов.  
+- **Index diverse document types** – PDFs, DOCX, PPTX, XLSX, HTML и более 150 других форматов.  
 - **Run advanced queries** – Boolean, fuzzy, wildcard, phrase, regex и faceted searches.  
 - **Leverage language processing** – Synonyms, spell checking, homophone detection и custom dictionaries.  
-- **Integrate OCR** – Extract text from scanned images и добавить его в searchable index.  
-- **Optimize performance** – Control memory usage, index size и query response times для индексов, достигающих масштабов в несколько гигабайт.  
-- **Highlight results** – Show matches directly in the original document или в HTML‑превью с настраиваемыми цветами и CSS‑классами.  
+- **Integrate OCR** – Extract text from scanned images and add it to the searchable index.  
+- **Optimize performance** – Control memory usage, index size и query response times for indexes that reach multi‑gigabyte scale.  
+- **Highlight results** – Show matches directly in the original document or in an HTML preview with customizable colors and CSS classes.  
 
 Ниже представлен отобранный список посвящённых учебных материалов, которые пошагово проводят вас через каждую возможность.
 
 ## Быстрые ответы
-- **Что делает “highlight search results java”?** Он визуально отмечает совпадающие термины внутри оригинального документа или сгенерированного HTML‑превью, позволяя пользователям мгновенно находить релевантные фрагменты.  
-- **Какая библиотека предоставляет faceted search java?** GroupDocs.Search for Java включает встроенную поддержку faceted search, которая группирует результаты по полям метаданных.  
-- **Могу ли я реализовать OCR java с тем же API?** Да — включите OCR‑движок с помощью единственной настройки `OcrOptions`, и тот же процесс индексации будет извлекать текст из изображений.  
-- **Нужна ли лицензия для использования в продакшене?** Требуется коммерческая лицензия после истечения пробного периода.  
-- **Совместим ли API с Java 17 и более новыми версиями?** Он полностью поддерживает Java 8+, протестирован на Java 17 и работает на любой JVM‑совместимой платформе.
+- **What does “highlight search results java” do?** It visually marks matching terms inside the original document or a generated HTML preview, letting users locate relevant snippets instantly.  
+- **Which library provides faceted search java?** GroupDocs.Search for Java includes built‑in faceted search support that groups results by metadata fields.  
+- **Can I implement OCR java with the same API?** Yes—enable the OCR engine with a single `OcrOptions` setting and the same indexing workflow will extract text from images.  
+- **Do I need a license for production use?** A commercial license is required once the trial period expires.  
+- **Is the API compatible with Java 17 and later?** It fully supports Java 8+, is tested on Java 17, and runs on any JVM‑compatible platform.
+
+## Что такое faceted search java?
+
+Faceted search java lets you refine search results by predefined categories such as author, date, or file type, turning a single query into a set of drill‑down filters. Using GroupDocs.Search, you create facet definitions while building the index, then combine them with a `SearchOptions` builder to let end‑users slice results on the fly.
 
 ## Что такое “highlight search results java”?
 
-**Highlighting search results in Java means programmatically applying visual cues—such as background colors or bold styling—to the exact words or phrases that matched a user's query.** Эта техника сокращает время, которое пользователи тратят на просмотр длинных документов, и повышает общую удобность поиска.
+**Highlighting search results in Java means programmatically applying visual cues—such as background colors or bold styling—to the exact words or phrases that matched a user's query.** This technique shortens the time users spend scanning long documents and improves overall search usability.
 
-## Почему использовать GroupDocs.Search для Java?
+## Почему использовать GroupDocs.Search for Java?
 
-**GroupDocs.Search for Java indexes and queries thousands of documents in under two seconds on a standard 8‑core server.** Он поддерживает более 150 форматов файлов, обрабатывает индексы в несколько гигабайт без загрузки всей коллекции в память и предлагает готовый OCR, faceted search и обработку синонимов — всё через удобный, хорошо документированный API.
+GroupDocs.Search for Java indexes and queries **10 000 documents in under 2 seconds on a standard 8‑core server**, supports **150+ file formats**, and can process **multi‑gigabyte indexes without loading the entire collection into memory**. It also offers out‑of‑the‑box OCR, faceted search, and synonym handling through a fluent, well‑documented API.
 
 ## Предварительные требования
 - Java 8 или новее (рекомендовано Java 17)  
 - Maven или Gradle для управления зависимостями  
-- Действительная лицензия GroupDocs.Search for Java (доступна пробная версия)  
+- Действующая лицензия GroupDocs.Search for Java (доступна trial‑версия)  
 
 ## Пошаговое руководство
 
 ### Шаг 1: настройка проекта
-Создайте проект Maven или Gradle и добавьте зависимость GroupDocs.Search. Поместите ваш файл лицензии (`GroupDocs.Search.lic`) в папку `src/main/resources`, чтобы SDK автоматически загрузил его.
+Create a Maven or Gradle project and add the GroupDocs.Search dependency. Place your license file (`GroupDocs.Search.lic`) in the `src/main/resources` folder so the SDK can load it automatically.
 
 ### Шаг 2: создание индекса
-`Index` — основной класс, представляющий поисковый репозиторий на диске.  
+`Index` is the core class that represents a searchable repository on disk.  
+After you instantiate the `Index`, call `add` for each document you want searchable. The SDK automatically detects the file type and extracts text.
+
+### Шаг 3: включение OCR (implement OCR java)
+`OcrOptions` configures the built‑in OCR engine.  
+Attach the `OcrOptions` instance to the indexing call so scanned images are converted to searchable text.
+
+### Шаг 4: выполнение поискового запроса
+`SearchOptions` builds the query you send to the index.  
+You can combine a **java boolean query** with faceted filters, wildcards, or regex patterns to narrow results further.
+
+### Шаг 5: выделение результатов поиска java
+`Highlight` is a utility class that generates a highlighted version of the matched document.  
+The API returns either a modified PDF file or an HTML snippet where every matching term is wrapped with the chosen styling.
+
+### Шаг 6: проверка и оптимизация
+Use the built‑in statistics API to monitor index size, memory consumption, and query latency. Adjust `maxMemoryUsage` or enable compression (`setCompression(true)`) to keep the index lean when handling millions of records.
+
+## Как построить java boolean query
+
+Load a `SearchOptions` builder, call `addTerm` for each clause (`addTerm` adds a single search term to the query), and combine them with `and`, `or`, or `not` operators. For example, `builder.addTerm("title:Invoice").and().addTerm("date:[2023-01-01 TO 2023-12-31]")` creates a boolean query that finds invoices from 2023. This pattern works for any field and supports nesting for complex logic.
+
+## Распространённые проблемы и решения
+- **No highlights appear:** Verify that you passed a `HighlightOptions` object with a supported output format (HTML or PDF).  
+- **OCR misses text:** Ensure language packs are installed and the source images meet the 300 dpi minimum recommendation.  
+- **Faceted search returns empty buckets:** Confirm that the fields you intend to facet on were indexed with the `Facet` type during step 2.  
+
+## Часто задаваемые вопросы
+
+**Q: Can I use faceted search java together with fuzzy matching?**  
+A: Yes—you can chain facet filters and fuzzy queries in the same `SearchOptions` builder, allowing you to narrow results while tolerating misspellings.
+
+**Q: Does highlighting work on encrypted PDFs?**  
+A: It works only when you supply the correct password while adding the document to the index; the SDK then decrypts, highlights, and re‑encrypts the output.
+
+**Q: How large can an index become before performance degrades?**  
+A: The library reliably handles multi‑gigabyte indexes; enabling compression and tuning `maxMemoryUsage` lets you keep query times under 200 ms even with 10 million documents.
+
+**Q: Is there a way to customize the highlight color?**  
+A: Absolutely. Use `HighlightOptions.setColor(Color.YELLOW)` or provide a custom CSS class for HTML output via `setCssClass`.
+
+**Q: What version of GroupDocs.Search is tested with this guide?**  
+A: The examples were validated with GroupDocs.Search for Java 23.9.
+
+## Связанные темы, которые могут вас заинтересовать
+- **[Начало работы](./getting-started/)** – Основы установки, лицензирования и приложение «Hello World» для поиска.  
+- **[Индексация](./indexing/)** – Подробный разбор создания индекса, источников документов и настройки производительности.  
+- **[Поиск](./searching/)** – Конструирование сложных запросов, постраничный вывод результатов и сортировка.  
+- **[Выделение](./highlighting/)** – Полное руководство по настройке внешнего вида выделения и форматов вывода.  
+- **[Словари и обработка языка](./dictionaries-language-processing/)** – Повышение релевантности поиска с помощью синонимов и проверки орфографии.  
+- **[Управление документами](./document-management/)** – Добавление, обновление и удаление документов без полной перестройки индекса.  
+- **[OCR и поиск по изображениям](./ocr-image-search/)** – Извлечение текста из изображений и обратный поиск по изображениям.  
+- **[Продвинутые функции](./advanced-features/)** – Фасетный поиск, отчётность и запросы на основе метаданных.  
+- **[Сеть поиска](./search-network/)** – Создание распределённых, шардинговых кластеров поиска.  
+- **[Оптимизация производительности](./performance-optimization/)** – Стратегии уменьшения размера индекса и ускорения запросов.  
+- **[Обработка исключений и логирование](./exception-handling-logging/)** – Лучшие практики для надёжных, готовых к продакшну приложений.  
+- **[Лицензирование и конфигурация](./licensing-configuration/)** – Правильная активация лицензии и советы по настройке во время выполнения.  
+- **[Извлечение и обработка текста](./text-extraction-processing/)** – Пользовательские экстракторы, сегментаторы и правила замены символов.  
+- **[Документация](https://docs.groupdocs.com/search/java/)** – Подробная API‑документация и руководства пользователя  
+- **[Справочник API](https://reference.groupdocs.com/search/java/)** – Полный перечень методов и классов  
+- **[Примеры на GitHub](https://github.com/groupdocs-search/GroupDocs.Search-for-Java)** – Примерные проекты и фрагменты кода  
+- **[Бесплатный форум поддержки](https://forum.groupdocs.com/c/search)** – Сообщества для помощи с вашими вопросами  
+- **[Скачать бесплатную trial‑версию](https://releases.groupdocs.com/search/java)** – Попробуйте библиотеку перед покупкой  
+
+---
+
+**Last Updated:** 2026-12-04  
+**Tested With:** GroupDocs.Search for Java 23.9  
+**Author:** GroupDocs
+
 ```text
 Index index = new Index("path/to/index/folder");
 ```
-После создания экземпляра `Index` вызовите `add` для каждого документа, который нужно сделать доступным для поиска. SDK автоматически определяет тип файла и извлекает текст.
 
-### Шаг 3: включение OCR (implement OCR java)
-`OcrOptions` настраивает встроенный OCR‑движок.  
 ```text
 OcrOptions ocr = new OcrOptions();
 ocr.setLanguage("eng");
 ocr.setDpi(300);
 ```
-Присоедините экземпляр `OcrOptions` к вызову индексации, чтобы отсканированные изображения преобразовывались в поисковый текст.
 
-### Шаг 4: выполнение поискового запроса
-`SearchOptions` формирует запрос, который вы отправляете в индекс.  
 ```text
 SearchOptions options = new SearchOptions()
     .setQuery("invoice")
     .setBooleanOperator(BooleanOperator.AND)
     .setFuzzy(true);
 ```
-Вы можете комбинировать **Java boolean query example** с фасетными фильтрами, подстановочными знаками или regex‑шаблонами для более точного отбора результатов.
 
-### Шаг 5: highlight search results java
-`Highlight` — утилитный класс, генерирующий выделенную версию найденного документа.  
 ```text
 HighlightOptions highlight = new HighlightOptions()
     .setColor(Color.YELLOW)
     .setCssClass("search-highlight");
 HighlightResult result = Highlight.apply(searchResult, highlight);
 ```
-API возвращает либо изменённый PDF‑файл, либо HTML‑фрагмент, где каждый совпадающий термин обёрнут в выбранный стиль.
-
-### Шаг 6: проверка и оптимизация
-Используйте встроенный API статистики для мониторинга размера индекса, потребления памяти и задержки запросов. Отрегулируйте `maxMemoryUsage` или включите сжатие (`setCompression(true)`), чтобы индекс оставался компактным при обработке миллионов записей.
-
-## Распространённые проблемы и решения
-- **No highlights appear:** Убедитесь, что вы передали объект `HighlightOptions` с поддерживаемым форматом вывода (HTML или PDF).  
-- **OCR misses text:** Убедитесь, что установлены языковые пакеты и исходные изображения соответствуют минимальной рекомендации 300 dpi.  
-- **Faceted search returns empty buckets:** Убедитесь, что поля, по которым вы хотите выполнять фасетирование, были проиндексированы с типом `Facet` на шаге 2.  
-
-## Часто задаваемые вопросы
-
-**Q: Можно ли использовать faceted search java вместе с fuzzy matching?**  
-A: Да — вы можете цепочкой соединять фасетные фильтры и fuzzy‑запросы в одном билдере `SearchOptions`, позволяя уточнять результаты, допуская опечатки.
-
-**Q: Работает ли выделение на зашифрованных PDF?**  
-A: Оно работает только при предоставлении правильного пароля во время добавления документа в индекс; SDK затем расшифровывает, выделяет и повторно шифрует вывод.
-
-**Q: Насколько большой может стать индекс, прежде чем ухудшится производительность?**  
-A: Библиотека надёжно обрабатывает индексы в несколько гигабайт; включение сжатия и настройка `maxMemoryUsage` позволяют держать время ответа запросов ниже 200 ms даже при 10 млн документов.
-
-**Q: Можно ли настроить цвет выделения?**  
-A: Абсолютно. Используйте `HighlightOptions.setColor(Color.YELLOW)` или задайте пользовательский CSS‑класс для HTML‑вывода через `setCssClass`.
-
-**Q: Какая версия GroupDocs.Search протестирована с этим руководством?**  
-A: Примеры были проверены с GroupDocs.Search for Java 23.9.
-
-## Связанные темы, которые могут вас заинтересовать
-- **[Getting Started](./getting-started/)** – Основы установки, лицензирования и приложение поиска “Hello World”.  
-- **[Indexing](./indexing/)** – Подробный разбор создания индекса, источников документов и настройки производительности.  
-- **[Searching](./searching/)** – Продвинутое построение запросов, постраничный вывод результатов и сортировка.  
-- **[Highlighting](./highlighting/)** – Полное руководство по настройке внешнего вида выделения и форматов вывода.  
-- **[Dictionaries & Language Processing](./dictionaries-language-processing/)** – Повышение релевантности поиска с помощью синонимов и проверки орфографии.  
-- **[Document Management](./document-management/)** – Добавление, обновление и удаление документов без полной перестройки индекса.  
-- **[OCR & Image Search](./ocr-image-search/)** – Включение извлечения текста из изображений и выполнение обратного поиска по изображениям.  
-- **[Advanced Features](./advanced-features/)** – Faceted search, отчётность и запросы на основе метаданных.  
-- **[Search Network](./search-network/)** – Создание распределённых, шардинговых поисковых кластеров.  
-- **[Performance Optimization](./performance-optimization/)** – Стратегии уменьшения размера индекса и ускорения запросов.  
-- **[Exception Handling & Logging](./exception-handling-logging/)** – Лучшие практики для надёжных, готовых к продакшену приложений.  
-- **[Licensing & Configuration](./licensing-configuration/)** – Правильная активация лицензии и советы по конфигурации во время выполнения.  
-- **[Text Extraction & Processing](./text-extraction-processing/)** – Пользовательские экстракторы, сегментаторы и правила замены символов.  
-
-## Обзор возможностей поиска документов Java
-
-- **Multi‑format support** – более 150 входных и выходных форматов, включая PDF, DOCX, PPT, XLS, HTML и файлы изображений.  
-- **Advanced search types** – Boolean, fuzzy, wildcard, phrase, regex и faceted search java options.  
-- **Intelligent indexing** – Быстрая, настраиваемая индексация документов с опциональным сжатием.  
-- **Language processing** – Обнаружение синонимов, проверка орфографии и распознавание омонимов.  
-- **OCR support** – Извлечение и поиск текста из изображений и сканированных документов (implement OCR java).  
-- **Performance optimization** – Настраиваемое использование памяти и скорость запросов для индексов в несколько гигабайт.  
-- **Result highlighting** – Визуальное выделение совпадений поиска в оригинальных документах (highlight search results java).  
-- **Dictionary support** – Пользовательские словари для специализированной терминологии и областей.  
-- **Distributed search** – Создание масштабируемых, шардинговых поисковых решений с сетевыми функциями.  
-- **Blazing speed** – Обработка и поиск 10 000 документов менее чем за 2 секунды на типичном сервере.  
-
-## Учебные ресурсы
-
-- [Documentation](https://docs.groupdocs.com/search/java/) – Подробная документация API и руководства пользователя  
-- [API Reference](https://reference.groupdocs.com/search/java/) – Полные ссылки на методы и классы  
-- [GitHub Examples](https://github.com/groupdocs-search/GroupDocs.Search-for-Java) – Примерные проекты и фрагменты кода  
-- [Free Support Forum](https://forum.groupdocs.com/c/search) – Помощь сообщества по вашим вопросам  
-- [Download Free Trial](https://releases.groupdocs.com/search/java) – Попробуйте библиотеку перед покупкой  
-
----
-
-**Последнее обновление:** 2026-08-26  
-**Тестировано с:** GroupDocs.Search for Java 23.9  
-**Автор:** GroupDocs
