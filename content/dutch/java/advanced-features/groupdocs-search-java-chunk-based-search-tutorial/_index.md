@@ -1,31 +1,33 @@
 ---
-date: '2026-10-02'
-description: Leer hoe u een tijdelijke licentie kunt gebruiken om documenten toe te
-  voegen aan de index met chunk‑based search in Java, waardoor de zoekprestaties worden
-  verhoogd terwijl het geheugengebruik wordt gecontroleerd.
+date: '2026-12-17'
+description: Leer hoe u het geheugenverbruik kunt verminderen en de zoekprestaties
+  in Java kunt verbeteren door een tijdelijke licentie te gebruiken met de chunk‑gebaseerde
+  indexering van GroupDocs.Search.
+images:
+- /java/advanced-features/groupdocs-search-java-chunk-based-search-tutorial/og-image.png
 keywords:
-- use temporary license
-- add documents to index
-- increase search performance
-lastmod: '2026-10-02'
-og_description: Gebruik een tijdelijke licentie om documenten toe te voegen aan de
-  index met chunk‑based search in Java, waardoor de zoek snelheid wordt verbeterd
-  en het geheugengebruik wordt verminderd.
-og_image_alt: Guide to using a temporary license for chunk‑based document indexing
-  in Java with GroupDocs.Search
-og_title: Gebruik een tijdelijke licentie voor chunk‑based indexing in Java
+- reduce memory usage
+- boost search performance
+- temporary license
+- chunk based search
+- Java indexing
+lastmod: '2026-12-17'
+og_description: Leer hoe u het geheugenverbruik kunt verminderen en de zoekprestaties
+  in Java kunt verbeteren door een tijdelijke licentie te gebruiken met de chunk‑gebaseerde
+  indexering van GroupDocs.Search.
+og_image_alt: 'Developer guide: Reduce memory usage with chunk‑based indexing in Java
+  using GroupDocs.Search'
+og_title: Verminder het geheugenverbruik met chunk‑gebaseerde indexering in Java
 schemas:
 - author: GroupDocs
-  dateModified: '2026-10-02'
-  description: Learn how to use a temporary license to add documents to index with
-    chunk‑based search in Java, boosting search performance while controlling memory
-    usage.
-  headline: Use a temporary license for chunk‑based indexing in Java
+  dateModified: '2026-12-17'
+  description: Learn how to reduce memory usage and boost search performance in Java
+    by using a temporary license with GroupDocs.Search’s chunk‑based indexing.
+  headline: Reduce memory usage with chunk‑based indexing in Java
   type: TechArticle
-- description: Learn how to use a temporary license to add documents to index with
-    chunk‑based search in Java, boosting search performance while controlling memory
-    usage.
-  name: Use a temporary license for chunk‑based indexing in Java
+- description: Learn how to reduce memory usage and boost search performance in Java
+    by using a temporary license with GroupDocs.Search’s chunk‑based indexing.
+  name: Reduce memory usage with chunk‑based indexing in Java
   steps:
   - name: '**Legal teams** need to locate specific clauses across thousands of contracts.'
     text: '**Legal teams** need to locate specific clauses across thousands of contracts.'
@@ -62,34 +64,34 @@ tags:
 - GroupDocs.Search
 - Java indexing
 - document search
-title: Gebruik een tijdelijke licentie voor chunk‑based indexing in Java
+title: Verminder het geheugenverbruik met chunk‑gebaseerde indexering in Java
 type: docs
 url: /nl/java/advanced-features/groupdocs-search-java-chunk-based-search-tutorial/
 weight: 1
 ---
 
-# Gebruik een tijdelijke licentie voor chunk‑gebaseerde indexering in Java
+# Verminder het geheugenverbruik met chunk‑gebaseerde indexering in Java
 
-In deze tutorial **gebruik je een tijdelijke licentie** om documenten toe te voegen aan de index met de chunk‑gebaseerde zoekfunctie van GroupDocs.Search. De aanpak stelt je in staat enorme documentcollecties—juridische contracten, supporttickets, onderzoekspapers—te verwerken, terwijl je **java search index memory** gebruik laag houdt en **search performance** drastisch verhoogt. Je ziet hoe je de indexmap instelt, meerdere documentbronnen toevoert, chunk‑zoeken inschakelt en zowel de eerste als de daaropvolgende chunk‑query's uitvoert.
+In deze tutorial **gebruik je een tijdelijke licentie** om documenten toe te voegen aan een index met de chunk‑gebaseerde zoekfunctie van GroupDocs.Search. De aanpak stelt je in staat enorme documentcollecties—juridische contracten, supporttickets, onderzoekspapers—te verwerken terwijl **het geheugenverbruik wordt verminderd** en **de zoekprestaties aanzienlijk worden verhoogd**. Je ziet hoe je de indexmap instelt, meerdere documentbronnen toevoegt, chunk‑zoeken inschakelt en zowel de eerste als de daaropvolgende chunk‑query's uitvoert.
 
 ## Snelle antwoorden
-- **Wat is de eerste stap?** Maak een zoekindexmap aan.  
-- **Hoe voeg ik veel bestanden toe?** Gebruik `index.add()` voor elke documentmap.  
+- **Wat is de eerste stap?** Create a search index folder.  
+- **Hoe kan ik veel bestanden opnemen?** Use `index.add()` for each document folder.  
 - **Welke optie schakelt chunk‑search in?** `options.setChunkSearch(true)`.  
-- **Kan ik blijven zoeken na de eerste chunk?** Ja, roep `index.searchNext()` aan met het token.  
-- **Heb ik een licentie nodig?** Een gratis proefversie of tijdelijke licentie werkt voor ontwikkeling; een volledige licentie is vereist voor productie.  
+- **Kan ik blijven zoeken na de eerste chunk?** Yes, call `index.searchNext()` with the token.  
+- **Heb ik een licentie nodig?** A free trial or temporary license works for development; a full license is required for production.  
 
 ## Wat je zult leren
 - Hoe je een zoekindex maakt in een opgegeven map.  
-- Stappen om **documenten aan de index toe te voegen** vanuit meerdere locaties.  
+- Stappen om **documenten aan de index toe te voegen** vanaf meerdere locaties.  
 - Zoekopties configureren om chunk‑gebaseerd zoeken in te schakelen.  
-- Initieel en daaropvolgend chunk‑gebaseerd zoeken uitvoeren.  
-- Praktijkvoorbeelden waarbij chunk‑gebaseerd document zoeken uitblinkt.  
+- Initiële en daaropvolgende chunk‑gebaseerde zoekopdrachten uitvoeren.  
+- Praktijkvoorbeelden waarin chunk‑gebaseerd document zoeken uitblinkt.  
 
 ## Vereisten
 Om deze gids te volgen, zorg dat je het volgende hebt:
 
-- **Vereiste bibliotheken**: GroupDocs.Search voor Java 25.4 of later.  
+- **Vereiste bibliotheken**: GroupDocs.Search for Java 25.4 or later.  
 - **Omgevingsconfiguratie**: Een compatibele Java Development Kit (JDK) geïnstalleerd.  
 - **Kennisvereisten**: Basis Java-programmeren en bekendheid met Maven.  
 
@@ -114,22 +116,23 @@ Om te beginnen, integreer GroupDocs.Search in je project met Maven:
 </dependencies>
 ```
 
-Download anders de nieuwste versie van [GroupDocs.Search for Java releases](https://releases.groupdocs.com/search/java/).
+Alternatief kun je de nieuwste versie downloaden van [GroupDocs.Search for Java releases](https://releases.groupdocs.com/search/java/).
 
-### Licentie verkrijgen
-Om GroupDocs.Search uit te proberen:
+### Licentie‑verwerving
+- **Free trial** – test kernfuncties zonder verplichting.  
+- **Temporary license** – uitgebreide toegang voor ontwikkeling.  
+- **Purchase** – volledige licentie voor productiegebruik.  
 
-- **Gratis proefversie** – test kernfuncties zonder verplichting.  
-- **Tijdelijke licentie** – uitgebreide toegang voor ontwikkeling.  
-- **Aankoop** – volledige licentie voor productiegebruik.  
+## Hoe vermindert chunk‑gebaseerd zoeken het geheugenverbruik?
+Chunk‑gebaseerd zoeken verwerkt elk document als een reeks onafhankelijke fragmenten (meestal alinea's). Door alleen de relevante fragmenten in het geheugen te laden, vermijdt de engine het lezen van het volledige bestand, waardoor het piek‑heap‑verbruik met tot 80 % wordt verminderd bij grote PDF's. Dit ontwerp **vermindert het geheugenverbruik** direct terwijl de query‑latentie laag blijft.
 
 ## Hoe documenten aan de index toevoegen?
-**Direct answer:** Roep `index.add()` aan voor elke map die bestanden bevat die je doorzoekbaar wilt maken; de methode scant de map recursief en voegt elk ondersteund document toe aan de index in één enkele bewerking. Dit elimineert de noodzaak voor handmatige bestand‑voor‑bestand verwerking en versnelt bulk‑inname.
+**Direct antwoord:** Roep `index.add()` aan voor elke map die bestanden bevat die je doorzoekbaar wilt maken; de methode scant de map recursief en voegt elk ondersteund document in één bewerking toe aan de index. Dit elimineert de noodzaak voor handmatige bestand‑voor‑bestand verwerking en versnelt bulk‑inname.
 
 `SearchIndex` is de centrale klasse die de doorzoekbare collectie op schijf vertegenwoordigt. Nadat je deze hebt geïnstantieerd, verlopen alle index‑ en query‑operaties via dit object.
 
-### 1. Een index maken
-**Direct answer:** Instantieer een `SearchIndex` object met het pad waar de indexbestanden moeten worden opgeslagen, roep vervolgens `index.create()` aan om de opslagstructuur te initialiseren. De aanroep maakt de benodigde mappen en metadata‑bestanden bij eerste gebruik.
+### 1. een index maken
+**Direct antwoord:** Instantieer een `SearchIndex`‑object met het pad waar de indexbestanden moeten worden opgeslagen, roep vervolgens `index.create()` aan om de opslagstructuur te initialiseren. De aanroep maakt de benodigde mappen en metadata‑bestanden bij eerste gebruik.
 
 ```java
 import com.groupdocs.search.*;
@@ -143,10 +146,10 @@ public class CreateIndex {
 }
 ```
 
-### 2. Documenten aan de index toevoegen
-**Direct answer:** Gebruik de `index.add()` methode en geef het absolute pad van elke bronmap door; de API detecteert automatisch ondersteunde formaten (PDF, DOCX, XLSX, enz.) en extraheert doorzoekbare tekst naar de index.
+### 2. documenten aan de index toevoegen
+**Direct antwoord:** Gebruik de `index.add()`‑methode en geef het absolute pad van elke bronmap door; de API detecteert automatisch ondersteunde formaten (PDF, DOCX, XLSX, enz.) en extraheert doorzoekbare tekst naar de index.
 
-`SearchOptions` is een configuratie‑object waarmee je fijn kunt afstemmen hoe documenten worden verwerkt tijdens indexeren en zoeken. Je zult het later gebruiken om chunk‑gebaseerde queries in te schakelen.
+`SearchOptions` is een configuratie‑object waarmee je fijn kunt afstemmen hoe documenten worden verwerkt tijdens indexeren en zoeken. Je zult het later gebruiken om chunk‑gebaseerde query's in te schakelen.
 
 ```java
 String indexFolder = "YOUR_DOCUMENT_DIRECTORY\\output\\AdvancedUsage\\Searching\\SearchByChunks";
@@ -156,10 +159,10 @@ String indexFolder = "YOUR_DOCUMENT_DIRECTORY\\output\\AdvancedUsage\\Searching\
 Index index = new Index(indexFolder);
 ```
 
-### 3. Zoekopties configureren voor chunk‑search
-**Direct answer:** Stel `options.setChunkSearch(true)` in op een `SearchOptions`‑instantie vóór het uitvoeren van een query; dit vertelt de engine elk document op te splitsen in logische chunks (meestal alinea's) en overeenkomsten per chunk terug te geven in plaats van per heel bestand.
+### 3. zoekopties configureren voor chunk‑search
+**Direct antwoord:** Stel `options.setChunkSearch(true)` in op een `SearchOptions`‑instantie voordat je een query uitvoert; dit instrueert de engine om elk document op te splitsen in logische chunks (meestal alinea's) en overeenkomsten per chunk terug te geven in plaats van per heel bestand.
 
-`SearchResult` bevat de gevonden chunks, hun posities en relevantiescores. Wanneer chunk‑search is ingeschakeld, correspondeert elk `SearchResult` met één fragment van het oorspronkelijke document.
+`SearchResult` bevat de gevonden chunks, hun posities en relevantiescores. Wanneer chunk‑search is ingeschakeld, correspondeert elke `SearchResult` met een enkel fragment van het oorspronkelijke document.
 
 ```java
 String documentsFolder1 = "YOUR_DOCUMENT_DIRECTORY";
@@ -173,8 +176,8 @@ index.add(documentsFolder2);
 index.add(documentsFolder3);
 ```
 
-### 4. Initiële chunk‑gebaseerde zoekopdracht uitvoeren
-**Direct answer:** Voer `index.search("your query", options)` uit; de aanroep retourneert een `SearchResult`‑collectie voor de eerste set overeenkomende chunks en een token dat de zoekstatus voor voortzetting weergeeft.
+### 4. initiële chunk‑gebaseerde zoekopdracht uitvoeren
+**Direct antwoord:** Voer `index.search("your query", options)` uit; de aanroep retourneert een `SearchResult`‑collectie voor de eerste set overeenkomende chunks en een token dat de zoekstatus voor voortzetting vertegenwoordigt.
 
 Het geretourneerde token is essentieel om door grote resultaatsverzamelingen te pagineren zonder de volledige query opnieuw uit te voeren.
 
@@ -186,8 +189,8 @@ SearchOptions options = new SearchOptions();
 options.setChunkSearch(true);
 ```
 
-### 5. Chunk‑gebaseerd zoeken voortzetten
-**Direct answer:** Geef het token dat is geretourneerd door de vorige aanroep door aan `index.searchNext(token, options)`; herhaal tot de methode `null` retourneert, wat aangeeft dat alle overeenkomende chunks zijn opgehaald.
+### 5. voortzetten van chunk‑gebaseerd zoeken
+**Direct antwoord:** Geef het token dat door de vorige aanroep is geretourneerd door aan `index.searchNext(token, options)`; herhaal tot de methode `null` retourneert, wat aangeeft dat alle overeenkomende chunks zijn opgehaald.
 
 Deze incrementele aanpak houdt het geheugenverbruik laag omdat alleen de huidige chunk‑batch in het geheugen aanwezig is.
 
@@ -200,54 +203,52 @@ SearchResult result = index.search(query, options);
 ```
 
 ## Waarom chunk‑gebaseerd zoeken gebruiken?
-Chunk‑gebaseerd zoeken splitst enorme documentcollecties op in beheersbare stukken, waardoor de geheugenbelasting wordt verminderd en de responstijden worden versneld. Door te indexeren op alinea‑ of sectieniveau kan de engine alleen de relevante fragmenten ophalen, wat het CPU‑gebruik verlaagt en de latentie voor eindgebruikers verbetert. Het is vooral voordelig wanneer:
+Chunk‑gebaseerd zoeken splitst enorme documentcollecties op in beheersbare stukken, waardoor de geheugenbelasting wordt verminderd en de responstijden worden versneld. Door te indexeren op alinea‑ of sectieniveau kan de engine alleen de relevante fragmenten ophalen, wat het CPU‑gebruik verlaagt en de latentie voor eindgebruikers verbetert. Het is vooral nuttig wanneer:
 
 1. **Juridische teams** moeten specifieke clausules vinden in duizenden contracten.  
-2. **Klantenondersteuningsportalen** moeten direct relevante kennisbankartikelen tonen.  
+2. **Klantenondersteuningsportalen** moeten direct relevante kennisbank‑artikelen tonen.  
 3. **Onderzoekers** doorzoeken uitgebreide datasets zonder volledige bestanden in het geheugen te laden.  
 
 Gekwantificeerde bewering: GroupDocs.Search kan **PDF's van meer dan 500 pagina's** verwerken in minder dan **2 seconden per chunk** op een standaard 8‑core server, terwijl de piek‑heap onder **200 MB** blijft.
 
 ## Hoe deze aanpak de zoekprestaties verhoogt
-**Direct answer:** Door kleinere chunks te zoeken in plaats van volledige bestanden, kan de engine irrelevante secties vroeg overslaan, CPU‑cycli verminderen en alleen de actieve chunk in het geheugen houden, wat direct het **java search index memory** verbruik verlaagt en snellere responstijden oplevert. Deze gerichte aanpak maakt ook effectievere caching en parallelle verwerking mogelijk, waardoor meerdere cores verschillende chunks gelijktijdig kunnen verwerken, wat de doorvoer op multi‑core servers verder verbetert.
+**Direct antwoord:** Door kleinere chunks te zoeken in plaats van volledige bestanden, kan de engine irrelevante secties vroeg overslaan, CPU-cycli verminderen en alleen de actieve chunk in het geheugen houden, wat direct het **java search index memory** verbruik verlaagt en snellere responstijden oplevert. Deze gerichte aanpak maakt ook effectievere caching en parallelle verwerking mogelijk, waardoor meerdere cores verschillende chunks gelijktijdig kunnen verwerken, wat de doorvoer op multi‑core servers verder verbetert.
 
-Extra voordelen omvatten:
-
-- Parallelle chunk‑verwerking over meerdere cores.
-- Vroegtijdige beëindiging wanneer een hoge‑relevantie match wordt gevonden.
+Additional benefits include:
+- Parallelle chunk‑verwerking over meerdere cores.  
+- Vroegtijdige beëindiging wanneer een hoge‑relevantie‑match wordt gevonden.  
 
 ## Beheren van java search index memory
-**Direct answer:** Reserveer voldoende JVM‑heap (bijv. `-Xmx2g` of hoger) op basis van de verwachte indexgrootte, voer `index.optimize()` uit na bulk‑toevoegingen om de indexstructuur te comprimeren, en monitor GC‑pauzes met VisualVM om pieken in latentie te voorkomen.
+**Direct antwoord:** Reserveer voldoende JVM-heap (bijv. `-Xmx2g` of hoger) op basis van de verwachte indexgrootte, voer `index.optimize()` uit na bulk‑toevoegingen om de indexstructuur te comprimeren, en monitor GC‑pauzes met VisualVM om pieken in latentie te voorkomen.
 
-Verdere afstemtips:
+Further tuning tips:
+- Gebruik `index.flush()` na grote batches om tussentijdse gegevens naar schijf te schrijven.  
+- Schakel `options.setMemoryLimit(256)` in om het geheugenverbruik per zoekopdracht te beperken.  
 
-- Gebruik `index.flush()` na grote batches om tussentijdse gegevens naar schijf te schrijven.
-- Schakel `options.setMemoryLimit(256)` in om het geheugenverbruik per zoekopdracht te beperken.
-
-## Prestatieoverwegingen
+## Prestatie‑overwegingen
 - **Geheugenbeheer** – Reserveer voldoende heap‑ruimte (`-Xmx`) voor grote indexen.  
-- **Resource monitoring** – Houd het CPU‑gebruik in de gaten tijdens indexering en zoekoperaties.  
+- **Resource‑monitoring** – Houd het CPU‑gebruik in de gaten tijdens index‑ en zoekoperaties.  
 - **Indexonderhoud** – Bouw de index periodiek opnieuw op of maak deze schoon om verouderde gegevens te verwijderen.  
 
 ## Veelvoorkomende valkuilen & probleemoplossing
 | Probleem | Waarom het gebeurt | Oplossing |
 |----------|--------------------|-----------|
-| `OutOfMemoryError` tijdens indexering | Heap‑grootte te laag | Verhoog JVM‑heap (`-Xmx2g` of hoger) |
-| Geen resultaten teruggegeven | Chunk‑token niet verwerkt | Zorg ervoor dat de `while`‑lus loopt tot `getNextChunkSearchToken()` `null` is |
-| Trage zoekprestaties | Index niet geoptimaliseerd | Voer `index.optimize()` uit na bulk‑toevoegingen |
+| `OutOfMemoryError` during indexing | Heap size too low | Increase JVM heap (`-Xmx2g` or higher) |
+| No results returned | Chunk token not processed | Ensure the `while` loop runs until `getNextChunkSearchToken()` is `null` |
+| Slow search performance | Index not optimized | Run `index.optimize()` after bulk additions |
 
 ## Veelgestelde vragen
 
 **Q: Wat is chunk‑gebaseerd zoeken?**  
-A: Chunk‑gebaseerd zoeken verdeelt de dataset in kleinere stukken, waardoor efficiënte queries over grote hoeveelheden data mogelijk zijn zonder volledige documenten in het geheugen te laden.
+A: Chunk‑gebaseerd zoeken verdeelt de dataset in kleinere stukken, waardoor efficiënte query's over grote hoeveelheden data mogelijk zijn zonder volledige documenten in het geheugen te laden.
 
 **Q: Hoe werk ik mijn index bij met nieuwe bestanden?**  
 A: Roep simpelweg `index.add()` aan met het pad naar de nieuwe documenten; de index zal ze automatisch opnemen.
 
-**Q: Kan GroupDocs.Search verschillende bestandsformaten verwerken?**  
+**Q: Kan GroupDocs.Search verschillende bestandsformaten aan?**  
 A: Ja, het ondersteunt **PDF, DOCX, XLSX, PPTX, HTML, TXT, en meer dan 30 andere formaten**.
 
-**Q: Wat zijn typische prestatieknelpunten?**  
+**Q: Wat zijn typische prestatie‑knelpunten?**  
 A: Geheugenbeperkingen en niet‑geoptimaliseerde indexen zijn het meest voorkomend; reserveer voldoende heap en optimaliseer de index regelmatig.
 
 **Q: Waar kan ik meer gedetailleerde documentatie vinden?**  
@@ -257,7 +258,7 @@ A: Bezoek de officiële [GroupDocs.Search Documentation](https://docs.groupdocs.
 A: Ja, zolang je het wachtwoord via de juiste API‑overload opgeeft.
 
 **Q: Hoe kan ik de voortgang van het indexeren monitoren?**  
-A: Gebruik de `Index.add()` overload die een `Progress`‑object retourneert of koppel in op logging‑callbacks.
+A: Gebruik de `Index.add()`‑overload die een `Progress`‑object retourneert of koppel in logging‑callbacks.
 
 ## Bronnen
 - **Documentatie**: [GroupDocs.Search for Java Docs](https://docs.groupdocs.com/search/java/)  
@@ -269,20 +270,17 @@ A: Gebruik de `Index.add()` overload die een `Progress`‑object retourneert of 
 
 ---
 
-**Laatst bijgewerkt:** 2026-10-02  
+**Laatst bijgewerkt:** 2026-12-17  
 **Getest met:** GroupDocs.Search 25.4 for Java  
 **Auteur:** GroupDocs  
 
----
+## Gerelateerde tutorials
+- [Zoekindexdirectory maken & licentie instellen – GroupDocs.Search Java](/search/java/licensing-configuration/groupdocs-search-java-implementation-license/)
+- [Query‑prestaties verbeteren met GroupDocs.Search Java: index en zoekopdracht optimaliseren](/search/java/performance-optimization/master-groupdocs-search-java-index-query-optimization/)
+- [GroupDocs Search Java geavanceerde zoekfuncties](/search/java/advanced-features/groupdocs-search-java-advanced-search-features/)
 
 ```java
 while (result.getNextChunkSearchToken() != null) {
     result = index.searchNext(result.getNextChunkSearchToken());
 }
 ```
-
-## Gerelateerde tutorials
-
-- [Maak zoekindexdirectory & stel licentie in – GroupDocs.Search Java](/search/java/licensing-configuration/groupdocs-search-java-implementation-license/)
-- [Verbeter query‑prestaties met GroupDocs.Search Java: Index & zoekoptimalisatie](/search/java/performance-optimization/master-groupdocs-search-java-index-query-optimization/)
-- [GroupDocs Search Java geavanceerde zoekfuncties](/search/java/advanced-features/groupdocs-search-java-advanced-search-features/)

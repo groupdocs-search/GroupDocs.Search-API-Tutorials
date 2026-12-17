@@ -1,31 +1,33 @@
 ---
-date: '2026-10-02'
-description: Tanulja meg, hogyan használjon temporary license-t dokumentumok hozzáadásához
-  az indexhez chunk‑based search használatával Java-ban, a search performance növelése
-  mellett a memory usage szabályozásával.
+date: '2026-12-17'
+description: Ismerje meg, hogyan csökkentheti a memóriahasználatot és növelheti a
+  keresési teljesítményt Java-ban egy temporary license használatával a GroupDocs.Search
+  chunk‑based indexingjével.
+images:
+- /java/advanced-features/groupdocs-search-java-chunk-based-search-tutorial/og-image.png
 keywords:
-- use temporary license
-- add documents to index
-- increase search performance
-lastmod: '2026-10-02'
-og_description: Használjon temporary license-t dokumentumok hozzáadásához az indexhez
-  chunk‑based search használatával Java-ban, a search speed javítása és a memory consumption
-  csökkentése érdekében.
-og_image_alt: Guide to using a temporary license for chunk‑based document indexing
-  in Java with GroupDocs.Search
-og_title: Használjon temporary license-t a chunk‑based indexinghez Java-ban
+- reduce memory usage
+- boost search performance
+- temporary license
+- chunk based search
+- Java indexing
+lastmod: '2026-12-17'
+og_description: Ismerje meg, hogyan csökkentheti a memóriahasználatot és növelheti
+  a keresési teljesítményt Java-ban egy temporary license használatával a GroupDocs.Search
+  chunk‑based indexingjével.
+og_image_alt: 'Developer guide: Reduce memory usage with chunk‑based indexing in Java
+  using GroupDocs.Search'
+og_title: Csökkentse a memóriahasználatot a chunk‑based indexinggel Java-ban
 schemas:
 - author: GroupDocs
-  dateModified: '2026-10-02'
-  description: Learn how to use a temporary license to add documents to index with
-    chunk‑based search in Java, boosting search performance while controlling memory
-    usage.
-  headline: Use a temporary license for chunk‑based indexing in Java
+  dateModified: '2026-12-17'
+  description: Learn how to reduce memory usage and boost search performance in Java
+    by using a temporary license with GroupDocs.Search’s chunk‑based indexing.
+  headline: Reduce memory usage with chunk‑based indexing in Java
   type: TechArticle
-- description: Learn how to use a temporary license to add documents to index with
-    chunk‑based search in Java, boosting search performance while controlling memory
-    usage.
-  name: Use a temporary license for chunk‑based indexing in Java
+- description: Learn how to reduce memory usage and boost search performance in Java
+    by using a temporary license with GroupDocs.Search’s chunk‑based indexing.
+  name: Reduce memory usage with chunk‑based indexing in Java
   steps:
   - name: '**Legal teams** need to locate specific clauses across thousands of contracts.'
     text: '**Legal teams** need to locate specific clauses across thousands of contracts.'
@@ -62,24 +64,24 @@ tags:
 - GroupDocs.Search
 - Java indexing
 - document search
-title: Használjon temporary license-t a chunk‑based indexinghez Java-ban
+title: Csökkentse a memóriahasználatot a chunk‑based indexinggel Java-ban
 type: docs
 url: /hu/java/advanced-features/groupdocs-search-java-chunk-based-search-tutorial/
 weight: 1
 ---
 
-# Ideiglenes licenc használata a darab‑alapú indexeléshez Java-ban
+# Memóriahasználat csökkentése chunk‑alapú indexeléssel Java-ban
 
-Ebben az oktatóanyagban **ideiglenes licencet** fogsz használni a dokumentumok indexhez adásához a GroupDocs.Search darab‑alapú keresési funkciójával. A megközelítés lehetővé teszi hatalmas dokumentumgyűjtemények – jogi szerződések, ügyféltámogatási jegyek, kutatási anyagok – kezelését, miközben alacsonyan tartja a **java search index memory** használatát, és drámaian **növeli a keresési teljesítményt**. Megmutatjuk, hogyan állítsd be az index mappát, hogyan táplálj több dokumentumforrást, hogyan engedélyezd a darabkeresést, és hogyan futtass mind az első, mind a későbbi darablekérdezéseket.
+Ebben az oktatóanyagban **ideiglenes licencet** fogsz használni, hogy dokumentumokat adj hozzá egy indexhez a GroupDocs.Search darab‑alapú keresési funkciójával. A megközelítés lehetővé teszi hatalmas dokumentumgyűjtemények – jogi szerződések, ügyféltámogatási jegyek, kutatási dolgozatok – kezelését, miközben **csökkenti a memóriahasználatot** és **drámaian növeli a keresési teljesítményt**. Megmutatjuk, hogyan állítsd be az index mappát, hogyan tápláld több dokumentumforrást, engedélyezd a darabkeresést, és hogyan futtass mind az első, mind a későbbi darablekérdezéseket.
 
 ## Gyors válaszok
 - **Mi az első lépés?** Hozz létre egy keresési index mappát.  
-- **Hogyan tudok sok fájlt belefoglalni?** Használd a `index.add()`-t minden dokumentummappához.  
+- **Hogyan tudok sok fájlt belefoglalni?** Használd az `index.add()`-t minden dokumentummappához.  
 - **Melyik opció engedélyezi a darabkeresést?** `options.setChunkSearch(true)`.  
 - **Folytathatom a keresést az első darab után?** Igen, hívd a `index.searchNext()`-t a tokennel.  
-- **Szükségem van licencre?** Egy ingyenes próba vagy ideiglenes licenc működik fejlesztéshez; a teljes licenc szükséges a termeléshez.  
+- **Szükségem van licencre?** Egy ingyenes próba vagy ideiglenes licenc fejlesztéshez megfelelő; a teljes licenc a termeléshez kötelező.  
 
-## Amit megtanul
+## Amit megtanulsz
 - Hogyan hozz létre keresési indexet egy megadott mappában.  
 - Lépések a **dokumentumok indexhez adásához** több helyről.  
 - Keresési beállítások konfigurálása a darab‑alapú keresés engedélyezéséhez.  
@@ -87,12 +89,14 @@ Ebben az oktatóanyagban **ideiglenes licencet** fogsz használni a dokumentumok
 - Valós példák, ahol a darab‑alapú dokumentumkeresés kiemelkedik.  
 
 ## Előfeltételek
+A útmutató követéséhez győződj meg róla, hogy rendelkezel:
+
 - **Szükséges könyvtárak**: GroupDocs.Search for Java 25.4 vagy újabb.  
 - **Környezet beállítása**: Telepített kompatibilis Java Development Kit (JDK).  
-- **Tudás előfeltételek**: Alap Java programozás és Maven ismerete.  
+- **Tudás előfeltételek**: Alap Java programozás és Maven ismeret.  
 
 ## A GroupDocs.Search beállítása Java-hoz
-A kezdéshez integráld a GroupDocs.Search-t a projektedbe Maven segítségével:
+A kezdéshez integráld a GroupDocs.Search-t a projektedbe Maven használatával:
 
 ```xml
 <repositories>
@@ -116,17 +120,21 @@ Alternatívaként töltsd le a legújabb verziót a [GroupDocs.Search for Java r
 
 ### Licenc beszerzése
 A GroupDocs.Search kipróbálásához:
-- **Ingyenes próba** – teszteld a fő funkciókat kötelezettség nélkül.  
-- **Ideiglenes licenc** – kiterjesztett hozzáférés fejlesztéshez.  
+
+- **Ingyenes próba** – a fő funkciók tesztelése kötelezettség nélkül.  
+- **Ideiglenes licenc** – kibővített hozzáférés fejlesztéshez.  
 - **Vásárlás** – teljes licenc a termeléshez.  
 
-## Hogyan adjon dokumentumokat az indexhez?
-**Közvetlen válasz:** Hívd a `index.add()`-t minden olyan mappához, amely a kereshető fájlokat tartalmazza; a metódus rekurzívan beolvassa a mappát, és minden támogatott dokumentumot egyetlen műveletben hozzáad az indexhez. Ez megszünteti a manuális fájl‑fájl kezelés szükségességét, és felgyorsítja a tömeges betöltést.
+## Hogyan csökkenti a darab‑alapú keresés a memóriahasználatot?
+A darab‑alapú keresés minden dokumentumot egy sor független fragmentumként (általában bekezdések) dolgoz fel. Csak a releváns fragmentumokat tölti be a memóriába, így a motor elkerüli a teljes fájl beolvasását, ami akár 80 %-kal is csökkentheti a csúcs heap fogyasztást nagy PDF-eken. Ez a tervezés közvetlenül **csökkenti a memóriahasználatot**, miközben alacsony lekérdezési késleltetést tart.
 
-`SearchIndex` a központi osztály, amely a lemezen lévő kereshető gyűjteményt képviseli. Miután példányosítod, minden indexelési és lekérdezési művelet ezen az objektumon keresztül folyik.
+## Hogyan adjunk dokumentumokat az indexhez?
+**Közvetlen válasz:** Hívd meg az `index.add()`-t minden olyan mappához, amely olyan fájlokat tartalmaz, amelyeket kereshetővé szeretnél tenni; a metódus rekurzívan bejárja a mappát és minden támogatott dokumentumot egyetlen műveletben hozzáad az indexhez. Ez megszünteti a manuális fájl‑fájl kezelés szükségességét és felgyorsítja a tömeges betöltést.
 
-### 1. Index létrehozása
-**Közvetlen válasz:** Hozz létre egy `SearchIndex` objektumot a útvonallal, ahol az indexfájlok tárolásra kerülnek, majd hívd a `index.create()`-t a tárolási struktúra inicializálásához. A hívás létrehozza a szükséges mappákat és metaadat fájlokat az első használatkor.
+`SearchIndex` a központi osztály, amely a lemezen tárolt kereshető gyűjteményt képviseli. Miután példányosítottad, minden indexelési és lekérdezési művelet ezen az objektumon keresztül folyik.
+
+### 1. index létrehozása
+**Közvetlen válasz:** Hozz létre egy `SearchIndex` objektumot a tárolási útvonallal, ahol az index fájloknak tárolódniuk kell, majd hívd meg a `index.create()`-t a tárolási struktúra inicializálásához. A hívás létrehozza a szükséges mappákat és metaadat fájlokat az első használatkor.
 
 ```java
 import com.groupdocs.search.*;
@@ -140,10 +148,10 @@ public class CreateIndex {
 }
 ```
 
-### 2. Dokumentumok hozzáadása az indexhez
-**Közvetlen válasz:** Használd a `index.add()` metódust, és add meg minden forrásmappa abszolút útvonalát; az API automatikusan felismeri a támogatott formátumokat (PDF, DOCX, XLSX, stb.) és kinyeri a kereshető szöveget az indexbe.
+### 2. dokumentumok hozzáadása az indexhez
+**Közvetlen válasz:** Használd az `index.add()` metódust, és add meg minden forrásmappa abszolút útvonalát; az API automatikusan felismeri a támogatott formátumokat (PDF, DOCX, XLSX, stb.) és kinyeri a kereshető szöveget az indexbe.
 
-`SearchOptions` egy konfigurációs objektum, amely lehetővé teszi a dokumentumok finomhangolását az indexelés és keresés során. Később ezt fogod használni a darab‑alapú lekérdezések engedélyezéséhez.
+`SearchOptions` egy konfigurációs objektum, amely lehetővé teszi a dokumentumok feldolgozásának finomhangolását indexelés és keresés során. Később ezt fogod használni a darab‑alapú lekérdezések engedélyezéséhez.
 
 ```java
 String indexFolder = "YOUR_DOCUMENT_DIRECTORY\\output\\AdvancedUsage\\Searching\\SearchByChunks";
@@ -153,10 +161,10 @@ String indexFolder = "YOUR_DOCUMENT_DIRECTORY\\output\\AdvancedUsage\\Searching\
 Index index = new Index(indexFolder);
 ```
 
-### 3. Keresési beállítások konfigurálása darabkereséshez
-**Közvetlen válasz:** Állítsd be a `options.setChunkSearch(true)`-t egy `SearchOptions` példányon a lekérdezés végrehajtása előtt; ez azt mondja a motornak, hogy bontsa fel minden dokumentumot logikai darabokra (általában bekezdésekre), és a találatokat darabonként adja vissza a teljes fájl helyett.
+### 3. keresési beállítások konfigurálása darabkereséshez
+**Közvetlen válasz:** Állítsd be a `options.setChunkSearch(true)`-t egy `SearchOptions` példányon a lekérdezés végrehajtása előtt; ez azt mondja a motornak, hogy minden dokumentumot logikai darabokra (általában bekezdések) bontson, és a találatokat darabonként adja vissza a teljes fájl helyett.
 
-`SearchResult` tartalmazza a megtalált darabokat, azok pozícióit és relevancia pontszámait. Amikor a darabkeresés be van kapcsolva, minden `SearchResult` egyetlen eredeti dokumentum fragmentumának felel meg.
+`SearchResult` tartalmazza a megtalált darabokat, azok pozícióit és relevancia pontszámait. Amikor a darabkeresés be van kapcsolva, minden `SearchResult` egyetlen fragmentumot képvisel az eredeti dokumentumból.
 
 ```java
 String documentsFolder1 = "YOUR_DOCUMENT_DIRECTORY";
@@ -170,8 +178,8 @@ index.add(documentsFolder2);
 index.add(documentsFolder3);
 ```
 
-### 4. Kezdeti darab‑alapú keresés végrehajtása
-**Közvetlen válasz:** Hajtsd végre a `index.search("your query", options)`-t; a hívás egy `SearchResult` gyűjteményt ad vissza az első egyező darabok halmazához, valamint egy tokent, amely a keresés állapotát jelzi a folytatáshoz.
+### 4. kezdeti darab‑alapú keresés végrehajtása
+**Közvetlen válasz:** Hajtsd végre a `index.search("your query", options)`-t; a hívás egy `SearchResult` gyűjteményt ad vissza az első találó darabokhoz, valamint egy tokent, amely a keresés állapotát jelöli a folytatáshoz.
 
 A visszakapott token elengedhetetlen a nagy eredményhalmazok lapozásához a teljes lekérdezés újrafuttatása nélkül.
 
@@ -183,10 +191,10 @@ SearchOptions options = new SearchOptions();
 options.setChunkSearch(true);
 ```
 
-### 5. Darab‑alapú keresés folytatása
-**Közvetlen válasz:** Add meg a korábbi hívásból kapott tokent a `index.searchNext(token, options)`-nek; ismételd, amíg a metódus `null`-t nem ad vissza, jelezve, hogy az összes egyező darab lekérdezve lett.
+### 5. darab‑alapú keresés folytatása
+**Közvetlen válasz:** Add a token-t, amelyet az előző hívás adott vissza, a `index.searchNext(token, options)`-nek; ismételd, amíg a metódus `null`-t nem ad vissza, jelezve, hogy az összes találó darab lekérve lett.
 
-Ez a fokozatos megközelítés alacsonyan tartja a memóriahasználatot, mivel csak az aktuális darabcsoport van memóriában.
+Ez az inkrementális megközelítés alacsony memóriahasználatot biztosít, mivel csak az aktuális darabcsoport van a memóriában.
 
 ```java
 String query = "invitation";
@@ -197,61 +205,62 @@ SearchResult result = index.search(query, options);
 ```
 
 ## Miért használjunk darab‑alapú keresést?
-A darab‑alapú keresés felbontja a hatalmas dokumentumgyűjteményeket kezelhető darabokra, csökkentve a memória terhelését és felgyorsítva a válaszidőket. A bekezdés vagy szakasz szintű indexelés révén a motor csak a releváns fragmentumokat tudja visszaadni, ami csökkenti a CPU használatot és javítja a felhasználók késleltetését. Különösen hasznos, ha:
+A darab‑alapú keresés hatalmas dokumentumgyűjteményeket kezelhető darabokra bont, csökkentve a memória terhelést és felgyorsítva a válaszidőket. A bekezdés vagy szakasz szintű indexeléssel a motor csak a releváns fragmentumokat tudja visszaadni, ami csökkenti a CPU használatot és javítja a felhasználói késleltetést. Különösen hasznos, ha:
+
 1. **Jogi csapatok**nak kell megtalálniuk a konkrét záradékokat több ezer szerződésben.  
 2. **Ügyfélszolgálati portálok**nak azonnal meg kell jeleníteniük a releváns tudásbázis cikkeket.  
-3. **Kutatók**nak átnézhetik a kiterjedt adatállományokat anélkül, hogy az egész fájlokat betöltenék a memóriába.  
+3. **Kutatók**nak nagy adatállományokat kell átnézniük anélkül, hogy az egész fájlokat betöltenék a memóriába.  
 
-Mérhető állítás: A GroupDocs.Search képes **500+ oldalas PDF-eket** kevesebb mint **2 másodperc per darab** alatt feldolgozni egy standard 8‑magos szerveren, miközben a csúcs heap méret **200 MB** alatt marad.
+Mérhető állítás: a GroupDocs.Search képes **500+ oldalas PDF-eket** kevesebb mint **2 másodperc per darab** alatt feldolgozni egy szabványos 8‑magos szerveren, miközben a csúcs heap használat **200 MB** alatt marad.
 
 ## Hogyan növeli ez a megközelítés a keresési teljesítményt
-**Közvetlen válasz:** A kisebb darabok keresésével a teljes fájlok helyett a motor korán kihagyhatja a nem releváns részeket, csökkentheti a CPU ciklusokat, és csak az aktív darabot tartja memóriában, ami közvetlenül csökkenti a **java search index memory** fogyasztást és gyorsabb válaszidőket eredményez. Ez a célzott megközelítés hatékonyabb gyorsítótárazást és párhuzamos feldolgozást is lehetővé tesz, lehetővé téve, hogy több mag egyszerre különböző darabokat kezeljen, ami tovább javítja a throughput-ot a többmagos szervereken.
+**Közvetlen válasz:** A kisebb darabok keresésével a teljes fájlok helyett a motor korán kihagyhatja a nem releváns részeket, csökkenti a CPU ciklusokat, és csak az aktív darabot tartja a memóriában, ami közvetlenül csökkenti a **java search index memory** fogyasztást és gyorsabb válaszidőket eredményez. Ez a célzott megközelítés hatékonyabb gyorsítótárazást és párhuzamos feldolgozást is lehetővé tesz, lehetővé téve, hogy több mag egyszerre különböző darabokat kezeljen, ami tovább javítja a teljesítményt a többmagos szervereken.
 
-Additional benefits include:
+Az extra előnyök közé tartozik:
 - Párhuzamos darabfeldolgozás több magon.  
 - Korai leállás, ha magas relevanciájú találatot találnak.  
 
-## A java keresési index memória kezelése
-**Közvetlen válasz:** Allokálj elegendő JVM heap-et (pl. `-Xmx2g` vagy nagyobb) a várható index méret alapján, futtasd a `index.optimize()`-t a tömeges hozzáadások után az index struktúra tömörítéséhez, és figyeld a GC szüneteket a VisualVM-mel a késleltetés csúcsok elkerülése érdekében.
+## A java search index memória kezelése
+**Közvetlen válasz:** Allokálj elegendő JVM heapet (pl. `-Xmx2g` vagy nagyobb) a várható index méret alapján, futtasd a `index.optimize()`-t a tömeges hozzáadások után az index struktúra tömörítéséhez, és figyeld a GC szüneteket a VisualVM-mel a késleltetés csúcsok elkerülése érdekében.
 
-Further tuning tips:
-- Használd a `index.flush()`-t nagy adagok után, hogy az átmeneti adatokat lemezre írd.  
+További finomhangolási tippek:
+- Használd az `index.flush()`-t nagy adagok után, hogy az átmeneti adatokat lemezre írd.  
 - Engedélyezd a `options.setMemoryLimit(256)`-t a keresésenkénti memóriahasználat korlátozásához.  
 
 ## Teljesítmény szempontok
-- **Memória kezelés** – Allokálj elegendő heap helyet (`-Xmx`) nagy indexekhez.  
-- **Erőforrás monitorozás** – Figyeld a CPU használatot az indexelés és keresés során.  
-- **Index karbantartás** – Időnként építsd újra vagy tisztítsd meg az indexet a régi adatok eldobásához.  
+- **Memória kezelése** – Allokálj elegendő heap helyet (`-Xmx`) nagy indexekhez.  
+- **Erőforrás monitorozás** – Figyeld a CPU használatot indexelés és keresés közben.  
+- **Index karbantartás** – Időnként építsd újra vagy tisztítsd meg az indexet a régi adatok eltávolításához.  
 
 ## Gyakori buktatók és hibaelhárítás
-| Probléma | Miért fordul elő | Javítás |
-|----------|------------------|---------|
-| `OutOfMemoryError` indexing közben | A heap méret túl alacsony | Növeld a JVM heap-et (`-Xmx2g` vagy nagyobb) |
-| Nincs eredmény | A darab token nincs feldolgozva | Győződj meg róla, hogy a `while` ciklus fut, amíg a `getNextChunkSearchToken()` `null` nem lesz |
+| Probléma | Miért fordul elő | Megoldás |
+|----------|-------------------|----------|
+| `OutOfMemoryError` indexelés közben | A heap mérete túl alacsony | Növeld a JVM heapet (`-Xmx2g` vagy nagyobb) |
+| Nincs eredmény | A darab token nincs feldolgozva | Győződj meg róla, hogy a `while` ciklus addig fut, amíg a `getNextChunkSearchToken()` `null` nem lesz |
 | Lassú keresési teljesítmény | Az index nincs optimalizálva | Futtasd a `index.optimize()`-t a tömeges hozzáadások után |
 
-## Gyakran feltett kérdések
+## Gyakran ismételt kérdések
 
 **Q: Mi az a darab‑alapú keresés?**  
-A: A darab‑alapú keresés a adathalmazt kisebb darabokra osztja, lehetővé téve a hatékony lekérdezéseket nagy adatmennyiségen anélkül, hogy az egész dokumentumokat betöltené a memóriába.
+A: A darab‑alapú keresés a adatállományt kisebb darabokra osztja, lehetővé téve a hatékony lekérdezéseket nagy adatmennyiségeken anélkül, hogy az egész dokumentumokat betöltené a memóriába.
 
 **Q: Hogyan frissíthetem az indexet új fájlokkal?**  
-A: Egyszerűen hívd a `index.add()`-t az új dokumentumok útvonalával; az index automatikusan beépíti őket.
+A: Egyszerűen hívd meg az `index.add()`-t az új dokumentumok útvonalával; az index automatikusan beépíti őket.
 
 **Q: Kezelni tudja a GroupDocs.Search a különböző fájlformátumokat?**  
 A: Igen, támogatja a **PDF, DOCX, XLSX, PPTX, HTML, TXT és több mint 30 egyéb formátumot**.
 
-**Q: Mik a tipikus teljesítménybottleneckek?**  
-A: A memória korlátok és a nem optimalizált indexek a leggyakoribbak; allokálj elegendő heap-et és rendszeresen optimalizáld az indexet.
+**Q: Mik a tipikus teljesítmény szűk keresztmetszetek?**  
+A: A memória korlátok és a nem optimalizált indexek a leggyakoribbak; allokálj elegendő heapet és rendszeresen optimalizáld az indexet.
 
 **Q: Hol találok részletesebb dokumentációt?**  
 A: Látogasd meg a hivatalos [GroupDocs.Search Documentation](https://docs.groupdocs.com/search/java/) oldalt a mélyreható útmutatókért és API referenciákért.
 
 **Q: Működik a darab‑alapú keresés titkosított PDF-ekkel?**  
-A: Igen, amennyiben a megfelelő API overload segítségével megadod a jelszót.
+A: Igen, amennyiben a megfelelő API túlterhelésen keresztül megadod a jelszót.
 
-**Q: Hogyan figyelhetem az indexelés előrehaladását?**  
-A: Használd az `Index.add()` overload-ot, amely egy `Progress` objektumot ad vissza, vagy csatlakozz a naplózási visszahívásokhoz.
+**Q: Hogyan tudom nyomon követni az indexelés előrehaladását?**  
+A: Használd az `Index.add()` túlterhelését, amely egy `Progress` objektumot ad vissza, vagy csatlakozz a naplózási visszahívásokhoz.
 
 ## Erőforrások
 - **Dokumentáció**: [GroupDocs.Search for Java Docs](https://docs.groupdocs.com/search/java/)  
@@ -263,18 +272,18 @@ A: Használd az `Index.add()` overload-ot, amely egy `Progress` objektumot ad vi
 
 ---
 
-**Utolsó frissítés:** 2026-10-02  
+**Utolsó frissítés:** 2026-12-17  
 **Tesztelve:** GroupDocs.Search 25.4 for Java  
 **Szerző:** GroupDocs  
+
+## Kapcsolódó oktatóanyagok
+
+- [Create Search Index Directory & Set License – GroupDocs.Search Java](/search/java/licensing-configuration/groupdocs-search-java-implementation-license/)
+- [Improve Query Performance with GroupDocs.Search Java: Optimize Index & Search](/search/java/performance-optimization/master-groupdocs-search-java-index-query-optimization/)
+- [Groupdocs Search Java Advanced Search Features](/search/java/advanced-features/groupdocs-search-java-advanced-search-features/)
 
 ```java
 while (result.getNextChunkSearchToken() != null) {
     result = index.searchNext(result.getNextChunkSearchToken());
 }
 ```
-
-## Kapcsolódó oktatóanyagok
-
-- [Keresési index könyvtár létrehozása és licenc beállítása – GroupDocs.Search Java](/search/java/licensing-configuration/groupdocs-search-java-implementation-license/)
-- [Kérdezési teljesítmény javítása a GroupDocs.Search Java-val: Index és keresés optimalizálása](/search/java/performance-optimization/master-groupdocs-search-java-index-query-optimization/)
-- [GroupDocs Search Java fejlett keresési funkciók](/search/java/advanced-features/groupdocs-search-java-advanced-search-features/)
