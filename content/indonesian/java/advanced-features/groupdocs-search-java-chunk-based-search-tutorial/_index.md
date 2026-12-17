@@ -1,31 +1,32 @@
 ---
-date: '2026-10-02'
-description: Pelajari cara menggunakan temporary license untuk menambahkan dokumen
-  ke indeks dengan chunk‑based search di Java, meningkatkan kinerja pencarian sambil
-  mengontrol penggunaan memori.
+date: '2026-12-17'
+description: Pelajari cara mengurangi penggunaan memori dan meningkatkan kinerja pencarian
+  di Java dengan menggunakan temporary license bersama chunk‑based indexing GroupDocs.Search.
+images:
+- /java/advanced-features/groupdocs-search-java-chunk-based-search-tutorial/og-image.png
 keywords:
-- use temporary license
-- add documents to index
-- increase search performance
-lastmod: '2026-10-02'
-og_description: Gunakan temporary license untuk menambahkan dokumen ke indeks dengan
-  chunk‑based search di Java, meningkatkan kecepatan pencarian dan mengurangi konsumsi
-  memori.
-og_image_alt: Guide to using a temporary license for chunk‑based document indexing
-  in Java with GroupDocs.Search
-og_title: Gunakan temporary license untuk chunk‑based indexing di Java
+- reduce memory usage
+- boost search performance
+- temporary license
+- chunk based search
+- Java indexing
+lastmod: '2026-12-17'
+og_description: Pelajari cara mengurangi penggunaan memori dan meningkatkan kinerja
+  pencarian di Java dengan menggunakan temporary license bersama chunk‑based indexing
+  GroupDocs.Search.
+og_image_alt: 'Developer guide: Reduce memory usage with chunk‑based indexing in Java
+  using GroupDocs.Search'
+og_title: Kurangi penggunaan memori dengan chunk‑based indexing di Java
 schemas:
 - author: GroupDocs
-  dateModified: '2026-10-02'
-  description: Learn how to use a temporary license to add documents to index with
-    chunk‑based search in Java, boosting search performance while controlling memory
-    usage.
-  headline: Use a temporary license for chunk‑based indexing in Java
+  dateModified: '2026-12-17'
+  description: Learn how to reduce memory usage and boost search performance in Java
+    by using a temporary license with GroupDocs.Search’s chunk‑based indexing.
+  headline: Reduce memory usage with chunk‑based indexing in Java
   type: TechArticle
-- description: Learn how to use a temporary license to add documents to index with
-    chunk‑based search in Java, boosting search performance while controlling memory
-    usage.
-  name: Use a temporary license for chunk‑based indexing in Java
+- description: Learn how to reduce memory usage and boost search performance in Java
+    by using a temporary license with GroupDocs.Search’s chunk‑based indexing.
+  name: Reduce memory usage with chunk‑based indexing in Java
   steps:
   - name: '**Legal teams** need to locate specific clauses across thousands of contracts.'
     text: '**Legal teams** need to locate specific clauses across thousands of contracts.'
@@ -62,26 +63,26 @@ tags:
 - GroupDocs.Search
 - Java indexing
 - document search
-title: Gunakan temporary license untuk chunk‑based indexing di Java
+title: Kurangi penggunaan memori dengan chunk‑based indexing di Java
 type: docs
 url: /id/java/advanced-features/groupdocs-search-java-chunk-based-search-tutorial/
 weight: 1
 ---
 
-# Gunakan lisensi sementara untuk pengindeksan berbasis potongan di Java
+# Kurangi penggunaan memori dengan pengindeksan berbasis potongan di Java
 
-Dalam tutorial ini Anda akan **menggunakan lisensi sementara** untuk menambahkan dokumen ke indeks dengan fitur pencarian berbasis potongan dari GroupDocs.Search. Pendekatan ini memungkinkan Anda menangani koleksi dokumen besar—kontrak hukum, tiket dukungan, makalah penelitian—sementara menjaga penggunaan **java search index memory** tetap rendah dan **meningkatkan kinerja pencarian** secara dramatis. Anda akan melihat cara menyiapkan folder indeks, memasukkan beberapa sumber dokumen, mengaktifkan pencarian potongan, dan menjalankan baik kueri potongan pertama maupun berikutnya.
+Dalam tutorial ini Anda akan **menggunakan lisensi sementara** untuk menambahkan dokumen ke indeks dengan fitur pencarian berbasis potongan GroupDocs.Search. Pendekatan ini memungkinkan Anda menangani koleksi dokumen besar—kontrak hukum, tiket dukungan, makalah penelitian—sementara **mengurangi penggunaan memori** dan **meningkatkan kinerja pencarian** secara dramatis. Anda akan melihat cara menyiapkan folder indeks, memasukkan beberapa sumber dokumen, mengaktifkan pencarian potongan, dan menjalankan baik kueri potongan pertama maupun berikutnya.
 
 ## Jawaban Cepat
 - **Apa langkah pertama?** Buat folder indeks pencarian.  
-- **Bagaimana cara memasukkan banyak file?** Gunakan `index.add()` untuk setiap folder dokumen.  
+- **Bagaimana cara saya menyertakan banyak file?** Gunakan `index.add()` untuk setiap folder dokumen.  
 - **Opsi mana yang mengaktifkan pencarian potongan?** `options.setChunkSearch(true)`.  
 - **Bisakah saya melanjutkan pencarian setelah potongan pertama?** Ya, panggil `index.searchNext()` dengan token.  
-- **Apakah saya memerlukan lisensi?** Lisensi percobaan gratis atau lisensi sementara cukup untuk pengembangan; lisensi penuh diperlukan untuk produksi.  
+- **Apakah saya memerlukan lisensi?** Uji coba gratis atau lisensi sementara berfungsi untuk pengembangan; lisensi penuh diperlukan untuk produksi.  
 
 ## Apa yang akan Anda pelajari
 - Cara membuat indeks pencarian di folder yang ditentukan.  
-- Langkah-langkah untuk **menambahkan dokumen ke indeks** dari beberapa lokasi.  
+- Langkah‑langkah untuk **menambahkan dokumen ke indeks** dari beberapa lokasi.  
 - Mengonfigurasi opsi pencarian untuk mengaktifkan pencarian berbasis potongan.  
 - Melakukan pencarian berbasis potongan awal dan berikutnya.  
 - Skenario dunia nyata di mana pencarian dokumen berbasis potongan bersinar.  
@@ -114,22 +115,25 @@ Untuk memulai, integrasikan GroupDocs.Search ke dalam proyek Anda menggunakan Ma
 </dependencies>
 ```
 
-Atau, unduh versi terbaru dari [GroupDocs.Search for Java releases](https://releases.groupdocs.com/search/java/).
+Sebagai alternatif, unduh versi terbaru dari [GroupDocs.Search for Java releases](https://releases.groupdocs.com/search/java/).
 
-### Akuisisi lisensi
+### Perolehan Lisensi
 Untuk mencoba GroupDocs.Search:
 
 - **Uji coba gratis** – menguji fitur inti tanpa komitmen.  
 - **Lisensi sementara** – akses tambahan untuk pengembangan.  
 - **Pembelian** – lisensi penuh untuk penggunaan produksi.  
 
+## Bagaimana pencarian berbasis potongan mengurangi penggunaan memori?
+Pencarian berbasis potongan memproses setiap dokumen sebagai serangkaian fragmen independen (biasanya paragraf). Dengan memuat hanya fragmen yang relevan ke memori, mesin menghindari membaca seluruh file, yang mengurangi konsumsi heap puncak hingga 80 % pada PDF besar. Desain ini secara langsung **mengurangi penggunaan memori** sambil menjaga latensi kueri tetap rendah.
+
 ## Cara menambahkan dokumen ke indeks?
 **Jawaban langsung:** Panggil `index.add()` untuk setiap folder yang berisi file yang ingin Anda jadikan dapat dicari; metode ini memindai folder secara rekursif dan menambahkan setiap dokumen yang didukung ke indeks dalam satu operasi. Ini menghilangkan kebutuhan penanganan file satu per satu secara manual dan mempercepat proses masuk massal.
 
-`SearchIndex` adalah kelas utama yang mewakili koleksi yang dapat dicari di disk. Setelah Anda menginstansiasinya, semua operasi pengindeksan dan kueri mengalir melalui objek ini.
+`SearchIndex` adalah kelas pusat yang mewakili koleksi yang dapat dicari di disk. Setelah Anda menginstansiasinya, semua operasi pengindeksan dan kueri mengalir melalui objek ini.
 
 ### 1. Membuat indeks
-**Jawaban langsung:** Instansiasikan objek `SearchIndex` dengan jalur tempat file indeks harus disimpan, kemudian panggil `index.create()` untuk menginisialisasi struktur penyimpanan. Panggilan ini membuat folder dan file metadata yang diperlukan pada penggunaan pertama.
+**Jawaban langsung:** Instansiasikan objek `SearchIndex` dengan path tempat file indeks harus disimpan, lalu panggil `index.create()` untuk menginisialisasi struktur penyimpanan. Pemanggilan ini membuat folder dan file metadata yang diperlukan pada penggunaan pertama.
 
 ```java
 import com.groupdocs.search.*;
@@ -144,9 +148,9 @@ public class CreateIndex {
 ```
 
 ### 2. Menambahkan dokumen ke indeks
-**Jawaban langsung:** Gunakan metode `index.add()` dan berikan jalur absolut setiap folder sumber; API secara otomatis mendeteksi format yang didukung (PDF, DOCX, XLSX, dll.) dan mengekstrak teks yang dapat dicari ke dalam indeks.
+**Jawaban langsung:** Gunakan metode `index.add()` dan berikan path absolut setiap folder sumber; API secara otomatis mendeteksi format yang didukung (PDF, DOCX, XLSX, dll.) dan mengekstrak teks yang dapat dicari ke dalam indeks.
 
-`SearchOptions` adalah objek konfigurasi yang memungkinkan Anda menyesuaikan secara detail bagaimana dokumen diproses selama pengindeksan dan pencarian. Anda akan menggunakannya nanti untuk mengaktifkan kueri berbasis potongan.
+`SearchOptions` adalah objek konfigurasi yang memungkinkan Anda menyesuaikan cara dokumen diproses selama pengindeksan dan pencarian. Anda akan menggunakannya nanti untuk mengaktifkan kueri berbasis potongan.
 
 ```java
 String indexFolder = "YOUR_DOCUMENT_DIRECTORY\\output\\AdvancedUsage\\Searching\\SearchByChunks";
@@ -157,7 +161,7 @@ Index index = new Index(indexFolder);
 ```
 
 ### 3. Mengonfigurasi opsi pencarian untuk pencarian potongan
-**Jawaban langsung:** Atur `options.setChunkSearch(true)` pada instance `SearchOptions` sebelum mengeksekusi kueri; ini memberi tahu mesin untuk membagi setiap dokumen menjadi potongan logis (biasanya paragraf) dan mengembalikan kecocokan per potongan alih-alih per file keseluruhan.
+**Jawaban langsung:** Atur `options.setChunkSearch(true)` pada instance `SearchOptions` sebelum mengeksekusi kueri; ini memberi tahu mesin untuk membagi setiap dokumen menjadi potongan logis (biasanya paragraf) dan mengembalikan kecocokan per potongan alih‑alih per seluruh file.
 
 `SearchResult` menyimpan potongan yang cocok, posisinya, dan skor relevansi. Ketika pencarian potongan diaktifkan, setiap `SearchResult` berkorespondensi dengan satu fragmen dari dokumen asli.
 
@@ -174,7 +178,7 @@ index.add(documentsFolder3);
 ```
 
 ### 4. Melakukan pencarian berbasis potongan awal
-**Jawaban langsung:** Jalankan `index.search("your query", options)`; panggilan ini mengembalikan koleksi `SearchResult` untuk set pertama potongan yang cocok dan token yang mewakili keadaan pencarian untuk kelanjutan.
+**Jawaban langsung:** Jalankan `index.search("your query", options)`; pemanggilan ini mengembalikan koleksi `SearchResult` untuk set pertama potongan yang cocok dan token yang mewakili status pencarian untuk kelanjutan.
 
 Token yang dikembalikan penting untuk melakukan paging pada set hasil besar tanpa mengeksekusi ulang seluruh kueri.
 
@@ -187,7 +191,7 @@ options.setChunkSearch(true);
 ```
 
 ### 5. Melanjutkan pencarian berbasis potongan
-**Jawaban langsung:** Berikan token yang dikembalikan dari panggilan sebelumnya ke `index.searchNext(token, options)`; ulangi hingga metode mengembalikan `null`, yang menandakan semua potongan yang cocok telah diambil.
+**Jawaban langsung:** Berikan token yang dikembalikan dari pemanggilan sebelumnya ke `index.searchNext(token, options)`; ulangi hingga metode mengembalikan `null`, yang menandakan semua potongan yang cocok telah diambil.
 
 Pendekatan inkremental ini menjaga penggunaan memori tetap rendah karena hanya batch potongan saat ini yang berada di memori.
 
@@ -202,45 +206,45 @@ SearchResult result = index.search(query, options);
 ## Mengapa menggunakan pencarian berbasis potongan?
 Pencarian berbasis potongan memecah koleksi dokumen besar menjadi bagian yang dapat dikelola, mengurangi tekanan memori dan mempercepat waktu respons. Dengan mengindeks pada tingkat paragraf atau bagian, mesin dapat mengambil hanya fragmen yang relevan, yang menurunkan penggunaan CPU dan meningkatkan latensi bagi pengguna akhir. Ini sangat bermanfaat ketika:
 
-1. **Tim hukum** perlu menemukan klausul spesifik di antara ribuan kontrak.  
-2. **Portal dukungan pelanggan** harus menampilkan artikel basis pengetahuan yang relevan secara instan.  
-3. **Peneliti** menyaring dataset yang luas tanpa memuat seluruh file ke memori.  
+- **Tim hukum** perlu menemukan klausul spesifik di ribuan kontrak.  
+- **Portal dukungan pelanggan** harus menampilkan artikel basis pengetahuan yang relevan secara instan.  
+- **Peneliti** menyaring dataset yang luas tanpa memuat seluruh file ke memori.  
 
-Pernyataan terkuantifikasi: GroupDocs.Search dapat memproses **PDF lebih dari 500 halaman** dalam waktu kurang dari **2 detik per potongan** pada server standar 8‑core, sambil menjaga puncak heap di bawah **200 MB**.
+Klaim terukur: GroupDocs.Search dapat memproses **PDF lebih dari 500 halaman** dalam kurang dari **2 detik per potongan** pada server standar 8‑core, sambil menjaga heap puncak di bawah **200 MB**.
 
 ## Bagaimana pendekatan ini meningkatkan kinerja pencarian
-**Jawaban langsung:** Dengan mencari potongan yang lebih kecil alih-alih seluruh file, mesin dapat melewati bagian yang tidak relevan lebih awal, mengurangi siklus CPU, dan hanya menyimpan potongan aktif di memori, yang secara langsung menurunkan konsumsi **java search index memory** dan menghasilkan waktu respons yang lebih cepat. Pendekatan terfokus ini juga memungkinkan caching yang lebih efektif dan pemrosesan paralel, memungkinkan beberapa core menangani potongan yang berbeda secara bersamaan, yang selanjutnya meningkatkan throughput pada server multi‑core.
+**Jawaban langsung:** Dengan mencari potongan yang lebih kecil alih‑alih seluruh file, mesin dapat melewati bagian yang tidak relevan lebih awal, mengurangi siklus CPU, dan hanya menyimpan potongan aktif di memori, yang secara langsung menurunkan konsumsi **java search index memory** dan menghasilkan waktu respons yang lebih cepat. Pendekatan terfokus ini juga memungkinkan caching yang lebih efektif dan pemrosesan paralel, memungkinkan beberapa core menangani potongan yang berbeda secara bersamaan, yang selanjutnya meningkatkan throughput pada server multi‑core.
 
 Manfaat tambahan meliputi:
+
 - Pemrosesan potongan paralel di beberapa core.  
-- Penghentian dini ketika ditemukan kecocokan dengan relevansi tinggi.  
+- Terminasi dini ketika kecocokan dengan relevansi tinggi ditemukan.  
 
 ## Mengelola memori indeks pencarian java
 **Jawaban langsung:** Alokasikan heap JVM yang cukup (mis., `-Xmx2g` atau lebih tinggi) berdasarkan ukuran indeks yang diharapkan, jalankan `index.optimize()` setelah penambahan massal untuk mengompres struktur indeks, dan pantau jeda GC dengan VisualVM untuk menghindari lonjakan latensi.
 
-Tips penyetelan lebih lanjut:
-- Gunakan `index.flush()` setelah batch besar untuk menulis data sementara ke disk.  
+- Gunakan `index.flush()` setelah batch besar untuk menulis data interim ke disk.  
 - Aktifkan `options.setMemoryLimit(256)` untuk membatasi penggunaan memori per pencarian.  
 
-## Pertimbangan kinerja
+## Pertimbangan Kinerja
 - **Manajemen memori** – Alokasikan ruang heap yang cukup (`-Xmx`) untuk indeks besar.  
 - **Pemantauan sumber daya** – Pantau penggunaan CPU selama operasi pengindeksan dan pencarian.  
-- **Pemeliharaan indeks** – Secara periodik bangun ulang atau bersihkan indeks untuk membuang data usang.  
+- **Pemeliharaan indeks** – Secara berkala bangun ulang atau bersihkan indeks untuk membuang data usang.  
 
 ## Kesalahan umum & pemecahan masalah
 | Masalah | Mengapa terjadi | Solusi |
 |-------|----------------|-----|
 | `OutOfMemoryError` selama pengindeksan | Ukuran heap terlalu kecil | Tingkatkan heap JVM (`-Xmx2g` atau lebih tinggi) |
-| Tidak ada hasil yang dikembalikan | Token potongan tidak diproses | Pastikan loop `while` berjalan hingga `getNextChunkSearchToken()` menjadi `null` |
+| Tidak ada hasil yang dikembalikan | Token potongan tidak diproses | Pastikan loop `while` berjalan sampai `getNextChunkSearchToken()` menjadi `null` |
 | Kinerja pencarian lambat | Indeks tidak dioptimalkan | Jalankan `index.optimize()` setelah penambahan massal |
 
-## Pertanyaan yang sering diajukan
+## Pertanyaan yang Sering Diajukan
 
 **Q: Apa itu pencarian berbasis potongan?**  
-A: Pencarian berbasis potongan membagi dataset menjadi bagian-bagian yang lebih kecil, memungkinkan kueri yang efisien pada volume data besar tanpa memuat seluruh dokumen ke memori.
+A: Pencarian berbasis potongan membagi dataset menjadi potongan lebih kecil, memungkinkan kueri yang efisien pada volume data besar tanpa memuat seluruh dokumen ke memori.
 
 **Q: Bagaimana cara memperbarui indeks saya dengan file baru?**  
-A: Cukup panggil `index.add()` dengan jalur ke dokumen baru; indeks akan menggabungkannya secara otomatis.
+A: Cukup panggil `index.add()` dengan path ke dokumen baru; indeks akan menggabungkannya secara otomatis.
 
 **Q: Bisakah GroupDocs.Search menangani berbagai format file?**  
 A: Ya, ia mendukung **PDF, DOCX, XLSX, PPTX, HTML, TXT, dan lebih dari 30 format lainnya**.
@@ -248,7 +252,7 @@ A: Ya, ia mendukung **PDF, DOCX, XLSX, PPTX, HTML, TXT, dan lebih dari 30 format
 **Q: Apa saja bottleneck kinerja yang umum?**  
 A: Kendala memori dan indeks yang tidak dioptimalkan adalah yang paling umum; alokasikan heap yang cukup dan secara rutin optimalkan indeks.
 
-**Q: Di mana saya dapat menemukan dokumentasi lebih detail?**  
+**Q: Di mana saya dapat menemukan dokumentasi yang lebih detail?**  
 A: Kunjungi [GroupDocs.Search Documentation](https://docs.groupdocs.com/search/java/) resmi untuk panduan mendalam dan referensi API.
 
 **Q: Apakah pencarian berbasis potongan bekerja dengan PDF terenkripsi?**  
@@ -267,20 +271,18 @@ A: Gunakan overload `Index.add()` yang mengembalikan objek `Progress` atau hubun
 
 ---
 
-**Terakhir Diperbarui:** 2026-10-02  
+**Terakhir Diperbarui:** 2026-12-17  
 **Diuji Dengan:** GroupDocs.Search 25.4 untuk Java  
 **Penulis:** GroupDocs  
-
----
-
-```java
-while (result.getNextChunkSearchToken() != null) {
-    result = index.searchNext(result.getNextChunkSearchToken());
-}
-```
 
 ## Tutorial Terkait
 
 - [Buat Direktori Indeks Pencarian & Atur Lisensi – GroupDocs.Search Java](/search/java/licensing-configuration/groupdocs-search-java-implementation-license/)
 - [Tingkatkan Kinerja Kueri dengan GroupDocs.Search Java: Optimalkan Indeks & Pencarian](/search/java/performance-optimization/master-groupdocs-search-java-index-query-optimization/)
 - [Fitur Pencarian Lanjutan Groupdocs Search Java](/search/java/advanced-features/groupdocs-search-java-advanced-search-features/)
+
+```java
+while (result.getNextChunkSearchToken() != null) {
+    result = index.searchNext(result.getNextChunkSearchToken());
+}
+```
