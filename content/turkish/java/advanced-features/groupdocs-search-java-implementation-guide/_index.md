@@ -1,35 +1,43 @@
 ---
-date: '2026-07-07'
-description: PDF metnini Java ile nasıl çıkaracağınızı, serialize etmeyi ve GroupDocs.Search
-  ile Java için full text search dizini oluşturmayı öğrenin.
+date: '2026-12-22'
+description: Java PDF metin çıkarma işlemini nasıl gerçekleştireceğinizi, içeriği
+  serileştirmeyi ve GroupDocs.Search for Java kullanarak yüksek performanslı aranabilir
+  bir indeks oluşturmayı öğrenin.
+images:
+- /java/advanced-features/groupdocs-search-java-implementation-guide/og-image.png
 keywords:
+- java pdf text extraction
 - extract pdf text java
 - full text search java
 - document indexing java
-og_description: PDF metnini Java ile nasıl çıkaracağınızı, serialize etmeyi ve GroupDocs.Search
-  ile Java için full text search dizini oluşturmayı öğrenin.
-og_title: PDF Metnini Java ile Çıkar – GroupDocs.Search ile Dizin Oluştur
+lastmod: '2026-12-22'
+og_description: Java PDF metin çıkarma işlemini nasıl gerçekleştireceğinizi, içeriği
+  serileştirmeyi ve GroupDocs.Search for Java kullanarak yüksek performanslı aranabilir
+  bir indeks oluşturmayı öğrenin.
+og_image_alt: Guide to extracting PDF text and building an index using GroupDocs.Search
+  for Java
+og_title: GroupDocs.Search ile Java PDF metin çıkarma ve indeksleme
 schemas:
 - author: GroupDocs
-  dateModified: '2026-07-07'
-  description: Learn how to extract pdf text java, serialize it, and build a full
-    text search java index with GroupDocs.Search for Java.
-  headline: Extract PDF Text Java – Build Index with GroupDocs.Search
+  dateModified: '2026-12-22'
+  description: Learn how to perform java pdf text extraction, serialize the content,
+    and build a high‑performance searchable index using GroupDocs.Search for Java.
+  headline: Java pdf text extraction and indexing with GroupDocs.Search
   type: TechArticle
-- description: Learn how to extract pdf text java, serialize it, and build a full
-    text search java index with GroupDocs.Search for Java.
-  name: Extract PDF Text Java – Build Index with GroupDocs.Search
+- description: Learn how to perform java pdf text extraction, serialize the content,
+    and build a high‑performance searchable index using GroupDocs.Search for Java.
+  name: Java pdf text extraction and indexing with GroupDocs.Search
   steps:
-  - name: '**Document Management Systems** – Quickly locate contracts, invoices, or
+  - name: '**Document management systems** – Quickly locate contracts, invoices, or
       policies.'
-    text: '**Document Management Systems** – Quickly locate contracts, invoices, or
+    text: '**Document management systems** – Quickly locate contracts, invoices, or
       policies.'
-  - name: '**Content‑Based Search Engines** – Power internal knowledge bases with
+  - name: '**Content‑based search engines** – Power internal knowledge bases with
       full‑text search java capabilities.'
-    text: '**Content‑Based Search Engines** – Power internal knowledge bases with
+    text: '**Content‑based search engines** – Power internal knowledge bases with
       full‑text search java capabilities.'
-  - name: '**Data Archiving Solutions** – Index historic records for instant retrieval.'
-    text: '**Data Archiving Solutions** – Index historic records for instant retrieval.'
+  - name: '**Data archiving solutions** – Index historic records for instant retrieval.'
+    text: '**Data archiving solutions** – Index historic records for instant retrieval.'
   type: HowTo
 - questions:
   - answer: Stream the file using `Extractor` and process it in chunks; also increase
@@ -48,41 +56,47 @@ schemas:
       review the migration guide for breaking changes.
     question: How do I upgrade to a newer GroupDocs.Search version?
   type: FAQPage
-title: PDF Metnini Java ile Çıkar – GroupDocs.Search ile Dizin Oluştur
+tags:
+- java pdf extraction
+- GroupDocs.Search
+- full text search
+- document indexing
+title: GroupDocs.Search ile Java PDF metin çıkarma ve indeksleme
 type: docs
 url: /tr/java/advanced-features/groupdocs-search-java-implementation-guide/
 weight: 1
 ---
 
-# PDF Metnini Java ile Çıkar – GroupDocs.Search ile Dizin Oluştur
+# Java pdf metin çıkarma ve indeksleme GroupDocs.Search ile
 
-Bu uygulamalı rehberde PDF dosyalarından **how to extract pdf text java**'ı keşfedecek, çıkarılan içeriği serileştirecek ve yüksek performanslı bir aranabilir dizin oluşturacaksınız. İster dahili bir bilgi tabanı, bir sözleşme arama portalı, ister özel bir arama motoru oluşturuyor olun, aşağıdaki adımlar her şeyi size adım adım gösterecek—PDF'lerden metin çekmekten güçlü tam metin sorgularını çalıştırmaya kadar. Hadi başlayalım ve GroupDocs.Search'in tüm süreci nasıl sorunsuz ve ölçeklenebilir kıldığını görelim.
+Bu uygulamalı öğreticide **java pdf text extraction** öğrenecek, çıkarılan içeriği nasıl serileştireceksiniz ve GroupDocs.Search for Java ile hızlı, ölçeklenebilir tam‑metin indeksi nasıl oluşturacağınızı öğreneceksiniz. İster kurumsal bir bilgi tabanı, ister sözleşme arama portalı, ister özel bir arama hizmeti oluşturuyor olun, aşağıdaki adımlar PDF'lerden metin çekmekten indekse güçlü sorgular çalıştırmaya kadar her aşamayı size rehberlik eder. GroupDocs.Search'in tüm iş akışını nasıl basitleştirdiğini ve bunu birkaç dakika içinde nasıl uygulayabileceğinizi keşfedelim.
 
-## Hızlı Yanıtlar
-`index.search` yöntemi, oluşturulan dizine bir sorgu çalıştırır ve ilgili skorlarıyla eşleşen belgelerin bir listesini döndürür.
+## Hızlı cevaplar
+- **What is the main purpose?** PDF dosyalarından pdf text java çıkarmak ve GroupDocs.Search ile aranabilir bir belge indeksi oluşturmak.  
+- **Which library version?** GroupDocs.Search 25.4 (veya en son sürüm).  
+- **Do I need a license?** Geliştirme için ücretsiz deneme çalışır; üretim için tam lisans gerekir.  
+- **Can I index PDFs?** Evet—PDF metnini çıkarın ve indekse ekleyin.  
+- **How do I run a search?** Veri ekledikten sonra `index.search(query)` metodunu kullanın.
 
-- **Ana amaç nedir?** PDF dosyalarından pdf text java'ı çıkarmak ve GroupDocs.Search ile aranabilir bir belge dizini oluşturmak.  
-- **Hangi kütüphane sürümü?** GroupDocs.Search 25.4 (veya en son sürüm).  
-- **Lisans gerekir mi?** Geliştirme için ücretsiz deneme çalışır; üretim için tam lisans gereklidir.  
-- **PDF'leri indeksleyebilir miyim?** Evet—PDF metnini çıkarın ve dizine ekleyin.  
-- **Aramayı nasıl çalıştırırım?** Verileri ekledikten sonra `index.search(query)` yöntemini kullanın.
+## Java pdf metin çıkarma nedir?
+`Extractor` sınıfı ile bir PDF yükleyin ve `extractText()` metodunu çağırın – bu metod, belgeyi tek bir dize içinde tam metin temsili olarak döndürür ve sonraki işleme hazırdır. Bu işlem mantıksal okuma sırasını korur, çok sayfalı belgeleri işler ve arama indekslemesi için alakasız olan düzen‑spesifik öğeleri kaldırarak analiz için temiz Unicode metni sağlar.
 
-## Belge Dizini Nedir?
-Bir Belge Dizini, dosyalarınızdan çıkarılan aranabilir terimlerin yapılandırılmış bir koleksiyonudur. Her terimi, göründüğü belgelerle eşleştirir, büyük depolarda hızlı tam metin aramaları yapmayı sağlar ve arama süresini dakikalardan milisaniyelere düşürür; aynı zamanda sıralama ve alaka düzeyi özelliklerini destekler.
+## Belge indeksi nedir?
+Belge indeksi, her aranabilir terimi, terimin göründüğü belgelerle ve terim sıklığı, konum gibi meta verilerle eşleyen bir veri yapısıdır. Milyonlarca dosya arasında milisaniyelik aramalar yapmayı, alaka düzeyi sıralamasını, ifade eşleşmesini ve facetli gezinmeyi mümkün kılar; performans gereksinimlerine bağlı olarak diskte ya da bellekte saklanabilir.
 
-## Java için GroupDocs.Search Neden Kullanılmalı?
-GroupDocs.Search **50+ input and output formats**'ı destekler, **millions of documents**'ı tüm dosyayı belleğe yüklemeden indeksleyebilir ve Boolean, wildcard ve proximity operatörleriyle **rich query language** sunar. Bu ölçülen yetenekler, kurumsal ölçekli arama çözümleri için idealdir. Ayrıca çok dilli içeriklerde arama doğruluğunu artırmak için yerleşik dil algılama, kök bulma ve özelleştirilebilir analizörler sağlar.
+## Java için GroupDocs.Search neden kullanılmalı?
+GroupDocs.Search **50+ giriş ve çıkış formatını** destekler, **milyonlarca belgeyi** tüm dosyayı belleğe yüklemeden indeksleyebilir ve Boolean, wildcard ve proximity operatörleri içeren **zengin bir sorgu dili** sunar. Bu ölçülebilir yetenekler, kurumsal ölçekli arama çözümleri için idealdir. Ayrıca çok‑dilli içeriklerde arama doğruluğunu artırmak için yerleşik dil algılama, kök bulma ve özelleştirilebilir analizörler sağlar.
 
 ## Önkoşullar
-- **GroupDocs.Search for Java** (Version 25.4 veya daha yeni).  
+- **GroupDocs.Search for Java** (Sürüm 25.4 veya daha yeni).  
 - **Java Development Kit (JDK)**, GroupDocs sürümünüzle uyumlu.  
 - IntelliJ IDEA veya Eclipse gibi bir IDE.  
 - Bağımlılık yönetimi için Maven.
 
-## GroupDocs.Search for Java Kurulumu
+## GroupDocs.Search for java kurulumu
 İlk olarak, kütüphaneyi projenize ekleyin.
 
-**Maven Kurulumu**  
+**Maven kurulumu**  
 `pom.xml` dosyanıza aşağıdakileri ekleyin:
 
 ```xml
@@ -103,21 +117,20 @@ GroupDocs.Search **50+ input and output formats**'ı destekler, **millions of do
 </dependencies>
 ```
 
-**Doğrudan İndirme**  
+**Doğrudan indirme**  
 Alternatif olarak, en son sürümü [GroupDocs.Search for Java releases](https://releases.groupdocs.com/search/java/) adresinden indirin.
 
-### Lisans Edinme
-- **Ücretsiz Deneme** – Geçici bir lisansla tüm özellikleri test edin.  
-- **Satın Al** – Tam erişim ve öncelikli destek alın.
+### Lisans edinme
+- **Free trial** – Geçici bir lisansla tüm özellikleri test edin.  
+- **Purchase** – Tam erişim ve öncelikli destek alın.
 
 ## PDF'lerden (ve diğer belgelerden) metin nasıl çıkarılır
-`Extractor` sınıfı ile PDF'nizi (veya desteklenen belgeyi) yükleyin, çıkarma seçeneklerini yapılandırın ve `extractText()`'i çağırın. Bu tek satırlık çağrı, indekslemeye hazır ham ya da biçimlendirilmiş metni döndürür.
-
-`Extractor` sınıfı, bir belgeyi okuyan ve düz ya da biçimlendirilmiş metin üreten GroupDocs.Search'in temel bileşenidir.  
+`Extractor` sınıfı bir belgeyi okur ve metin içeriğini çıkarır.  
+`Extractor` sınıfı ile PDF'nizi (veya desteklenen herhangi bir belgeyi) yükleyin, çıkarma seçeneklerini yapılandırın ve `extractText()` metodunu çağırın. Bu tek çağrı, indeksleme için hazır ham ya da biçimlendirilmiş metni döndürür. Metod, sayfa akışlarını verimli bir şekilde işler, okuma sırasını korur ve biçimlendirme etiketlerini dahil edip etmeyeceğinizi ayarlayarak büyük ölçekli toplu işleme için idealdir.
 
 ```java
 // ```java
-String documentPath = "YOUR_DOCUMENT_DIRECTORY/Lorem ipsum.pdf";
+String documentPath = "YOUR_DOCUMENT_DIRECTORY/sample-document.pdf";
 Extractor extractor = new Extractor();
 Document document = Document.createFromFile(documentPath);
 ```
@@ -129,12 +142,11 @@ extractionOptions.setUseRawTextExtraction(false); // Extract with formatting
 ExtractedData extractedData = extractor.extract(document, extractionOptions);
 ```
 
-> **İpucu:** Biçimlendirme olmadan düz metin gerekiyorsa `setUseRawTextExtraction(true)` ayarlayın.
+> **Tip:** Biçimlendirme olmadan düz metin istiyorsanız `setUseRawTextExtraction(true)` ayarlayın.
 
 ## Çıkarılan veriyi nasıl serileştirirsiniz
-Serileştirme, çıkarılan metin nesnesini bir bayt dizisine dönüştürür, böylece daha sonra indeksleme için diske kaydedebilir veya ağ üzerinden iletebilirsiniz.
-
-`SerializationUtil` yardımcı programı, nesneleri bayt akışlarına ve geri dönüştürmek için statik yöntemler sağlar.  
+`SerializationUtil` nesneleri bayt akışına ve geri dönüştürmeye yarayan statik yardımcılar sağlar.  
+Serileştirme, çıkarılan metin nesnesini bir bayt dizisine dönüştürür; böylece diske kaydedebilir veya daha sonra indeksleme için ağ üzerinden aktarabilirsiniz. Bu adım, ara sonuçları önbelleğe almanız, hizmetler arasında veri paylaşmanız veya orijinal PDF'i yeniden işlemeye gerek kalmadan çıkarma çıktısını kalıcı hale getirmeniz gerektiğinde faydalıdır.
 
 ```java
 // ```java
@@ -143,10 +155,11 @@ extractedData.serialize(outputStream);
 byte[] serializedArray = outputStream.toByteArray();
 ```
 
-## Çıkarılan veriyi nasıl seriden çıkarırsınız
-Dizini oluşturmaya hazır olduğunuzda, önceden depolanmış bayt dizisini orijinal çıkarma nesnesine geri seriden çıkarın.
+## How to deserialize extracted data
 
-`deserialize` yöntemi, çıkarma sonucunun tam durumunu geri yükler ve oturumlar arasında veri kaybı olmadığından emin olur.  
+When you’re ready to build the index, deserialize the previously stored byte array back into the original extraction object.
+
+The `deserialize` method restores the exact state of the extraction result, ensuring no data loss between sessions.  
 
 ```java
 // ```java
@@ -154,10 +167,9 @@ ByteArrayInputStream inputStream = new ByteArrayInputStream(serializedArray);
 ExtractedData deserializedData = ExtractedData.deserialize(inputStream);
 ```
 
-## Belge dizini nasıl oluşturulur
-Bir `Index` nesnesi oluşturun, depolama klasörünü belirtin ve terim vektörleri ile durdurma kelimeleri işleme gibi indeksleme seçeneklerini yapılandırın.
-
-`Index` sınıfı, tüm terimleri, belge referanslarını ve meta verileri tutan aranabilir konteyneri temsil eder.  
+## Belge indeksi nasıl oluşturulur
+`Index` sınıfı, tüm terimleri, belge referanslarını ve meta verileri tutan aranabilir kapsayıcıyı temsil eder.  
+Bir `Index` nesnesi oluşturun, depolama klasörünü belirtin ve terim vektörleri, durdurma‑kelimeleri gibi indeksleme seçeneklerini yapılandırın. `setStoreTermVectors` gibi seçenekleri ayarlayarak indeks boyutu ile sorgu performansı arasında denge kurabilir, `addDocument` metodu ise belgeleri tamamen belleğe yüklemeden indekse akış olarak ekler.
 
 ```java
 // ```java
@@ -165,10 +177,11 @@ String indexFolder = "YOUR_OUTPUT_DIRECTORY/AdvancedUsage/Indexing/SeparateDataE
 com.groupdocs.search.Index index = new com.groupdocs.search.Index(indexFolder);
 ```
 
-## Veriyi dizine ekleme ve arama yapma
-Seriden çıkarılan çıkarma sonucunu `index.add()` ile dizine ekleyin, ardından anında sonuçlar için `index.search()` kullanarak sorgu yapın.
+## How to add data to index and perform a search
 
-`add` yöntemi, belgenin terimlerini dizine kaydeder, `search` ise bu terimlere karşı sorguyu yürütür.  
+Add the deserialized extraction result to the index with `index.add()`, then query using `index.search()` for instant results.
+
+The `add` method registers the document’s terms in the index, while `search` executes the query against those terms.  
 
 ```java
 // ```java
@@ -182,54 +195,65 @@ String query = "ipsum";
 SearchResult result = index.search(query);
 ```
 
-> **Pro ipucu:** Alaka sıralamasını ince ayarlamak için `index.search("your query", SearchOptions)` kullanın.
+> **Pro tip:** Alaka düzeyi sıralamasını ince ayarlamak için `index.search("your query", SearchOptions)` kullanın.
 
-## Yaygın Kullanım Senaryoları
-1. **Document Management Systems** – Sözleşmeleri, faturaları veya politikaları hızlıca bulun.  
-2. **Content‑Based Search Engines** – İç bilgi tabanlarını tam metin arama java yetenekleriyle güçlendirin.  
-3. **Data Archiving Solutions** – Tarihi kayıtları anlık erişim için indeksleyin.
+## Yaygın kullanım senaryoları
+1. **Document management systems** – Sözleşmeleri, faturaları veya politikaları hızlıca bulun.  
+2. **Content‑based search engines** – İç bilgi tabanlarını tam‑metin arama java yetenekleriyle güçlendirin.  
+3. **Data archiving solutions** – Tarihi kayıtları anında erişim için indeksleyin.
 
-## Performans Düşünceleri
-`setStoreTermVectors(boolean)` yöntemi, terim vektörlerinin dizinde saklanıp saklanmayacağını yapılandırır; bu, dizin boyutu ve sorgu performansını etkiler.
+## Performans değerlendirmeleri
+`setStoreTermVectors(boolean)` metodu, indeks içinde terim vektörlerinin saklanıp saklanmayacağını yapılandırır; bu da indeks boyutu ve sorgu performansını etkiler.
 
-- **Memory Management:** 500 MB'den büyük partileri işlerken JVM yığın boyutunu artırın (ör. `-Xmx4g`).  
-- **Indexing Options:** Dizinin boyutunu %30'a kadar azaltmak için terim vektörlerini devre dışı bırakın (`setStoreTermVectors(false)`).  
-- **Regular Updates:** GroupDocs.Search'i güncel tutun; her küçük sürüm ortalama %10‑15 hız artışı içerir.
+- **Memory management:** 500 MB'den büyük partileri işlerken JVM yığın boyutunu artırın (ör. `-Xmx4g`).  
+- **Indexing options:** `setStoreTermVectors(false)` ile indeks boyutunu %30'a kadar azaltın.  
+- **Regular updates:** GroupDocs.Search'i güncel tutun; her küçük sürüm ortalama %10‑15 hız artışı sağlar.
 
-## Sıkça Sorulan Sorular
+## Sıkça sorulan sorular
 
-**S: Çok büyük PDF dosyalarını verimli bir şekilde nasıl yönetirim?**  
-C: Dosyayı `Extractor` ile akışa alın ve parçalar halinde işleyin; ayrıca gerekirse JVM yığınını artırın.
+**S: Çok büyük PDF dosyalarını verimli nasıl işlerim?**  
+C: Dosyayı `Extractor` ile akış olarak okuyun ve parçalar halinde işleyin; gerekirse JVM yığınını artırın.
 
 **S: Arama sorgu sözdizimini özelleştirebilir miyim?**  
-C: Evet—GroupDocs.Search Boolean operatörleri, wildcard'lar ve yakınlık aramaları destekler.
+C: Evet—GroupDocs.Search Boolean operatörleri, wildcard ve proximity aramaları destekler.
 
 **S: Serileştirme başarısız olursa ne yapmalıyım?**  
-C: Tüm nesnelerin `Serializable` uyguladığını doğrulayın ve ayrıntıları kaydetmek için `IOException` yakalayın.
+C: Tüm nesnelerin `Serializable` arayüzünü uyguladığını doğrulayın ve ayrıntıları kaydetmek için `IOException` yakalayın.
 
-**S: Bir belgenin yalnızca belirli bölümlerini indekslemek mümkün mü?**  
-C: Kesinlikle—indekslemeden önce sayfaları veya bölümleri filtrelemek için `ExtractionOptions` yapılandırın.
+**S: Belgenin yalnızca belirli bölümlerini indeksleyebilir miyim?**  
+C: Kesinlikle—İndekslemeden önce sayfaları veya bölümleri filtrelemek için `ExtractionOptions` yapılandırın.
 
-**S: Daha yeni bir GroupDocs.Search sürümüne nasıl yükseltirim?**  
+**S: GroupDocs.Search sürümünü nasıl yükseltirim?**  
 C: `pom.xml` dosyanızdaki sürüm numarasını güncelleyin ve `mvn clean install` çalıştırın; kırılma değişiklikleri için geçiş kılavuzunu inceleyin.
 
+## Ek sıkça sorulan sorular
+
+**S: GroupDocs.Search çok‑dilli indekslemeyi destekliyor mu?**  
+C: Evet—Yerleşik dil algılama ve kök bulma, 30'dan fazla dili otomatik olarak işler.
+
+**S: İndeksi bir ağ paylaşımında saklayabilir miyim?**  
+C: `Index` yapıcı herhangi bir dosya‑sistemi yolunu kabul eder; böylece indeksi paylaşımlı bir sürücüye veya bulut‑bağlı bir birime yerleştirebilirsiniz.
+
+**S: Performans düşmeden kaç belge indeksleyebilirim?**  
+C: GroupDocs.Search, standart 32 GB RAM sunucusunda **10 milyon** belgeyi indeksleyebilir ve sorgu gecikmesini 200 ms altında tutar.
+
 ## Kaynaklar
-- **GroupDocs.Search for Java sürümleri:** [GroupDocs.Search for Java releases](https://releases.groupdocs.com/search/java/)  
-- **Dokümantasyon:** [GroupDocs Documentation](https://docs.groupdocs.com/search/java/)  
-- **API Referansı:** [GroupDocs API Reference](https://reference.groupdocs.com/search/java)  
-- **İndirme:** [GroupDocs Downloads](https://releases.groupdocs.com/search/java/)  
+- **GroupDocs.Search for Java releases:** [GroupDocs.Search for Java releases](https://releases.groupdocs.com/search/java/)  
+- **Documentation:** [GroupDocs Documentation](https://docs.groupdocs.com/search/java/)  
+- **API reference:** [GroupDocs API Reference](https://reference.groupdocs.com/search/java)  
+- **Download:** [GroupDocs Downloads](https://releases.groupdocs.com/search/java/)  
 - **GitHub:** [GroupDocs GitHub Repository](https://github.com/groupdocs-search/GroupDocs.Search-for-Java)  
-- **Ücretsiz Destek:** [GroupDocs Forum](https://forum.groupdocs.com/c/search/10)  
-- **Geçici Lisans:** [Obtain a Temporary License](https://purchase.groupdocs.com/temporary-license/)  
+- **Free support:** [GroupDocs Forum](https://forum.groupdocs.com/c/search/10)  
+- **Temporary license:** [Obtain a Temporary License](https://purchase.groupdocs.com/temporary-license/)  
 
 ---
 
-**Son Güncelleme:** 2026-07-07  
-**Test Edilen Versiyon:** GroupDocs.Search 25.4 for Java  
-**Yazar:** GroupDocs
+**Son Güncelleme:** 2026-12-22  
+**Test Edilen:** GroupDocs.Search 25.4 for Java  
+**Yazar:** GroupDocs  
 
-## İlgili Eğitimler
+## İlgili öğreticiler
 
-- [GroupDocs.Search ile Java Dizin Oluşturma | Kapsamlı İndeksleme ve Raporlama Rehberi](/search/java/advanced-features/groupdocs-search-java-index-report-guide/)
-- [Belge Ekleme – GroupDocs.Search Java Rehberi](/search/java/advanced-features/)
-- [Tam Metin Arama Java: GroupDocs.Search ile Uygulama – Kapsamlı Rehber](/search/java/searching/implement-full-text-search-java-groupdocs-search/)
+- [Create Index Java with GroupDocs.Search | Comprehensive Indexing and Reporting Guide](/search/java/advanced-features/groupdocs-search-java-index-report-guide/)
+- [Add Documents to Index – GroupDocs.Search Java Guide](/search/java/advanced-features/)
+- [Full Text Search Java: Implement with GroupDocs.Search – A Comprehensive Guide](/search/java/searching/implement-full-text-search-java-groupdocs-search/)

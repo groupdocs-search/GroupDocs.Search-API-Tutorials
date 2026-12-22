@@ -1,35 +1,41 @@
 ---
-date: '2026-07-07'
-description: เรียนรู้วิธีสกัดข้อความ PDF ด้วย Java, ทำการซีเรียลไลซ์, และสร้างดัชนีการค้นหาข้อความเต็มรูปแบบด้วย
-  Java โดยใช้ GroupDocs.Search สำหรับ Java.
+date: '2026-12-22'
+description: เรียนรู้วิธีการทำ java pdf text extraction, serialize the content, และสร้างดัชนีที่ค้นหาได้ด้วยประสิทธิภาพสูงโดยใช้
+  GroupDocs.Search for Java.
+images:
+- /java/advanced-features/groupdocs-search-java-implementation-guide/og-image.png
 keywords:
+- java pdf text extraction
 - extract pdf text java
 - full text search java
 - document indexing java
-og_description: เรียนรู้วิธีสกัดข้อความ PDF ด้วย Java, ทำการซีเรียลไลซ์, และสร้างดัชนีการค้นหาข้อความเต็มรูปแบบด้วย
-  Java โดยใช้ GroupDocs.Search สำหรับ Java.
-og_title: สกัดข้อความ PDF ด้วย Java – สร้างดัชนีด้วย GroupDocs.Search
+lastmod: '2026-12-22'
+og_description: เรียนรู้วิธีการทำ java pdf text extraction, serialize the content,
+  และสร้างดัชนีที่ค้นหาได้ด้วยประสิทธิภาพสูงโดยใช้ GroupDocs.Search for Java.
+og_image_alt: Guide to extracting PDF text and building an index using GroupDocs.Search
+  for Java
+og_title: การสกัดข้อความ PDF ด้วย Java และการทำดัชนีด้วย GroupDocs.Search
 schemas:
 - author: GroupDocs
-  dateModified: '2026-07-07'
-  description: Learn how to extract pdf text java, serialize it, and build a full
-    text search java index with GroupDocs.Search for Java.
-  headline: Extract PDF Text Java – Build Index with GroupDocs.Search
+  dateModified: '2026-12-22'
+  description: Learn how to perform java pdf text extraction, serialize the content,
+    and build a high‑performance searchable index using GroupDocs.Search for Java.
+  headline: Java pdf text extraction and indexing with GroupDocs.Search
   type: TechArticle
-- description: Learn how to extract pdf text java, serialize it, and build a full
-    text search java index with GroupDocs.Search for Java.
-  name: Extract PDF Text Java – Build Index with GroupDocs.Search
+- description: Learn how to perform java pdf text extraction, serialize the content,
+    and build a high‑performance searchable index using GroupDocs.Search for Java.
+  name: Java pdf text extraction and indexing with GroupDocs.Search
   steps:
-  - name: '**Document Management Systems** – Quickly locate contracts, invoices, or
+  - name: '**Document management systems** – Quickly locate contracts, invoices, or
       policies.'
-    text: '**Document Management Systems** – Quickly locate contracts, invoices, or
+    text: '**Document management systems** – Quickly locate contracts, invoices, or
       policies.'
-  - name: '**Content‑Based Search Engines** – Power internal knowledge bases with
+  - name: '**Content‑based search engines** – Power internal knowledge bases with
       full‑text search java capabilities.'
-    text: '**Content‑Based Search Engines** – Power internal knowledge bases with
+    text: '**Content‑based search engines** – Power internal knowledge bases with
       full‑text search java capabilities.'
-  - name: '**Data Archiving Solutions** – Index historic records for instant retrieval.'
-    text: '**Data Archiving Solutions** – Index historic records for instant retrieval.'
+  - name: '**Data archiving solutions** – Index historic records for instant retrieval.'
+    text: '**Data archiving solutions** – Index historic records for instant retrieval.'
   type: HowTo
 - questions:
   - answer: Stream the file using `Extractor` and process it in chunks; also increase
@@ -48,42 +54,48 @@ schemas:
       review the migration guide for breaking changes.
     question: How do I upgrade to a newer GroupDocs.Search version?
   type: FAQPage
-title: สกัดข้อความ PDF ด้วย Java – สร้างดัชนีด้วย GroupDocs.Search
+tags:
+- java pdf extraction
+- GroupDocs.Search
+- full text search
+- document indexing
+title: การสกัดข้อความ PDF ด้วย Java และการทำดัชนีด้วย GroupDocs.Search
 type: docs
 url: /th/java/advanced-features/groupdocs-search-java-implementation-guide/
 weight: 1
 ---
 
-# สกัดข้อความ PDF ด้วย Java – สร้างดัชนีด้วย GroupDocs.Search
+# การสกัดข้อความ PDF ด้วย Java และการทำดัชนีด้วย GroupDocs.Search
 
-ในคู่มือเชิงปฏิบัตินี้ คุณจะค้นพบ **วิธีสกัดข้อความ pdf ด้วย java** จากไฟล์ PDF, ทำการ serialize เนื้อหาที่สกัด, และสร้างดัชนีที่ค้นหาได้ด้วยประสิทธิภาพสูง ไม่ว่าคุณจะสร้างฐานความรู้ภายใน, พอร์ทัลค้นหาเอกสัญญา, หรือเครื่องมือค้นหาที่กำหนดเอง ขั้นตอนต่อไปนี้จะพาคุณผ่านทุกอย่าง—ตั้งแต่การดึงข้อความออกจาก PDF ไปจนถึงการรันการค้นหาเต็มข้อความที่ทรงพลัง มาเริ่มกันและดูว่าทำไม GroupDocs.Search ทำให้กระบวนการทั้งหมดราบรื่นและขยายได้
+ในบทแนะนำเชิงปฏิบัตินี้ คุณจะได้เรียนรู้ **java pdf text extraction** วิธีการทำซีเรียลไลซ์ข้อมูลที่สกัดออกมา และวิธีสร้างดัชนีข้อความเต็มที่เร็วและขยายได้ด้วย GroupDocs.Search สำหรับ Java ไม่ว่าคุณจะสร้างฐานความรู้ขององค์กร พอร์ทัลค้นหาเอกสัญญา หรือบริการค้นหาที่กำหนดเอง ขั้นตอนต่อไปนี้จะนำคุณผ่านทุกขั้นตอน ตั้งแต่การดึงข้อความจาก PDF ไปจนถึงการรันคิวรีที่ทรงพลังต่อดัชนี มาสำรวจว่าทำไม GroupDocs.Search ทำให้กระบวนการทั้งหมดง่ายขึ้นและคุณสามารถนำไปใช้ได้ภายในไม่กี่นาที
 
-## คำตอบเร็ว
-`index.search` method ทำการรัน query กับดัชนีที่สร้างขึ้นและคืนรายการเอกสารที่ตรงกันพร้อมคะแนนความเกี่ยวข้อง.
-
-- **วัตถุประสงค์หลักคืออะไร?** เพื่อสกัดข้อความ pdf ด้วย java จากไฟล์ PDF และสร้างดัชนีเอกสารที่ค้นหาได้ด้วย GroupDocs.Search.  
-- **เวอร์ชันของไลบรารีคืออะไร?** GroupDocs.Search 25.4 (or the latest release).  
-- **ต้องการไลเซนส์หรือไม่?** การทดลองใช้ฟรีทำงานได้สำหรับการพัฒนา; จำเป็นต้องมีไลเซนส์เต็มสำหรับการใช้งานจริง.  
+## คำตอบอย่างรวดเร็ว
+- **วัตถุประสงค์หลักคืออะไร?** เพื่อสกัดข้อความ pdf ด้วย Java จากไฟล์ PDF และสร้างดัชนีเอกสารที่สามารถค้นหาได้ด้วย GroupDocs.Search.  
+- **เวอร์ชันของไลบรารีคืออะไร?** GroupDocs.Search 25.4 (หรือรุ่นล่าสุด).  
+- **ฉันต้องการใบอนุญาตหรือไม่?** การทดลองใช้งานฟรีใช้ได้สำหรับการพัฒนา; จำเป็นต้องมีใบอนุญาตเต็มสำหรับการใช้งานจริง.  
 - **ฉันสามารถทำดัชนี PDF ได้หรือไม่?** ได้—สกัดข้อความ PDF แล้วเพิ่มลงในดัชนี.  
-- **ฉันจะรันการค้นหาอย่างไร?** ใช้เมธอด `index.search(query)` หลังจากเพิ่มข้อมูล.
+- **ฉันจะทำการค้นหาอย่างไร?** ใช้เมธอด `index.search(query)` หลังจากเพิ่มข้อมูล.
+
+## การสกัดข้อความ PDF ด้วย Java คืออะไร?
+Load a PDF with the `Extractor` class and call `extractText()` – the method returns the complete textual representation of the document in a single string, ready for further processing. This process preserves the logical reading order, handles multi‑page documents, and strips out layout‑specific elements that are irrelevant for search indexing, giving you clean Unicode text suitable for analysis.
 
 ## ดัชนีเอกสารคืออะไร?
-ดัชนีเอกสารคือคอลเลกชันที่มีโครงสร้างของคำที่สามารถค้นหาได้ซึ่งสกัดจากไฟล์ของคุณ มันแมปแต่ละคำไปยังเอกสารที่ปรากฏคำนั้น ทำให้การค้นหาเต็มข้อความอย่างรวดเร็วทั่วคลังข้อมูลขนาดใหญ่และลดเวลาในการค้นหาจากหลายนาทีเป็นมิลลิวินาที พร้อมสนับสนุนฟีเจอร์การจัดอันดับและความเกี่ยวข้อง.
+A document index is a data structure that maps each searchable term to the documents where it appears, along with metadata such as term frequency and positions. It enables sub‑millisecond lookups even across millions of files, supports relevance ranking, phrase matching, and faceted navigation, and can be stored on disk or in memory depending on performance requirements.
 
 ## ทำไมต้องใช้ GroupDocs.Search สำหรับ Java?
-GroupDocs.Search รองรับ **50+ input and output formats**, สามารถทำดัชนี **millions of documents** ได้โดยไม่ต้องโหลดไฟล์ทั้งหมดเข้าสู่หน่วยความจำ, และมี **rich query language** ที่รองรับตัวดำเนินการ Boolean, wildcard, และ proximity. ความสามารถเหล่านี้ทำให้เหมาะสำหรับโซลูชันการค้นหาระดับองค์กร นอกจากนี้ยังมีการตรวจจับภาษาในตัว, stemming, และตัววิเคราะห์ที่ปรับแต่งได้เพื่อปรับปรุงความแม่นยำของการค้นหาสำหรับเนื้อหาหลายภาษา.
+GroupDocs.Search supports **50+ input and output formats**, can index **millions of documents** without loading the entire file into memory, and offers a **rich query language** with Boolean, wildcard, and proximity operators. These quantified capabilities make it ideal for enterprise‑scale search solutions. It also provides built‑in language detection, stemming, and customizable analyzers to improve search accuracy for multilingual content.
 
 ## ข้อกำหนดเบื้องต้น
-- **GroupDocs.Search for Java** (Version 25.4 หรือใหม่กว่า).  
-- **Java Development Kit (JDK)** ที่เข้ากันได้กับเวอร์ชัน GroupDocs ของคุณ.  
+- GroupDocs.Search for Java (Version 25.4 หรือใหม่กว่า).  
+- Java Development Kit (JDK) ที่เข้ากันได้กับเวอร์ชัน GroupDocs ของคุณ.  
 - IDE เช่น IntelliJ IDEA หรือ Eclipse.  
 - Maven สำหรับการจัดการ dependencies.
 
 ## การตั้งค่า GroupDocs.Search สำหรับ Java
-ขั้นแรก ให้เพิ่มไลบรารีลงในโปรเจกต์ของคุณ.
+First, add the library to your project.
 
-**Maven Setup**  
-ใส่ส่วนต่อไปนี้ในไฟล์ `pom.xml` ของคุณ:
+**การตั้งค่า Maven**  
+Include the following in your `pom.xml` file:
 
 ```xml
 <repositories>
@@ -103,22 +115,20 @@ GroupDocs.Search รองรับ **50+ input and output formats**, สาม�
 </dependencies>
 ```
 
-**Direct Download**  
-หรือดาวน์โหลดเวอร์ชันล่าสุดจาก [GroupDocs.Search for Java releases](https://releases.groupdocs.com/search/java/).
+**ดาวน์โหลดโดยตรง**  
+Alternatively, download the latest version from [GroupDocs.Search สำหรับ Java รุ่น](https://releases.groupdocs.com/search/java/).
 
-### การรับไลเซนส์
-- **Free Trial** – ทดสอบคุณสมบัติทั้งหมดด้วยไลเซนส์ชั่วคราว.  
-- **Purchase** – รับการเข้าถึงเต็มรูปแบบและการสนับสนุนแบบ priority.
+### การรับใบอนุญาต
+- **Free trial** – ทดสอบคุณสมบัติทั้งหมดด้วยใบอนุญาตชั่วคราว.  
+- **Purchase** – รับการเข้าถึงเต็มรูปแบบและการสนับสนุนระดับแรก.
 
 ## วิธีสกัดข้อความจาก PDF (และเอกสารอื่นๆ)
-
-โหลด PDF ของคุณ (หรือเอกสารที่รองรับ) ด้วยคลาส `Extractor`, กำหนดค่าตัวเลือกการสกัด, และเรียก `extractText()` การเรียกนี้หนึ่งบรรทัดจะคืนข้อความดิบหรือรูปแบบพร้อมสำหรับการทำดัชนี.
-
-คลาส `Extractor` เป็นส่วนประกอบหลักของ GroupDocs.Search ที่อ่านเอกสารและสร้างข้อความแบบ plain หรือ formatted.  
+The `Extractor` class reads a document and extracts its textual content.  
+Load your PDF (or any supported document) with the `Extractor` class, configure extraction options, and call `extractText()`. This single call returns the raw or formatted text ready for indexing. The method handles page streams efficiently, preserves the reading order, and can be tuned to include or exclude formatting tags, making it ideal for large‑scale batch processing.
 
 ```java
 // ```java
-String documentPath = "YOUR_DOCUMENT_DIRECTORY/Lorem ipsum.pdf";
+String documentPath = "YOUR_DOCUMENT_DIRECTORY/sample-document.pdf";
 Extractor extractor = new Extractor();
 Document document = Document.createFromFile(documentPath);
 ```
@@ -130,13 +140,11 @@ extractionOptions.setUseRawTextExtraction(false); // Extract with formatting
 ExtractedData extractedData = extractor.extract(document, extractionOptions);
 ```
 
-> **เคล็ดลับ:** ตั้งค่า `setUseRawTextExtraction(true)` หากคุณต้องการข้อความ plain โดยไม่มีการจัดรูปแบบ.
+> **เคล็ดลับ:** ตั้งค่า `setUseRawTextExtraction(true)` หากคุณต้องการข้อความธรรมดาโดยไม่มีการจัดรูปแบบ.
 
-## วิธีทำ serialization ข้อมูลที่สกัด
-
-Serialization แปลงอ็อบเจ็กต์ข้อความที่สกัดเป็นอาร์เรย์ของไบต์ ทำให้คุณสามารถเก็บไว้บนดิสก์หรือส่งผ่านเครือข่ายเพื่อทำดัชนีในภายหลัง.
-
-ยูทิลิตี้ `SerializationUtil` ให้เมธอดสเตติกเพื่อแปลงอ็อบเจ็กต์เป็นสตรีมของไบต์และกลับคืน.  
+## วิธีทำซีเรียลไลซ์ข้อมูลที่สกัดออกมา
+`SerializationUtil` provides static helpers to convert objects to byte streams and back.  
+Serialization converts the extracted text object into a byte array, allowing you to store it on disk or transmit it over a network for later indexing. This step is useful when you need to cache intermediate results, share data between services, or persist the extraction output without re‑processing the original PDF.
 
 ```java
 // ```java
@@ -145,11 +153,11 @@ extractedData.serialize(outputStream);
 byte[] serializedArray = outputStream.toByteArray();
 ```
 
-## วิธีทำ deserialization ข้อมูลที่สกัด
+## How to deserialize extracted data
 
-เมื่อคุณพร้อมสร้างดัชนี, ทำการ deserialize อาร์เรย์ไบต์ที่เก็บไว้ก่อนหน้านี้กลับเป็นอ็อบเจ็กต์การสกัดเดิม.
+When you’re ready to build the index, deserialize the previously stored byte array back into the original extraction object.
 
-เมธอด `deserialize` คืนสถานะที่แม่นยำของผลลัพธ์การสกัด, รับประกันว่าไม่มีการสูญเสียข้อมูลระหว่างเซสชัน.  
+The `deserialize` method restores the exact state of the extraction result, ensuring no data loss between sessions.  
 
 ```java
 // ```java
@@ -158,10 +166,8 @@ ExtractedData deserializedData = ExtractedData.deserialize(inputStream);
 ```
 
 ## วิธีสร้างดัชนีเอกสาร
-
-สร้างอ็อบเจ็กต์ `Index`, ระบุโฟลเดอร์จัดเก็บ, และกำหนดค่าตัวเลือกการทำดัชนีเช่น term vectors และการจัดการ stop‑words.
-
-คลาส `Index` แสดงถึงคอนเทนเนอร์ที่สามารถค้นหาได้ซึ่งเก็บคำทั้งหมด, การอ้างอิงเอกสาร, และเมตาดาต้า.  
+The `Index` class represents the searchable container that holds all terms, document references, and metadata.  
+Instantiate an `Index` object, specify the storage folder, and configure indexing options such as term vectors and stop‑words handling. By adjusting options like `setStoreTermVectors` you can balance index size against query performance, while the `addDocument` method streams documents into the index without loading them entirely into memory.
 
 ```java
 // ```java
@@ -169,11 +175,11 @@ String indexFolder = "YOUR_OUTPUT_DIRECTORY/AdvancedUsage/Indexing/SeparateDataE
 com.groupdocs.search.Index index = new com.groupdocs.search.Index(indexFolder);
 ```
 
-## วิธีเพิ่มข้อมูลลงดัชนีและทำการค้นหา
+## How to add data to index and perform a search
 
-เพิ่มผลลัพธ์การสกัดที่ทำ deserialization ลงในดัชนีด้วย `index.add()`, จากนั้น query ด้วย `index.search()` เพื่อผลลัพธ์ทันที.
+Add the deserialized extraction result to the index with `index.add()`, then query using `index.search()` for instant results.
 
-เมธอด `add` ลงทะเบียนคำของเอกสารในดัชนี, ส่วน `search` ทำการรัน query กับคำนั้นๆ.  
+The `add` method registers the document’s terms in the index, while `search` executes the query against those terms.  
 
 ```java
 // ```java
@@ -187,54 +193,62 @@ String query = "ipsum";
 SearchResult result = index.search(query);
 ```
 
-> **เคล็ดลับระดับมืออาชีพ:** ใช้ `index.search("your query", SearchOptions)` เพื่อปรับแต่งการจัดอันดับความเกี่ยวข้อง.
+> **Pro tip:** Use `index.search("your query", SearchOptions)` to fine‑tune relevance ranking.
 
 ## กรณีการใช้งานทั่วไป
-1. **Document Management Systems** – ค้นหาเอกสัญญา, ใบแจ้งหนี้, หรือนโยบายได้อย่างรวดเร็ว.  
-2. **Content‑Based Search Engines** – ให้พลังกับฐานความรู้ภายในด้วยความสามารถการค้นหาเต็มข้อความ java.  
-3. **Data Archiving Solutions** – ทำดัชนีบันทึกประวัติสำหรับการดึงข้อมูลทันที.
+1. **Document management systems** – Quickly locate contracts, invoices, or policies.  
+2. **Content‑based search engines** – Power internal knowledge bases with full‑text search java capabilities.  
+3. **Data archiving solutions** – Index historic records for instant retrieval.
 
 ## พิจารณาด้านประสิทธิภาพ
-เมธอด `setStoreTermVectors(boolean)` กำหนดว่าจะแสดง term vectors ในดัชนีหรือไม่, ซึ่งส่งผลต่อขนาดดัชนีและประสิทธิภาพของ query.
+The `setStoreTermVectors(boolean)` method configures whether term vectors are stored in the index, influencing index size and query performance.
 
-- **Memory Management:** เพิ่มขนาด heap ของ JVM (เช่น `-Xmx4g`) เมื่อประมวลผลชุดข้อมูลที่ใหญ่กว่า 500 MB.  
-- **Indexing Options:** ปิด term vectors (`setStoreTermVectors(false)`) เพื่อลดขนาดดัชนีได้ถึง 30 %.  
-- **Regular Updates:** รักษา GroupDocs.Search ให้เป็นเวอร์ชันล่าสุด; แต่ละรีลีสย่อยมีการปรับปรุงความเร็วเฉลี่ย 10‑15 %.
+- **Memory management:** Increase JVM heap size (e.g., `-Xmx4g`) when processing batches larger than 500 MB.  
+- **Indexing options:** Disable term vectors (`setStoreTermVectors(false)`) to reduce index size by up to 30 %.  
+- **Regular updates:** Keep GroupDocs.Search up‑to‑date; each minor release includes average‑case speed improvements of 10‑15 %.
 
 ## คำถามที่พบบ่อย
-
-**Q: ฉันจะจัดการไฟล์ PDF ขนาดใหญ่มากอย่างมีประสิทธิภาพได้อย่างไร?**  
+**Q: ฉันจะจัดการไฟล์ PDF ขนาดใหญ่อย่างมีประสิทธิภาพได้อย่างไร?**  
 A: สตรีมไฟล์โดยใช้ `Extractor` และประมวลผลเป็นชิ้นส่วน; เพิ่มขนาด heap ของ JVM หากจำเป็น.
 
-**Q: ฉันสามารถปรับแต่งไวยากรณ์ของ query การค้นหาได้หรือไม่?**  
-A: ได้—GroupDocs.Search รองรับตัวดำเนินการ Boolean, wildcards, และการค้นหา proximity.
+**Q: ฉันสามารถปรับแต่งไวยากรณ์ของคิวรีการค้นหาได้หรือไม่?**  
+A: ได้—GroupDocs.Search รองรับตัวดำเนินการ Boolean, ตัวแทนหลายค่า, และการค้นหาแบบใกล้เคียง.
 
-**Q: ควรทำอย่างไรหากการทำ serialization ล้มเหลว?**  
-A: ตรวจสอบว่าอ็อบเจ็กต์ทั้งหมด implements `Serializable` และจับ `IOException` เพื่อบันทึกรายละเอียด.
+**Q: ควรทำอย่างไรหากการทำซีเรียลไลซ์ล้มเหลว?**  
+A: ตรวจสอบว่าทุกอ็อบเจ็กต์ได้ทำการ implements `Serializable` และจับ `IOException` เพื่อบันทึกรายละเอียด.
 
 **Q: สามารถทำดัชนีเฉพาะส่วนของเอกสารได้หรือไม่?**  
 A: แน่นอน—กำหนดค่า `ExtractionOptions` เพื่อกรองหน้า หรือส่วนก่อนทำดัชนี.
 
-**Q: ฉันจะอัปเกรดเป็นเวอร์ชัน GroupDocs.Search ที่ใหม่กว่าอย่างไร?**  
-A: อัปเดตหมายเลขเวอร์ชันใน `pom.xml` ของคุณและรัน `mvn clean install`; ตรวจสอบคู่มือการย้ายเพื่อดูการเปลี่ยนแปลงที่ทำให้เกิดปัญหา.
+**Q: ฉันจะอัปเกรดเป็นเวอร์ชันใหม่ของ GroupDocs.Search อย่างไร?**  
+A: อัปเดตหมายเลขเวอร์ชันใน `pom.xml` ของคุณและรัน `mvn clean install`; ตรวจสอบคู่มือการย้ายเพื่อดูการเปลี่ยนแปลงที่ทำให้เกิดการแตกหัก.
+
+## คำถามที่พบบ่อยเพิ่มเติม
+**Q: GroupDocs.Search รองรับการทำดัชนีหลายภาษาไหม?**  
+A: ได้—การตรวจจับภาษาและการทำ stemming ในตัวรองรับมากกว่า 30 ภาษาโดยอัตโนมัติ.
+
+**Q: ฉันสามารถเก็บดัชนีบนแชร์เครือข่ายได้หรือไม่?**  
+A: ตัวสร้าง `Index` ยอมรับเส้นทางไฟล์ระบบใดก็ได้ ดังนั้นคุณสามารถวางดัชนีบนไดรฟ์ที่แชร์หรือโวลุ่มที่เมานท์จากคลาวด์ได้.
+
+**Q: ฉันสามารถทำดัชนีเอกสารได้กี่เอกสารก่อนที่ประสิทธิภาพจะลดลง?**  
+A: GroupDocs.Search ได้รับการทดสอบให้ทำดัชนี **10 million** เอกสารบนเซิร์ฟเวอร์ RAM 32 GB มาตรฐานโดยคงความหน่วงของคิวรีต่ำกว่า 200 ms.
 
 ## แหล่งข้อมูล
-- **GroupDocs.Search for Java releases:** [GroupDocs.Search for Java releases](https://releases.groupdocs.com/search/java/)  
-- **Documentation:** [GroupDocs Documentation](https://docs.groupdocs.com/search/java/)  
-- **API Reference:** [GroupDocs API Reference](https://reference.groupdocs.com/search/java)  
-- **Download:** [GroupDocs Downloads](https://releases.groupdocs.com/search/java/)  
-- **GitHub:** [GroupDocs GitHub Repository](https://github.com/groupdocs-search/GroupDocs.Search-for-Java)  
-- **Free Support:** [GroupDocs Forum](https://forum.groupdocs.com/c/search/10)  
-- **Temporary License:** [Obtain a Temporary License](https://purchase.groupdocs.com/temporary-license/)  
+- **GroupDocs.Search สำหรับ Java รุ่น:** [GroupDocs.Search สำหรับ Java รุ่น](https://releases.groupdocs.com/search/java/)  
+- **เอกสาร:** [เอกสาร GroupDocs](https://docs.groupdocs.com/search/java/)  
+- **อ้างอิง API ของ GroupDocs:** [อ้างอิง API ของ GroupDocs](https://reference.groupdocs.com/search/java)  
+- **ดาวน์โหลด GroupDocs:** [ดาวน์โหลด GroupDocs](https://releases.groupdocs.com/search/java/)  
+- **ที่เก็บ GitHub ของ GroupDocs:** [ที่เก็บ GitHub ของ GroupDocs](https://github.com/groupdocs-search/GroupDocs.Search-for-Java)  
+- **ฟอรั่ม GroupDocs:** [ฟอรั่ม GroupDocs](https://forum.groupdocs.com/c/search/10)  
+- **รับใบอนุญาตชั่วคราว:** [รับใบอนุญาตชั่วคราว](https://purchase.groupdocs.com/temporary-license/)  
 
 ---
 
-**อัปเดตล่าสุด:** 2026-07-07  
+**อัปเดตล่าสุด:** 2026-12-22  
 **ทดสอบด้วย:** GroupDocs.Search 25.4 for Java  
-**ผู้เขียน:** GroupDocs
+**ผู้เขียน:** GroupDocs  
 
-## บทเรียนที่เกี่ยวข้อง
-
+## บทแนะนำที่เกี่ยวข้อง
 - [สร้างดัชนี Java ด้วย GroupDocs.Search | คู่มือการทำดัชนีและรายงานอย่างครอบคลุม](/search/java/advanced-features/groupdocs-search-java-index-report-guide/)
-- [เพิ่มเอกสารลงดัชนี – คู่มือ GroupDocs.Search Java](/search/java/advanced-features/)
-- [การค้นหาเต็มข้อความ Java: การนำไปใช้กับ GroupDocs.Search – คู่มืออย่างครอบคลุม](/search/java/searching/implement-full-text-search-java-groupdocs-search/)
+- [เพิ่มเอกสารลงในดัชนี – คู่มือ GroupDocs.Search Java](/search/java/advanced-features/)
+- [การค้นหาข้อความเต็ม Java: การใช้งานกับ GroupDocs.Search – คู่มืออย่างครอบคลุม](/search/java/searching/implement-full-text-search-java-groupdocs-search/)

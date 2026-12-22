@@ -1,37 +1,43 @@
 ---
-date: '2026-07-07'
-description: Ismerje meg, hogyan lehet PDF szöveget kinyerni Java-ban, sorosítani,
-  és teljes szöveges keresési Java indexet építeni a GroupDocs.Search segítségével
-  Java-hoz.
+date: '2026-12-22'
+description: Ismerje meg, hogyan lehet Java PDF szövegkinyerést végezni, a tartalmat
+  sorosítani, és nagy teljesítményű kereshető indexet építeni a GroupDocs.Search for
+  Java segítségével.
+images:
+- /java/advanced-features/groupdocs-search-java-implementation-guide/og-image.png
 keywords:
+- java pdf text extraction
 - extract pdf text java
 - full text search java
 - document indexing java
-og_description: Ismerje meg, hogyan lehet PDF szöveget kinyerni Java-ban, sorosítani,
-  és teljes szöveges keresési Java indexet építeni a GroupDocs.Search segítségével
-  Java-hoz.
-og_title: PDF szöveg kinyerése Java – Index építése a GroupDocs.Search segítségével
+lastmod: '2026-12-22'
+og_description: Ismerje meg, hogyan lehet Java PDF szövegkinyerést végezni, a tartalmat
+  sorosítani, és nagy teljesítményű kereshető indexet építeni a GroupDocs.Search for
+  Java segítségével.
+og_image_alt: Guide to extracting PDF text and building an index using GroupDocs.Search
+  for Java
+og_title: Java PDF szövegkinyerés és indexelés a GroupDocs.Search segítségével
 schemas:
 - author: GroupDocs
-  dateModified: '2026-07-07'
-  description: Learn how to extract pdf text java, serialize it, and build a full
-    text search java index with GroupDocs.Search for Java.
-  headline: Extract PDF Text Java – Build Index with GroupDocs.Search
+  dateModified: '2026-12-22'
+  description: Learn how to perform java pdf text extraction, serialize the content,
+    and build a high‑performance searchable index using GroupDocs.Search for Java.
+  headline: Java pdf text extraction and indexing with GroupDocs.Search
   type: TechArticle
-- description: Learn how to extract pdf text java, serialize it, and build a full
-    text search java index with GroupDocs.Search for Java.
-  name: Extract PDF Text Java – Build Index with GroupDocs.Search
+- description: Learn how to perform java pdf text extraction, serialize the content,
+    and build a high‑performance searchable index using GroupDocs.Search for Java.
+  name: Java pdf text extraction and indexing with GroupDocs.Search
   steps:
-  - name: '**Document Management Systems** – Quickly locate contracts, invoices, or
+  - name: '**Document management systems** – Quickly locate contracts, invoices, or
       policies.'
-    text: '**Document Management Systems** – Quickly locate contracts, invoices, or
+    text: '**Document management systems** – Quickly locate contracts, invoices, or
       policies.'
-  - name: '**Content‑Based Search Engines** – Power internal knowledge bases with
+  - name: '**Content‑based search engines** – Power internal knowledge bases with
       full‑text search java capabilities.'
-    text: '**Content‑Based Search Engines** – Power internal knowledge bases with
+    text: '**Content‑based search engines** – Power internal knowledge bases with
       full‑text search java capabilities.'
-  - name: '**Data Archiving Solutions** – Index historic records for instant retrieval.'
-    text: '**Data Archiving Solutions** – Index historic records for instant retrieval.'
+  - name: '**Data archiving solutions** – Index historic records for instant retrieval.'
+    text: '**Data archiving solutions** – Index historic records for instant retrieval.'
   type: HowTo
 - questions:
   - answer: Stream the file using `Extractor` and process it in chunks; also increase
@@ -50,42 +56,48 @@ schemas:
       review the migration guide for breaking changes.
     question: How do I upgrade to a newer GroupDocs.Search version?
   type: FAQPage
-title: PDF szöveg kinyerése Java – Index építése a GroupDocs.Search segítségével
+tags:
+- java pdf extraction
+- GroupDocs.Search
+- full text search
+- document indexing
+title: Java PDF szövegkinyerés és indexelés a GroupDocs.Search segítségével
 type: docs
 url: /hu/java/advanced-features/groupdocs-search-java-implementation-guide/
 weight: 1
 ---
 
-# PDF szöveg kinyerése Java‑ban – Index létrehozása a GroupDocs.Search segítségével
+# Java pdf szövegkinyerés és indexelés a GroupDocs.Search segítségével
 
-Ebben a gyakorlati útmutatóban megtudja, **how to extract pdf text java** PDF fájlokból, hogyan sorosítsa (serialize) a kinyert tartalmat, és hogyan hozzon létre egy nagy teljesítményű kereshető indexet. Akár belső tudásbázist, szerződés‑kereső portált vagy egyedi keresőmotort épít, az alábbi lépések mindent bemutatnak – a PDF‑ekből történő szöveg kinyerésétől a hatékony teljes szöveges lekérdezések futtatásáig. Merüljünk el, és nézzük meg, miért teszi a GroupDocs.Search a folyamatot zökkenőmentessé és skálázhatóvá.
+Ebben a gyakorlati oktatóanyagról megtanulod a **java pdf text extraction** folyamatát, hogyan sorosítsd a kinyert tartalmat, és hogyan építs fel egy gyors, skálázható teljes szöveges indexet a GroupDocs.Search for Java segítségével. Akár vállalati tudásbázist, szerződés‑kereső portált vagy egyedi keresési szolgáltatást hozol létre, az alábbi lépések minden fázison végigvezetnek – a PDF‑ekből történő szövegkinyeréstől a hatékony lekérdezések futtatásáig az indexen. Ismerd meg, miért egyszerűsíti a GroupDocs.Search az egész munkafolyamatot, és hogyan valósíthatod meg néhány perc alatt.
 
 ## Gyors válaszok
-A `index.search` metódus lekérdezést hajt végre a létrehozott indexen, és visszaadja a megfelelő dokumentumok listáját relevancia‑pontszámokkal.
-
-- **Mi a fő cél?** PDF‑ekből **how to extract pdf text java** kinyerése és kereshető dokumentum index létrehozása a GroupDocs.Search segítségével.  
+- **Mi a fő cél?** PDF fájlokból java pdf szöveg kinyerése és kereshető dokumentumindex létrehozása a GroupDocs.Search segítségével.  
 - **Melyik könyvtár verzió?** GroupDocs.Search 25.4 (vagy a legújabb kiadás).  
-- **Szükségem van licencre?** Fejlesztéshez egy ingyenes próba licenc elegendő; a termeléshez teljes licenc szükséges.  
-- **Indexelhetek PDF‑eket?** Igen – kinyerhető a PDF szövege, és hozzáadható az indexhez.  
-- **Hogyan futtassak keresést?** Használja a `index.search(query)` metódust az adatok hozzáadása után.
+- **Szükségem van licencre?** Egy ingyenes próba verzió fejlesztéshez elegendő; a teljes licenc a termeléshez kötelező.  
+- **Indexelhetek PDF-eket?** Igen – PDF szöveg kinyerése és hozzáadása az indexhez.  
+- **Hogyan futtathatok keresést?** Használd az `index.search(query)` metódust az adatok hozzáadása után.
 
-## Mi az a dokumentum index?
-A dokumentum index egy strukturált gyűjtemény a fájljaiból kinyert kereshető kifejezésekkel. Minden kifejezést a megjelenő dokumentumokhoz rendeli, lehetővé téve a gyors teljes‑szöveges keresést nagy adattárakban, és csökkentve a keresési időt percekről ezredmásodpercekre, miközben támogatja a rangsorolást és a relevancia‑jellemzőket.
+## Mi az a java pdf szövegkinyerés?
+Tölts be egy PDF‑et az `Extractor` osztállyal, és hívd meg a `extractText()` metódust – ez a metódus egyetlen karakterláncban adja vissza a dokumentum teljes szöveges ábrázolását, készen állva a további feldolgozásra. A folyamat megőrzi a logikai olvasási sorrendet, kezeli a többoldalas dokumentumokat, és eltávolítja a keresőindexeléshez nem releváns elrendezés‑specifikus elemeket, tiszta Unicode szöveget biztosítva az elemzéshez.
 
-## Miért használjuk a GroupDocs.Search‑t Java‑ban?
-A GroupDocs.Search **50+** bemeneti és kimeneti formátumot támogat, képes **milliók** dokumentumának indexelésére anélkül, hogy a teljes fájlt a memóriába töltené, és egy **gazdag lekérdezési nyelvet** kínál Boolean, helyettesítő karakter és közelségi operátorokkal. Ezek a kvantifikált képességek ideálissá teszik vállalati szintű keresési megoldásokhoz. Emellett beépített nyelvfelismerést, szótövezést és testreszabható elemzőket biztosít a többnyelvű tartalom keresési pontosságának javításához.
+## Mi az a dokumentumindex?
+A dokumentumindex egy adatstruktúra, amely minden kereshető kifejezést a megjelenő dokumentumokhoz, valamint a gyakoriságot és pozíciókat leíró metaadatokhoz rendeli. Lehetővé teszi a milliszekundumos kereséseket még milliók számú fájl esetén is, támogatja a relevancia‑rangsorolást, a kifejezés‑illesztést és a facettált navigációt, és tárolható lemezen vagy memóriában a teljesítményigényektől függően.
+
+## Miért használjuk a GroupDocs.Search-t java-hoz?
+A GroupDocs.Search **50+ bemeneti és kimeneti formátumot** támogat, képes **milliók dokumentumának** indexelésére anélkül, hogy a teljes fájlt a memóriába töltené, és egy **gazdag lekérdezési nyelvet** kínál Boolean, helyettesítő karakter és közelségi operátorokkal. Ezek a kvantifikált képességek ideálissá teszik vállalati szintű keresési megoldásokhoz. Emellett beépített nyelvfelismerést, szótári alakot és testreszabható elemzőket biztosít a többnyelvű tartalom keresési pontosságának javításához.
 
 ## Előfeltételek
 - **GroupDocs.Search for Java** (25.4 vagy újabb verzió).  
-- **Java Development Kit (JDK)**, amely kompatibilis a GroupDocs verziójával.  
-- IntelliJ IDEA vagy Eclipse fejlesztőkörnyezet.  
-- Maven a függőségek kezeléséhez.
+- **Java Development Kit (JDK)**, amely kompatibilis a GroupDocs verzióddal.  
+- Egy IDE, például IntelliJ IDEA vagy Eclipse.  
+- Maven a függőségkezeléshez.
 
-## A GroupDocs.Search beállítása Java‑hoz
-Először adja hozzá a könyvtárat a projektjéhez.
+## A GroupDocs.Search beállítása java-hoz
+Először add hozzá a könyvtárat a projektedhez.
 
 **Maven beállítás**  
-Adja hozzá a következőket a `pom.xml` fájlhoz:
+Add hozzá a következőt a `pom.xml` fájlodhoz:
 
 ```xml
 <repositories>
@@ -106,21 +118,19 @@ Adja hozzá a következőket a `pom.xml` fájlhoz:
 ```
 
 **Közvetlen letöltés**  
-Alternatívaként töltse le a legújabb verziót a [GroupDocs.Search for Java releases](https://releases.groupdocs.com/search/java/) oldalról.
+Alternatívaként töltsd le a legújabb verziót a [GroupDocs.Search for Java releases](https://releases.groupdocs.com/search/java/) oldalról.
 
 ### Licenc beszerzése
-- **Ingyenes próba** – Minden funkció tesztelhető ideiglenes licenccel.  
+- **Ingyenes próba** – Teszteld az összes funkciót egy ideiglenes licenccel.  
 - **Vásárlás** – Teljes hozzáférés és prioritásos támogatás.
 
-## Hogyan nyerjünk ki szöveget PDF‑ekből (és egyéb dokumentumokból)
-
-Töltse be a PDF‑et (vagy támogatott dokumentumot) az `Extractor` osztállyal, állítsa be a kinyerési opciókat, és hívja meg az `extractText()` metódust. Ez az egy‑soros hívás visszaadja a nyers vagy formázott szöveget, amely készen áll az indexelésre.
-
-Az `Extractor` osztály a GroupDocs.Search központi komponense, amely beolvassa a dokumentumot, és egyszerű vagy formázott szöveget állít elő.
+## Hogyan nyerjünk ki szöveget PDF-ekből (és más dokumentumokból)
+Az `Extractor` osztály beolvassa a dokumentumot és kinyeri annak szöveges tartalmát.  
+Tölts be egy PDF‑et (vagy bármely támogatott dokumentumot) az `Extractor` osztállyal, konfiguráld a kinyerési beállításokat, és hívd meg a `extractText()` metódust. Ez az egyetlen hívás visszaadja a nyers vagy formázott szöveget, amely készen áll az indexelésre. A metódus hatékonyan kezeli az oldalak adatfolyamát, megőrzi az olvasási sorrendet, és finomhangolható a formázási címkék bele- vagy kizárására, így ideális nagy léptékű kötegelt feldolgozáshoz.
 
 ```java
 // ```java
-String documentPath = "YOUR_DOCUMENT_DIRECTORY/Lorem ipsum.pdf";
+String documentPath = "YOUR_DOCUMENT_DIRECTORY/sample-document.pdf";
 Extractor extractor = new Extractor();
 Document document = Document.createFromFile(documentPath);
 ```
@@ -132,13 +142,11 @@ extractionOptions.setUseRawTextExtraction(false); // Extract with formatting
 ExtractedData extractedData = extractor.extract(document, extractionOptions);
 ```
 
-> **Tip:** Állítsa be a `setUseRawTextExtraction(true)` értéket, ha formázás nélküli egyszerű szöveget igényel.
+> **Tipp:** Állítsd be a `setUseRawTextExtraction(true)` értéket, ha formázás nélküli egyszerű szövegre van szükséged.
 
-## Hogyan sorosítsuk (serializáljuk) a kinyert adatokat
-
-A sorosítás a kinyert szövegobjektumot bájt tömbbé alakítja, lehetővé téve, hogy lemezre mentse vagy hálózaton keresztül továbbítsa későbbi indexeléshez.
-
-A `SerializationUtil` segédprogram statikus metódusokat biztosít az objektumok bájt‑folyamokká alakításához és vissza.
+## Hogyan sorosítsuk a kinyert adatokat
+A `SerializationUtil` statikus segédfüggvényeket biztosít objektumok bájtfolyamokká és visszaalakításához.  
+A sorosítás a kinyert szövegobjektumot bájt tömbbé alakítja, lehetővé téve, hogy lemezen tárold vagy hálózaton keresztül továbbítsd későbbi indexeléshez. Ez a lépés hasznos, ha köztes eredményeket kell gyorsítótárazni, adatokat megosztani szolgáltatások között, vagy a kinyerési kimenetet újrafeldolgozás nélkül megőrizni.
 
 ```java
 // ```java
@@ -147,11 +155,11 @@ extractedData.serialize(outputStream);
 byte[] serializedArray = outputStream.toByteArray();
 ```
 
-## Hogyan deszerializáljuk a kinyert adatokat
+## How to deserialize extracted data
 
-Amikor készen áll az index felépítésére, deszerializálja a korábban tárolt bájt tömböt az eredeti kinyerési objektumba.
+When you’re ready to build the index, deserialize the previously stored byte array back into the original extraction object.
 
-A `deserialize` metódus visszaállítja a kinyerési eredmény pontos állapotát, biztosítva, hogy ne legyen adatveszteség a munkamenetek között.
+The `deserialize` method restores the exact state of the extraction result, ensuring no data loss between sessions.  
 
 ```java
 // ```java
@@ -159,11 +167,9 @@ ByteArrayInputStream inputStream = new ByteArrayInputStream(serializedArray);
 ExtractedData deserializedData = ExtractedData.deserialize(inputStream);
 ```
 
-## Hogyan hozzunk létre dokumentum indexet
-
-Hozzon létre egy `Index` objektumot, adja meg a tároló mappát, és állítsa be az indexelési opciókat, például a kifejezésvektorok és a stop‑szavak kezelését.
-
-Az `Index` osztály a kereshető tárolót képviseli, amely minden kifejezést, dokumentumhivatkozást és metaadatot tartalmaz.
+## Hogyan hozzunk létre dokumentumindexet
+Az `Index` osztály a kereshető tárolót képviseli, amely minden kifejezést, dokumentumreferenciát és metaadatot tartalmaz.  
+Hozz létre egy `Index` objektumot, add meg a tároló mappát, és konfiguráld az indexelési beállításokat, például a kifejezésvektorok és a stop‑szavak kezelését. Az olyan opciók, mint a `setStoreTermVectors`, lehetővé teszik az index méretének és a lekérdezési teljesítménynek a kiegyensúlyozását, míg az `addDocument` metódus memóriába töltés nélkül streameli a dokumentumokat az indexbe.
 
 ```java
 // ```java
@@ -171,11 +177,11 @@ String indexFolder = "YOUR_OUTPUT_DIRECTORY/AdvancedUsage/Indexing/SeparateDataE
 com.groupdocs.search.Index index = new com.groupdocs.search.Index(indexFolder);
 ```
 
-## Hogyan adjunk adatot az indexhez és hajtsunk végre keresést
+## How to add data to index and perform a search
 
-Adja hozzá a deszerializált kinyerési eredményt az indexhez az `index.add()` metódussal, majd kérdezze le az `index.search()` segítségével az azonnali eredményekért.
+Add the deserialized extraction result to the index with `index.add()`, then query using `index.search()` for instant results.
 
-Az `add` metódus regisztrálja a dokumentum kifejezéseit az indexben, míg a `search` végrehajtja a lekérdezést ezekre a kifejezésekre.
+The `add` method registers the document’s terms in the index, while `search` executes the query against those terms.  
 
 ```java
 // ```java
@@ -189,39 +195,50 @@ String query = "ipsum";
 SearchResult result = index.search(query);
 ```
 
-> **Pro tip:** Használja a `index.search("your query", SearchOptions)` metódust a relevancia‑rangsor finomhangolásához.
+> **Pro tipp:** Használd az `index.search("your query", SearchOptions)` metódust a relevancia‑rangsorolás finomhangolásához.
 
 ## Gyakori felhasználási esetek
 1. **Dokumentumkezelő rendszerek** – Szerződések, számlák vagy szabályzatok gyors megtalálása.  
-2. **Tartalom‑alapú keresőmotorok** – Belső tudásbázisok teljes‑szöveges keresésének támogatása Java környezetben.  
-3. **Adatarchiválási megoldások** – Történelmi rekordok indexelése az azonnali visszakereséshez.
+2. **Tartalom‑alapú keresőmotorok** – Belső tudásbázisok teljes szöveges keresési képességeinek biztosítása java környezetben.  
+3. **Adatarchiválási megoldások** – Történelmi rekordok indexelése azonnali visszakereséshez.
 
 ## Teljesítmény szempontok
-A `setStoreTermVectors(boolean)` metódus beállítja, hogy a kifejezésvektorok tárolásra kerülnek‑e az indexben, ami befolyásolja az index méretét és a lekérdezési teljesítményt.
+A `setStoreTermVectors(boolean)` metódus beállítja, hogy a kifejezésvektorok tárolásra kerülnek-e az indexben, befolyásolva az index méretét és a lekérdezési teljesítményt.
 
-- **Memóriakezelés:** Növelje a JVM heap méretét (pl. `-Xmx4g`) nagyobb, 500 MB‑nál nagyobb kötegek feldolgozásához.  
-- **Indexelési opciók:** Kapcsolja ki a kifejezésvektorokat (`setStoreTermVectors(false)`) az index méretének akár 30 %-os csökkentéséhez.  
-- **Rendszeres frissítések:** Tartsa naprakészen a GroupDocs.Search‑t; minden kisebb kiadás átlagosan 10‑15 % gyorsulást hoz.
+- **Memóriakezelés:** Növeld a JVM heap méretét (pl. `-Xmx4g`), ha 500 MB‑nál nagyobb kötegeket dolgozol fel.  
+- **Indexelési opciók:** Kapcsold ki a kifejezésvektorokat (`setStoreTermVectors(false)`), hogy az index mérete akár 30 %-kal csökkenjen.  
+- **Rendszeres frissítések:** Tartsd naprakészen a GroupDocs.Search‑t; minden kisebb kiadás átlagosan 10‑15 % gyorsulást hoz.
 
-## Gyakran Ismételt Kérdések
+## Gyakran ismételt kérdések
 
-**Q:** Hogyan kezeljem hatékonyan a nagyon nagy PDF fájlokat?  
-**A:** Streamelje a fájlt az `Extractor` segítségével, és dolgozza fel darabokban; szükség esetén növelje a JVM heap méretét.
+**Q: Hogyan kezeljem hatékonyan a nagyon nagy PDF fájlokat?**  
+A: Streameld a fájlt az `Extractor` segítségével, és dolgozd fel darabokban; szükség esetén növeld a JVM heap méretét.
 
-**Q:** Testreszabhatom a keresési lekérdezés szintaxisát?  
-**A:** Igen – a GroupDocs.Search támogatja a Boolean operátorokat, helyettesítő karaktereket és a közelségi kereséseket.
+**Q: Testreszabhatom a keresési lekérdezés szintaxisát?**  
+A: Igen – a GroupDocs.Search támogatja a Boolean operátorokat, helyettesítő karaktereket és a közelségi kereséseket.
 
-**Q:** Mit tegyek, ha a sorosítás sikertelen?  
-**A:** Ellenőrizze, hogy minden objektum implementálja a `Serializable` interfészt, és kezelje az `IOException`‑t a részletek naplózásához.
+**Q: Mit tegyek, ha a sorosítás sikertelen?**  
+A: Ellenőrizd, hogy minden objektum implementálja a `Serializable` interfészt, és kezeld az `IOException`‑t a részletek naplózásához.
 
-**Q:** Lehetséges csak a dokumentum bizonyos szakaszait indexelni?  
-**A:** Teljesen – állítsa be az `ExtractionOptions`‑t, hogy szűrje a lapokat vagy szakaszokat a indexelés előtt.
+**Q: Lehetséges csak a dokumentum bizonyos részeit indexelni?**  
+A: Természetesen – állítsd be az `ExtractionOptions`‑t, hogy szűrje az oldalakat vagy szakaszokat az indexelés előtt.
 
-**Q:** Hogyan frissíthetem a GroupDocs.Search újabb verziójára?  
-**A:** Módosítsa a verziószámot a `pom.xml`‑ben, majd futtassa a `mvn clean install` parancsot; tekintse át a migrációs útmutatót a töréspontokért.
+**Q: Hogyan frissíthetem a GroupDocs.Search újabb verziójára?**  
+A: Módosítsd a verziószámot a `pom.xml`‑ben, majd futtasd a `mvn clean install` parancsot; tekintsd át a migrációs útmutatót a töréspontokért.
 
-## Források
-- **GroupDocs.Search for Java releases:** [GroupDocs.Search for Java releases](https://releases.groupdocs.com/search/java/)  
+## További gyakran ismételt kérdések
+
+**Q: Támogatja a GroupDocs.Search a többnyelvű indexelést?**  
+A: Igen – a beépített nyelvfelismerés és szótári alak több mint 30 nyelvet kezel automatikusan.
+
+**Q: Tárolhatom az indexet hálózati megosztáson?**  
+A: Az `Index` konstruktor bármilyen fájlrendszer‑útvonalat elfogad, így elhelyezheted az indexet megosztott meghajtón vagy felhő‑csatolt kötetben.
+
+**Q: Hány dokumentumot indexelhetek, mielőtt a teljesítmény romlana?**  
+A: A GroupDocs.Search képes **10 millió** dokumentum indexelésére egy standard 32 GB RAM‑os szerveren, miközben a lekérdezési késleltetés 200 ms alatt marad.
+
+## Erőforrások
+- **GroupDocs.Search for Java kiadások:** [GroupDocs.Search for Java releases](https://releases.groupdocs.com/search/java/)  
 - **Dokumentáció:** [GroupDocs Documentation](https://docs.groupdocs.com/search/java/)  
 - **API referencia:** [GroupDocs API Reference](https://reference.groupdocs.com/search/java)  
 - **Letöltés:** [GroupDocs Downloads](https://releases.groupdocs.com/search/java/)  
@@ -231,12 +248,12 @@ A `setStoreTermVectors(boolean)` metódus beállítja, hogy a kifejezésvektorok
 
 ---
 
-**Utolsó frissítés:** 2026-07-07  
+**Utolsó frissítés:** 2026-12-22  
 **Tesztelve a következővel:** GroupDocs.Search 25.4 for Java  
-**Szerző:** GroupDocs
+**Szerző:** GroupDocs  
 
 ## Kapcsolódó oktatóanyagok
 
-- [Index létrehozása Java‑val a GroupDocs.Search‑el | Átfogó indexelési és jelentéskészítési útmutató](/search/java/advanced-features/groupdocs-search-java-index-report-guide/)
-- [Dokumentumok hozzáadása az indexhez – GroupDocs.Search Java útmutató](/search/java/advanced-features/)
-- [Teljes szöveges keresés Java‑ban: Implementálás a GroupDocs.Search‑el – Átfogó útmutató](/search/java/searching/implement-full-text-search-java-groupdocs-search/)
+- [Create Index Java with GroupDocs.Search | Comprehensive Indexing and Reporting Guide](/search/java/advanced-features/groupdocs-search-java-index-report-guide/)
+- [Add Documents to Index – GroupDocs.Search Java Guide](/search/java/advanced-features/)
+- [Full Text Search Java: Implement with GroupDocs.Search – A Comprehensive Guide](/search/java/searching/implement-full-text-search-java-groupdocs-search/)

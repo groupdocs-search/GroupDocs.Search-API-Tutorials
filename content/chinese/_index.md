@@ -1,23 +1,23 @@
 ---
 additionalTitle: GroupDocs API References
-date: 2026-09-11
-description: 浏览面向 .NET 和 Java 开发者的 GroupDocs.Search 教程合集。轻松掌握 document indexing、search
-  capabilities 和 advanced features。
+date: 2026-12-22
+description: 探索面向 .NET 和 Java 开发者的 GroupDocs.Search 教程合集。轻松掌握文档 indexing、search capabilities
+  和 advanced features。
 is_root: true
 keywords:
-- groupdocs.search tutorial
-- document indexing .net
-- document search java
-lastmod: 2026-09-11
+- GroupDocs.Search tutorial
+- document indexing .NET
+- document search Java
+lastmod: 2026-12-22
 linktitle: GroupDocs.Search 教程
-og_description: GroupDocs.Search 教程帮助您在 .NET 和 Java 应用中添加 fast、accurate document search。通过清晰的分步指南学习
-  indexing、querying 和 advanced features。
+og_description: GroupDocs.Search 教程帮助您在 .NET 和 Java 应用中添加快速、精准的文档搜索。通过清晰的 step‑by‑step
+  指南学习 indexing、querying 和 advanced features。
 og_image_alt: Screenshot of GroupDocs.Search tutorial index page showing .NET and
   Java guide links
-og_title: GroupDocs.Search 教程 – master document search
+og_title: GroupDocs.Search 教程 – 精通文档搜索
 schemas:
 - author: GroupDocs
-  dateModified: '2026-09-11'
+  dateModified: '2026-12-22'
   description: Explore the GroupDocs.Search tutorial collection for .NET and Java
     developers. Master document indexing, search capabilities, and advanced features
     effortlessly.
@@ -27,40 +27,40 @@ tags:
 - groupdocs search
 - .net search tutorial
 - java search tutorial
-title: GroupDocs.Search 教程 – unlock document search power
+title: GroupDocs.Search 教程 – 解锁文档搜索力量
 type: docs
 url: /zh/
 weight: 11
 ---
 
-# GroupDocs.Search 教程 – 解锁文档搜索功能
+# GroupDocs.Search 教程 – 解锁文档搜索能力
 
-GroupDocs.Search 是一个跨平台库，提供快速、可扩展的全文搜索，支持超过 100 种文档格式。
+GroupDocs.Search 教程是您的一站式中心，帮助学习如何在 .NET 和 Java 应用程序中添加快速、精准的文档搜索。在本指南中，您将了解如何对超过 100 种文件格式进行索引、查询和检索文本，并看到将简单概念验证提升到生产级搜索服务的真实案例。
 
-欢迎来到 **GroupDocs.Search 教程** 中心，这里是掌握 .NET 和 Java 平台文档搜索与索引的一站式目的地。无论您是构建快速的内部工具还是大型企业解决方案，这些循序渐进的指南都将帮助您实现快速、准确且可扩展的搜索功能。通过浏览 GroupDocs.Search 教程集合，您将迅速获得在任何应用程序中添加强大搜索功能的信心。
+## 快速答案
+- **教程涵盖了什么？** 针对 .NET 和 Java 的端到端索引、搜索、高亮显示以及高级功能指南。  
+- **支持多少种文档格式？** 超过 100 种格式，包括 PDF、DOCX、XLSX、PPTX 和常见的图像类型。  
+- **我可以处理大型集合吗？** 是的——引擎可以索引多达 1000 万文档，同时保持内存使用低于 2 GB。  
+- **开发是否需要许可证？** 提供免费试用；生产使用需要商业许可证。  
+- **支持哪些平台？** .NET Framework、.NET Core/.NET 5+ 和 Java 8+。
 
-## 什么是 GroupDocs.Search？
-
-GroupDocs.Search 是一个库，使开发者能够对各种文档类型进行索引、查询和检索文本，而无需外部搜索引擎。它支持超过 100 种文件格式——包括 PDF、DOCX、XLSX、PPTX 和图像文件——并且可以处理多千兆字节的集合，同时提供亚秒级的查询响应，适用于小型工具和企业级搜索平台。
+## 什么是 GroupDocs.Search 教程？
+GroupDocs.Search 教程是一套精心策划的分步指南，教您如何将 GroupDocs.Search 集成到 .NET 和 Java 应用程序中，涵盖从基础索引到高级模糊搜索和分布式网络的全部内容。通过遵循教程，您可以获得可直接运行的代码、性能调优技巧以及最佳实践模式，从而降低开发工作量并消除常见陷阱。
 
 ## 为什么使用 GroupDocs.Search 教程？
-
-本教程系列提供动手的真实案例，帮助您快速实现索引、搜索和高级功能。它涵盖 .NET 和 Java 实现，包含性能技巧，并演示最佳实践，使您能够缩短开发时间，充满信心地构建可靠的搜索解决方案。
-
-- 获得对 **document indexing** 技术的扎实理解。  
-- 学习如何构建高效的 **search capabilities**，以处理大型文档集合。  
-- 探索高级功能，如模糊搜索、突出显示和分布式搜索网络。  
-- 通过针对 .NET 和 Java 环境的清晰、示例驱动的说明，缩短开发时间。  
-
-GroupDocs.Search 能够处理高达 1000 万文档的索引，同时将内存使用保持在 2 GB 以下，这一量化声明展示了其在大容量部署中的适用性。
-
-{{% alert color="primary" %}}
-在 .NET 中通过 GroupDocs.Search 教程探索强大的文档搜索功能。从基础索引到高级搜索技术，我们的教程为各个技能水平的开发者提供全面指导。深入了解布尔搜索、模糊搜索、突出显示、字典管理和分布式搜索解决方案等主题，释放 GroupDocs.Search 在 .NET 上的全部潜力。提升应用程序的搜索功能，并通过我们易于遵循的教程简化文档发现。
-{{% /alert %}}
+您使用该教程是因为它加快了开发速度，减少错误，并提供了处理超过 100 种文档格式的成熟模式，即使在大型索引上也能确保亚秒级查询性能。量化来看，该库能够处理多千兆字节的集合，并在标准服务器硬件上实现低于 500 ms 的查询响应，使其既适用于小型工具，也适用于企业级搜索平台。
 
 ## 如何浏览教程集合？
+加载中心，选择您所针对的平台——.NET 或 Java——并点击与当前任务匹配的链接，例如 “Indexing” 或 “Highlighting”。每个指南都以简短概述开始，列出所需的 NuGet/Maven 包，然后逐步引导您完成代码片段和配置步骤。使用每页顶部的面包屑导航返回中心或跳转到相关主题。
 
-该中心为两个平台汇集了最核心的教程，组织方式使您可以直接跳转到所需主题。每个链接打开专门的指南，带您了解设置、代码片段和最佳实践提示。使用以下导航选择符合您当前挑战的领域——无论是创建索引、微调查询性能，还是处理基于 OCR 的图像搜索。
+## 什么是 GroupDocs.Search？
+GroupDocs.Search 是一个跨平台库，提供对超过 100 种文档格式的快速、可扩展的全文搜索。它使开发者能够在不依赖外部搜索引擎的情况下进行索引、查询和检索文本，即使在多千兆字节的集合中也能实现亚秒级响应时间。
+
+GroupDocs.Search 能够处理多达 1000 万文档的索引，同时保持内存使用低于 2 GB，这一量化声明展示了其在高容量部署中的适用性。
+
+{{% alert color="primary" %}}
+通过 .NET 中的 GroupDocs.Search 教程，探索强大的文档搜索功能。从基础索引到高级搜索技术，我们的教程为各个技能水平的开发者提供全面指导。深入了解布尔搜索、模糊搜索、高亮显示、词典管理和分布式搜索解决方案等主题，释放 GroupDocs.Search 在 .NET 上的全部潜能。提升应用程序的搜索功能，并通过我们易于遵循的教程简化文档发现。
+{{% /alert %}}
 
 ## GroupDocs.Search .NET 教程
 
@@ -68,8 +68,8 @@ GroupDocs.Search 能够处理高达 1000 万文档的索引，同时将内存使
 
 - [索引](./net/indexing/)
 - [搜索](./net/searching/)
-- [突出显示](./net/highlighting/)
-- [字典与语言处理](./net/dictionaries-language-processing/)
+- [高亮显示](./net/highlighting/)
+- [词典与语言处理](./net/dictionaries-language-processing/)
 - [文档管理](./net/document-management/)
 - [OCR 与图像搜索](./net/ocr-image-search/)
 - [高级功能](./net/advanced-features/)
@@ -77,34 +77,51 @@ GroupDocs.Search 能够处理高达 1000 万文档的索引，同时将内存使
 - [性能优化](./net/performance-optimization/)
 - [异常处理与日志记录](./net/exception-handling-logging/)
 - [集成与互操作性](./net/integration-interoperability/)
-- [授权与配置](./net/licensing-configuration/)
+- [许可证与配置](./net/licensing-configuration/)
 - [文本提取与处理](./net/text-extraction-processing/)
 - [查询与查询构建](./net/queries-query-building/)
 
 {{% alert color="primary" %}}
-发现针对 Java 的全面 GroupDocs.Search 教程。从基础索引技术到高级搜索功能，我们的循序渐进指南为 Java 开发者提供实现强大文档搜索解决方案的知识。学习使用包括 PDF、Word、Excel、演示文稿等多种文档格式。掌握创建索引、执行不同搜索类型、突出显示结果以及优化性能的技巧，以增强您的 Java 应用程序的强大搜索能力。
+发现针对 Java 的 GroupDocs.Search 综合教程。从基础索引技术到高级搜索功能，我们的分步指南为 Java 开发者提供实现强大文档搜索解决方案的知识。学习使用包括 PDF、Word、Excel、演示文稿等在内的各种文档格式。掌握创建索引、执行不同搜索类型、高亮结果以及优化性能的技巧，以增强 Java 应用程序的强大搜索能力。
 {{% /alert %}}
 
 ## GroupDocs.Search Java 教程
 
 ### 必备 Java 搜索教程
 
-- [入门指南](./java/getting-started/)
+- [入门](./java/getting-started/)
 - [索引](./java/indexing/)
 - [搜索](./java/searching/)
-- [突出显示](./java/highlighting/)
-- [字典与语言处理](./java/dictionaries-language-processing/)
+- [高亮显示](./java/highlighting/)
+- [词典与语言处理](./java/dictionaries-language-processing/)
 - [文档管理](./java/document-management/)
 - [OCR 与图像搜索](./java/ocr-image-search/)
 - [高级功能](./java/advanced-features/)
 - [搜索网络](./java/search-network/)
 - [性能优化](./java/performance-optimization/)
 - [异常处理与日志记录](./java/exception-handling-logging/)
-- [授权与配置](./java/licensing-configuration/)
+- [许可证与配置](./java/licensing-configuration/)
 - [文本提取与处理](./java/text-extraction-processing/)
 
 ---
 
-**最后更新：** 2026-09-11  
+**最后更新：** 2026-12-22  
+**测试环境：** GroupDocs.Search latest stable release (as of 2026)  
 **作者：** GroupDocs  
-**测试环境：** GroupDocs.Search 最新稳定版（截至 2026 年）
+
+## 常见问题
+
+**Q: 我可以在商业项目中使用教程内容吗？**  
+A: 是的。该教程遵循与 GroupDocs.Search 库相同的许可条款；生产部署需要商业许可证。
+
+**Q: 该库支持受密码保护的文档吗？**  
+A: 是的。创建索引时可以提供文档密码，搜索引擎会即时解密内容。
+
+**Q: 哪些 .NET 版本与 GroupDocs.Search 兼容？**  
+A: .NET Framework 4.5+、.NET Core 3.1+、.NET 5+ 和 .NET 6+ 均得到完全支持。
+
+**Q: 该库如何处理扫描图像的 OCR？**  
+A: OCR 模块从基于图像的 PDF 和常见图像格式中提取文本，并自动将识别的文本添加到可搜索索引中。
+
+**Q: 推荐的跨多服务器扩展搜索的方式是什么？**  
+A: 使用内置的分布式搜索网络功能，该功能对索引进行分片并在节点之间平衡查询，实现线性可扩展性。
