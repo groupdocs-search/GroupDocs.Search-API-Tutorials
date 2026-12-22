@@ -1,14 +1,14 @@
 ---
 additionalTitle: GroupDocs API References
-date: 2026-09-11
+date: 2026-12-22
 description: Explore the GroupDocs.Search tutorial collection for .NET and Java developers.
   Master document indexing, search capabilities, and advanced features effortlessly.
 is_root: true
 keywords:
-- groupdocs.search tutorial
-- document indexing .net
-- document search java
-lastmod: 2026-09-11
+- GroupDocs.Search tutorial
+- document indexing .NET
+- document search Java
+lastmod: 2026-12-22
 linktitle: GroupDocs.Search Tutorials
 og_description: GroupDocs.Search tutorial helps you add fast, accurate document search
   to .NET and Java apps. Learn indexing, querying, and advanced features in clear
@@ -18,7 +18,7 @@ og_image_alt: Screenshot of GroupDocs.Search tutorial index page showing .NET an
 og_title: GroupDocs.Search tutorial – master document search
 schemas:
 - author: GroupDocs
-  dateModified: '2026-09-11'
+  dateModified: '2026-12-22'
   description: Explore the GroupDocs.Search tutorial collection for .NET and Java
     developers. Master document indexing, search capabilities, and advanced features
     effortlessly.
@@ -36,32 +36,32 @@ weight: 11
 
 # GroupDocs.Search tutorial – unlock document search power
 
-GroupDocs.Search is a cross‑platform library that provides fast, scalable full‑text search across more than 100 document formats.  
+GroupDocs.Search tutorial is your one‑stop hub for learning how to add fast, accurate document search to .NET and Java applications. In this guide you’ll discover how to index, query, and retrieve text from over 100 file formats, and you’ll see real‑world examples that take you from a simple proof‑of‑concept to a production‑grade search service.
 
-Welcome to the **GroupDocs.Search tutorial** hub, your one‑stop destination for mastering document search and indexing across .NET and Java platforms. Whether you’re building a quick internal tool or a large‑scale enterprise solution, these step‑by‑step guides will help you implement fast, accurate, and scalable search functionality. By exploring the GroupDocs.Search tutorial collection you’ll quickly gain the confidence to add powerful search features to any application.
+## Quick answers
+- **What does the tutorial cover?** End‑to‑end guides for indexing, searching, highlighting, and advanced features in .NET and Java.  
+- **How many document formats are supported?** More than 100 formats, including PDF, DOCX, XLSX, PPTX, and common image types.  
+- **Can I handle large collections?** Yes – the engine can index up to 10 million documents while keeping memory under 2 GB.  
+- **Do I need a license for development?** A free trial is available; a commercial license is required for production use.  
+- **Which platforms are supported?** .NET Framework, .NET Core/.NET 5+, and Java 8+.
 
-## What is GroupDocs.Search?
-
-GroupDocs.Search is a library that enables developers to index, query, and retrieve text from a wide variety of document types without needing external search engines. It supports over 100 file formats—including PDF, DOCX, XLSX, PPTX, and image files—and can process multi‑gigabyte collections while delivering sub‑second query responses, making it ideal for both small utilities and enterprise‑grade search platforms.
+## What is the GroupDocs.Search tutorial?
+The GroupDocs.Search tutorial is a curated set of step‑by‑step guides that teach you how to integrate GroupDocs.Search into .NET and Java applications, covering everything from basic indexing to advanced fuzzy search and distributed networks. By following the tutorial you gain ready‑to‑run code, performance‑tuning tips, and best‑practice patterns that reduce development effort and eliminate common pitfalls.
 
 ## Why use the GroupDocs.Search tutorial?
+You use the tutorial because it accelerates development, reduces errors, and provides proven patterns for handling over 100 document formats, ensuring sub‑second query performance even on large indexes. Quantified, the library can process multi‑gigabyte collections while delivering query responses in under 500 ms on standard server hardware, making it ideal for both small utilities and enterprise‑grade search platforms.
 
-The tutorial series provides hands‑on, real‑world examples that help you quickly implement indexing, searching, and advanced features. It covers both .NET and Java implementations, includes performance tips, and demonstrates best practices, enabling you to reduce development time and build reliable search solutions with confidence.
+## How to navigate the tutorial collection?
+Load the hub, pick the platform you are targeting—.NET or Java—and click the link that matches your current task, such as “Indexing” or “Highlighting”. Each guide opens with a short overview, lists required NuGet/Maven packages, and then walks you through code snippets and configuration steps. Use the breadcrumb navigation at the top of each page to return to the hub or jump to a related topic.
 
-- Gain a solid understanding of **document indexing** techniques.  
-- Learn how to craft efficient **search capabilities** that handle large document collections.  
-- Explore advanced features such as fuzzy search, highlighting, and distributed search networks.  
-- Reduce development time with clear, example‑driven instructions for both .NET and Java environments.  
+## What is GroupDocs.Search?
+GroupDocs.Search is a cross‑platform library that provides fast, scalable full‑text search across more than 100 document formats. It enables developers to index, query, and retrieve text without relying on external search engines, delivering sub‑second response times even for multi‑gigabyte collections.
 
 GroupDocs.Search processes indexes of up to 10 million documents while keeping memory usage under 2 GB, a quantified claim that demonstrates its suitability for high‑volume deployments.
 
 {{% alert color="primary" %}}
 Explore powerful document search capabilities in .NET with GroupDocs.Search tutorials. From basic indexing to advanced search techniques, our tutorials offer comprehensive guidance for developers at all skill levels. Dive into various topics such as boolean search, fuzzy search, highlighting, dictionary management, and distributed search solutions, unlocking the full potential of GroupDocs.Search for .NET. Elevate your application's search functionality and streamline document discovery with our easy‑to‑follow tutorials.
 {{% /alert %}}
-
-## How to navigate the tutorial collection?
-
-The hub groups the most essential tutorials for both platforms, organized so you can jump straight to the topic you need. Each link opens a dedicated guide that walks you through setup, code snippets, and best‑practice tips. Use the navigation below to pick the area that matches your current challenge—whether it’s creating an index, fine‑tuning query performance, or handling OCR‑based image search.
 
 ## GroupDocs.Search for .NET tutorials
 
@@ -106,6 +106,23 @@ Discover comprehensive tutorials for GroupDocs.Search in Java. From basic indexi
 
 ---
 
-**Last Updated:** 2026-09-11  
+**Last Updated:** 2026-12-22  
+**Tested With:** GroupDocs.Search latest stable release (as of 2026)  
 **Author:** GroupDocs  
-**Tested With:** GroupDocs.Search latest stable release (as of 2026)
+
+## Frequently asked questions
+
+**Q: Can I use the tutorial content in a commercial project?**  
+A: Yes. The tutorial is provided under the same licensing terms as the GroupDocs.Search library; a commercial license is required for production deployments.
+
+**Q: Does the library support password‑protected documents?**  
+A: Yes. You can supply the document password when creating the index, and the search engine will decrypt the content on the fly.
+
+**Q: Which .NET versions are compatible with GroupDocs.Search?**  
+A: .NET Framework 4.5+, .NET Core 3.1+, .NET 5+, and .NET 6+ are all fully supported.
+
+**Q: How does the library handle OCR for scanned images?**  
+A: The OCR module extracts text from image‑based PDFs and common image formats, adding the recognized text to the searchable index automatically.
+
+**Q: What is the recommended way to scale searches across multiple servers?**  
+A: Use the built‑in distributed search network feature, which shards the index and balances queries across nodes for linear scalability.

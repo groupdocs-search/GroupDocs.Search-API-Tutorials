@@ -1,25 +1,25 @@
 ---
 additionalTitle: GroupDocs API References
-date: 2026-09-11
-description: Esplora la collezione di tutorial GroupDocs.Search per gli sviluppatori
-  .NET e Java. Padroneggia l'indicizzazione dei documenti, le capacità di ricerca
-  e le funzionalità avanzate senza sforzo.
+date: 2026-12-22
+description: Esplora la collezione di tutorial di GroupDocs.Search per sviluppatori
+  .NET e Java. Padroneggia document indexing, search capabilities e advanced features
+  senza sforzo.
 is_root: true
 keywords:
-- groupdocs.search tutorial
-- document indexing .net
-- document search java
-lastmod: 2026-09-11
-linktitle: Tutorial GroupDocs.Search
-og_description: Il tutorial GroupDocs.Search ti aiuta ad aggiungere una ricerca di
-  documenti veloce e precisa alle app .NET e Java. Impara l'indicizzazione, le query
-  e le funzionalità avanzate con guide passo‑passo chiare.
+- GroupDocs.Search tutorial
+- document indexing .NET
+- document search Java
+lastmod: 2026-12-22
+linktitle: Tutorial di GroupDocs.Search
+og_description: Il tutorial di GroupDocs.Search ti aiuta ad aggiungere una ricerca
+  di documenti veloce e accurata alle app .NET e Java. Impara indexing, querying e
+  advanced features con guide passo‑passo chiare.
 og_image_alt: Screenshot of GroupDocs.Search tutorial index page showing .NET and
   Java guide links
-og_title: GroupDocs.Search tutorial – padroneggia la ricerca di documenti
+og_title: Tutorial di GroupDocs.Search – padroneggia la ricerca di documenti
 schemas:
 - author: GroupDocs
-  dateModified: '2026-09-11'
+  dateModified: '2026-12-22'
   description: Explore the GroupDocs.Search tutorial collection for .NET and Java
     developers. Master document indexing, search capabilities, and advanced features
     effortlessly.
@@ -29,84 +29,101 @@ tags:
 - groupdocs search
 - .net search tutorial
 - java search tutorial
-title: GroupDocs.Search tutorial – sblocca la potenza della ricerca di documenti
+title: Tutorial di GroupDocs.Search – sblocca la potenza della ricerca di documenti
 type: docs
 url: /it/
 weight: 11
 ---
 
-# GroupDocs.Search tutorial – sblocca il potere della ricerca di documenti
+# Tutorial di GroupDocs.Search – sblocca la potenza della ricerca di documenti
 
-GroupDocs.Search è una libreria cross‑platform che fornisce una ricerca full‑text veloce e scalabile su più di 100 formati di documento.  
+Il tutorial di GroupDocs.Search è il tuo hub unico per imparare come aggiungere una ricerca di documenti veloce e accurata alle applicazioni .NET e Java. In questa guida scoprirai come indicizzare, interrogare e recuperare testo da oltre 100 formati di file, e vedrai esempi reali che ti portano da una semplice prova di concetto a un servizio di ricerca di livello produzione.
 
-Benvenuto al hub **GroupDocs.Search tutorial**, la tua destinazione unica per padroneggiare la ricerca e l'indicizzazione di documenti su piattaforme .NET e Java. Che tu stia costruendo uno strumento interno rapido o una soluzione aziendale su larga scala, queste guide passo‑passo ti aiuteranno a implementare funzionalità di ricerca veloci, accurate e scalabili. Esplorando la collezione di tutorial GroupDocs.Search otterrai rapidamente la fiducia necessaria per aggiungere potenti funzionalità di ricerca a qualsiasi applicazione.
+## Risposte rapide
+- **Di cosa tratta il tutorial?** Guide end‑to‑end per indicizzazione, ricerca, evidenziazione e funzionalità avanzate in .NET e Java.  
+- **Quanti formati di documento sono supportati?** Più di 100 formati, inclusi PDF, DOCX, XLSX, PPTX e tipi di immagine comuni.  
+- **Posso gestire collezioni di grandi dimensioni?** Sì – il motore può indicizzare fino a 10 milioni di documenti mantenendo la memoria sotto 2 GB.  
+- **Ho bisogno di una licenza per lo sviluppo?** È disponibile una prova gratuita; è necessaria una licenza commerciale per l'uso in produzione.  
+- **Quali piattaforme sono supportate?** .NET Framework, .NET Core/.NET 5+ e Java 8+.
+
+## Cos'è il tutorial di GroupDocs.Search?
+Il tutorial di GroupDocs.Search è un insieme curato di guide passo‑passo che ti insegnano come integrare GroupDocs.Search nelle applicazioni .NET e Java, coprendo tutto, dall'indicizzazione di base alla ricerca fuzzy avanzata e alle reti distribuite. Seguendo il tutorial ottieni codice pronto all'uso, consigli per l'ottimizzazione delle prestazioni e pattern di best practice che riducono lo sforzo di sviluppo ed eliminano le insidie comuni.
+
+## Perché usare il tutorial di GroupDocs.Search?
+Usi il tutorial perché accelera lo sviluppo, riduce gli errori e fornisce pattern collaudati per gestire oltre 100 formati di documento, garantendo prestazioni di query inferiori al secondo anche su indici di grandi dimensioni. In termini quantitativi, la libreria può elaborare collezioni multi‑gigabyte fornendo risposte alle query in meno di 500 ms su hardware server standard, rendendola ideale sia per piccole utility sia per piattaforme di ricerca di livello enterprise.
+
+## Come navigare nella raccolta del tutorial?
+Carica il hub, scegli la piattaforma di destinazione—.NET o Java—e fai clic sul collegamento che corrisponde al tuo compito attuale, come “Indexing” o “Highlighting”. Ogni guida si apre con una breve panoramica, elenca i pacchetti NuGet/Maven richiesti e poi ti guida attraverso snippet di codice e passaggi di configurazione. Usa la navigazione a briciole di pane in alto a ogni pagina per tornare al hub o passare a un argomento correlato.
 
 ## Cos'è GroupDocs.Search?
-
-GroupDocs.Search è una libreria che consente agli sviluppatori di indicizzare, interrogare e recuperare testo da una vasta gamma di tipi di documento senza la necessità di motori di ricerca esterni. Supporta oltre 100 formati di file — tra cui PDF, DOCX, XLSX, PPTX e file immagine — e può elaborare collezioni multi‑gigabyte fornendo risposte alle query in meno di un secondo, rendendola ideale sia per piccole utility sia per piattaforme di ricerca di livello enterprise.
-
-## Perché utilizzare il tutorial GroupDocs.Search?
-
-La serie di tutorial fornisce esempi pratici e reali che ti aiutano a implementare rapidamente indicizzazione, ricerca e funzionalità avanzate. Copre sia le implementazioni .NET che Java, include suggerimenti sulle prestazioni e dimostra le migliori pratiche, consentendoti di ridurre i tempi di sviluppo e costruire soluzioni di ricerca affidabili con sicurezza.
-
-- Acquisisci una solida comprensione delle tecniche di **document indexing**.  
-- Impara a creare **search capabilities** efficienti che gestiscono grandi collezioni di documenti.  
-- Esplora funzionalità avanzate come fuzzy search, highlighting e reti di ricerca distribuite.  
-- Riduci i tempi di sviluppo con istruzioni chiare, guidate da esempi, per ambienti .NET e Java.  
+GroupDocs.Search è una libreria cross‑platform che fornisce ricerca full‑text veloce e scalabile su più di 100 formati di documento. Consente agli sviluppatori di indicizzare, interrogare e recuperare testo senza dipendere da motori di ricerca esterni, offrendo tempi di risposta inferiori al secondo anche per collezioni multi‑gigabyte.
 
 GroupDocs.Search elabora indici fino a 10 milioni di documenti mantenendo l'uso della memoria sotto i 2 GB, un'affermazione quantificata che dimostra la sua idoneità per distribuzioni ad alto volume.
 
 {{% alert color="primary" %}}
-Esplora potenti capacità di ricerca di documenti in .NET con i tutorial GroupDocs.Search. Dall'indicizzazione di base alle tecniche di ricerca avanzate, i nostri tutorial offrono una guida completa per sviluppatori di tutti i livelli di abilità. Approfondisci vari argomenti come boolean search, fuzzy search, highlighting, gestione dei dizionari e soluzioni di ricerca distribuita, sbloccando il pieno potenziale di GroupDocs.Search per .NET. Potenzia la funzionalità di ricerca della tua applicazione e semplifica la scoperta dei documenti con i nostri tutorial facili da seguire.
+Esplora potenti capacità di ricerca di documenti in .NET con i tutorial di GroupDocs.Search. Dall'indicizzazione di base alle tecniche di ricerca avanzate, i nostri tutorial offrono una guida completa per sviluppatori di tutti i livelli di competenza. Approfondisci vari argomenti come ricerca booleana, ricerca fuzzy, evidenziazione, gestione dei dizionari e soluzioni di ricerca distribuita, sbloccando il pieno potenziale di GroupDocs.Search per .NET. Eleva la funzionalità di ricerca della tua applicazione e semplifica la scoperta dei documenti con i nostri tutorial facili da seguire.
 {{% /alert %}}
 
-## Come navigare la raccolta di tutorial?
+## Tutorial di GroupDocs.Search per .NET
 
-Il hub raggruppa i tutorial più essenziali per entrambe le piattaforme, organizzati in modo da poter accedere direttamente all'argomento di cui hai bisogno. Ogni collegamento apre una guida dedicata che ti accompagna attraverso la configurazione, gli snippet di codice e i consigli di best‑practice. Usa la navigazione qui sotto per scegliere l'area che corrisponde alla tua sfida attuale — sia che si tratti di creare un indice, ottimizzare le prestazioni delle query o gestire la ricerca di immagini basata su OCR.
-
-## Tutorial GroupDocs.Search per .NET
-
-### Tutorial di ricerca .NET essenziali
+### Tutorial essenziali di ricerca .NET
 
 - [Indicizzazione](./net/indexing/)
 - [Ricerca](./net/searching/)
 - [Evidenziazione](./net/highlighting/)
-- [Dizionari e elaborazione linguistica](./net/dictionaries-language-processing/)
-- [Gestione documenti](./net/document-management/)
-- [OCR e ricerca immagini](./net/ocr-image-search/)
-- [Funzionalità avanzate](./net/advanced-features/)
-- [Rete di ricerca](./net/search-network/)
-- [Ottimizzazione delle prestazioni](./net/performance-optimization/)
-- [Gestione delle eccezioni e logging](./net/exception-handling-logging/)
-- [Integrazione e interoperabilità](./net/integration-interoperability/)
-- [Licenze e configurazione](./net/licensing-configuration/)
-- [Estrazione e elaborazione del testo](./net/text-extraction-processing/)
-- [Query e costruzione di query](./net/queries-query-building/)
+- [Dizionari e Elaborazione Linguistica](./net/dictionaries-language-processing/)
+- [Gestione Documenti](./net/document-management/)
+- [OCR e Ricerca Immagini](./net/ocr-image-search/)
+- [Funzionalità Avanzate](./net/advanced-features/)
+- [Rete di Ricerca](./net/search-network/)
+- [Ottimizzazione delle Prestazioni](./net/performance-optimization/)
+- [Gestione delle Eccezioni e Log](./net/exception-handling-logging/)
+- [Integrazione e Interoperabilità](./net/integration-interoperability/)
+- [Licenze e Configurazione](./net/licensing-configuration/)
+- [Estrazione e Elaborazione Testo](./net/text-extraction-processing/)
+- [Query e Costruzione di Query](./net/queries-query-building/)
 
 {{% alert color="primary" %}}
-Scopri tutorial completi per GroupDocs.Search in Java. Dalle tecniche di indicizzazione di base alla funzionalità di ricerca avanzata, le nostre guide passo‑passo forniscono agli sviluppatori Java le conoscenze per implementare soluzioni potenti di ricerca di documenti. Impara a lavorare con vari formati di documento, tra cui PDF, Word, Excel, presentazioni e altro. Padroneggia le tecniche per creare indici, eseguire diversi tipi di ricerca, evidenziare i risultati e ottimizzare le prestazioni per migliorare le tue applicazioni Java con capacità di ricerca robuste.
+Scopri tutorial completi per GroupDocs.Search in Java. Dalle tecniche di indicizzazione di base alle funzionalità di ricerca avanzate, le nostre guide passo‑passo forniscono agli sviluppatori Java le conoscenze per implementare soluzioni potenti di ricerca di documenti. Impara a lavorare con vari formati di documento includendo PDF, Word, Excel, presentazioni e altro. Padroneggia le tecniche per creare indici, eseguire diversi tipi di ricerca, evidenziare i risultati e ottimizzare le prestazioni per migliorare le tue applicazioni Java con capacità di ricerca robuste.
 {{% /alert %}}
 
-## Tutorial GroupDocs.Search per Java
+## Tutorial di GroupDocs.Search per Java
 
-### Tutorial di ricerca Java essenziali
+### Tutorial essenziali di ricerca Java
 
-- [Introduzione](./java/getting-started/)
+- [Iniziare](./java/getting-started/)
 - [Indicizzazione](./java/indexing/)
 - [Ricerca](./java/searching/)
 - [Evidenziazione](./java/highlighting/)
-- [Dizionari e elaborazione linguistica](./java/dictionaries-language-processing/)
-- [Gestione documenti](./java/document-management/)
-- [OCR e ricerca immagini](./java/ocr-image-search/)
-- [Funzionalità avanzate](./java/advanced-features/)
-- [Rete di ricerca](./java/search-network/)
-- [Ottimizzazione delle prestazioni](./java/performance-optimization/)
-- [Gestione delle eccezioni e logging](./java/exception-handling-logging/)
-- [Licenze e configurazione](./java/licensing-configuration/)
-- [Estrazione e elaborazione del testo](./java/text-extraction-processing/)
+- [Dizionari e Elaborazione Linguistica](./java/dictionaries-language-processing/)
+- [Gestione Documenti](./java/document-management/)
+- [OCR e Ricerca Immagini](./java/ocr-image-search/)
+- [Funzionalità Avanzate](./java/advanced-features/)
+- [Rete di Ricerca](./java/search-network/)
+- [Ottimizzazione delle Prestazioni](./java/performance-optimization/)
+- [Gestione delle Eccezioni e Log](./java/exception-handling-logging/)
+- [Licenze e Configurazione](./java/licensing-configuration/)
+- [Estrazione e Elaborazione Testo](./java/text-extraction-processing/)
 
 ---
 
-**Ultimo aggiornamento:** 2026-09-11  
+**Ultimo aggiornamento:** 2026-12-22  
+**Testato con:** GroupDocs.Search latest stable release (as of 2026)  
 **Autore:** GroupDocs  
-**Testato con:** GroupDocs.Search ultima versione stabile (al 2026)
+
+## Domande frequenti
+
+**Q: Posso usare il contenuto del tutorial in un progetto commerciale?**  
+A: Sì. Il tutorial è fornito sotto gli stessi termini di licenza della libreria GroupDocs.Search; è necessaria una licenza commerciale per le distribuzioni in produzione.
+
+**Q: La libreria supporta documenti protetti da password?**  
+A: Sì. È possibile fornire la password del documento durante la creazione dell'indice, e il motore di ricerca decritterà il contenuto al volo.
+
+**Q: Quali versioni di .NET sono compatibili con GroupDocs.Search?**  
+A: .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ e .NET 6+ sono tutti pienamente supportati.
+
+**Q: Come gestisce la libreria l'OCR per le immagini scansionate?**  
+A: Il modulo OCR estrae testo da PDF basati su immagini e formati di immagine comuni, aggiungendo il testo riconosciuto all'indice ricercabile automaticamente.
+
+**Q: Qual è il metodo consigliato per scalare le ricerche su più server?**  
+A: Utilizzare la funzionalità integrata di rete di ricerca distribuita, che suddivide l'indice e bilancia le query tra i nodi per una scalabilità lineare.
