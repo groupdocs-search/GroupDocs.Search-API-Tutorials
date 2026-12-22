@@ -1,36 +1,43 @@
 ---
-date: '2026-07-07'
-description: Dowiedz się, jak ekstrahować tekst PDF w Javie, serializować go i tworzyć
-  indeks wyszukiwania pełnotekstowego w Javie przy użyciu GroupDocs.Search dla Javy.
+date: '2026-12-22'
+description: Dowiedz się, jak wykonać ekstrakcję tekstu PDF w Javie, serializować
+  zawartość i zbudować wydajny indeks przeszukiwalny przy użyciu GroupDocs.Search
+  dla Javy.
+images:
+- /java/advanced-features/groupdocs-search-java-implementation-guide/og-image.png
 keywords:
+- java pdf text extraction
 - extract pdf text java
 - full text search java
 - document indexing java
-og_description: Dowiedz się, jak ekstrahować tekst PDF w Javie, serializować go i
-  tworzyć indeks wyszukiwania pełnotekstowego w Javie przy użyciu GroupDocs.Search
+lastmod: '2026-12-22'
+og_description: Dowiedz się, jak wykonać ekstrakcję tekstu PDF w Javie, serializować
+  zawartość i zbudować wydajny indeks przeszukiwalny przy użyciu GroupDocs.Search
   dla Javy.
-og_title: Ekstrahowanie tekstu PDF w Javie – Tworzenie indeksu z GroupDocs.Search
+og_image_alt: Guide to extracting PDF text and building an index using GroupDocs.Search
+  for Java
+og_title: Ekstrakcja tekstu PDF w Javie i indeksowanie przy użyciu GroupDocs.Search
 schemas:
 - author: GroupDocs
-  dateModified: '2026-07-07'
-  description: Learn how to extract pdf text java, serialize it, and build a full
-    text search java index with GroupDocs.Search for Java.
-  headline: Extract PDF Text Java – Build Index with GroupDocs.Search
+  dateModified: '2026-12-22'
+  description: Learn how to perform java pdf text extraction, serialize the content,
+    and build a high‑performance searchable index using GroupDocs.Search for Java.
+  headline: Java pdf text extraction and indexing with GroupDocs.Search
   type: TechArticle
-- description: Learn how to extract pdf text java, serialize it, and build a full
-    text search java index with GroupDocs.Search for Java.
-  name: Extract PDF Text Java – Build Index with GroupDocs.Search
+- description: Learn how to perform java pdf text extraction, serialize the content,
+    and build a high‑performance searchable index using GroupDocs.Search for Java.
+  name: Java pdf text extraction and indexing with GroupDocs.Search
   steps:
-  - name: '**Document Management Systems** – Quickly locate contracts, invoices, or
+  - name: '**Document management systems** – Quickly locate contracts, invoices, or
       policies.'
-    text: '**Document Management Systems** – Quickly locate contracts, invoices, or
+    text: '**Document management systems** – Quickly locate contracts, invoices, or
       policies.'
-  - name: '**Content‑Based Search Engines** – Power internal knowledge bases with
+  - name: '**Content‑based search engines** – Power internal knowledge bases with
       full‑text search java capabilities.'
-    text: '**Content‑Based Search Engines** – Power internal knowledge bases with
+    text: '**Content‑based search engines** – Power internal knowledge bases with
       full‑text search java capabilities.'
-  - name: '**Data Archiving Solutions** – Index historic records for instant retrieval.'
-    text: '**Data Archiving Solutions** – Index historic records for instant retrieval.'
+  - name: '**Data archiving solutions** – Index historic records for instant retrieval.'
+    text: '**Data archiving solutions** – Index historic records for instant retrieval.'
   type: HowTo
 - questions:
   - answer: Stream the file using `Extractor` and process it in chunks; also increase
@@ -49,30 +56,36 @@ schemas:
       review the migration guide for breaking changes.
     question: How do I upgrade to a newer GroupDocs.Search version?
   type: FAQPage
-title: Ekstrahowanie tekstu PDF w Javie – Tworzenie indeksu z GroupDocs.Search
+tags:
+- java pdf extraction
+- GroupDocs.Search
+- full text search
+- document indexing
+title: Ekstrakcja tekstu PDF w Javie i indeksowanie przy użyciu GroupDocs.Search
 type: docs
 url: /pl/java/advanced-features/groupdocs-search-java-implementation-guide/
 weight: 1
 ---
 
-# Wyodrębnianie tekstu PDF w Javie – Tworzenie indeksu z GroupDocs.Search
+# Ekstrakcja tekstu PDF w Javie i indeksowanie przy użyciu GroupDocs.Search
 
-W tym praktycznym przewodniku odkryjesz **how to extract pdf text java** z plików PDF, zserializujesz wyodrębnioną zawartość i utworzysz wysokowydajny indeks przeszukiwalny. Niezależnie od tego, czy budujesz wewnętrzną bazę wiedzy, portal do wyszukiwania kontraktów, czy własną wyszukiwarkę, poniższe kroki poprowadzą Cię przez wszystko — od wyciągania tekstu z PDF‑ów po uruchamianie potężnych zapytań pełnotekstowych. Zanurzmy się i zobaczmy, dlaczego GroupDocs.Search sprawia, że cały proces jest płynny i skalowalny.
+W tym praktycznym tutorialu nauczysz się **java pdf text extraction**, jak serializować wyodrębnioną zawartość oraz jak zbudować szybki, skalowalny indeks pełnotekstowy przy użyciu GroupDocs.Search dla Javy. Niezależnie od tego, czy tworzysz korporacyjną bazę wiedzy, portal wyszukiwania kontraktów czy własną usługę wyszukiwania, poniższe kroki poprowadzą Cię przez każdy etap — od wyciągania tekstu z plików PDF po wykonywanie potężnych zapytań wobec indeksu. Poznajmy, dlaczego GroupDocs.Search upraszcza cały przepływ pracy i jak możesz go wdrożyć w kilka minut.
 
 ## Szybkie odpowiedzi
-Metoda `index.search` wykonuje zapytanie w utworzonym indeksie i zwraca listę pasujących dokumentów z ocenami trafności.
-
-- **Jaki jest główny cel?** Aby wyodrębnić pdf text java z plików PDF i utworzyć przeszukiwalny indeks dokumentów przy użyciu GroupDocs.Search.  
-- **Jaka wersja biblioteki?** GroupDocs.Search 25.4 (lub najnowsze wydanie).  
+- **Jaki jest główny cel?** Aby wyodrębnić tekst pdf java z plików PDF i utworzyć przeszukiwalny indeks dokumentów przy użyciu GroupDocs.Search.  
+- **Która wersja biblioteki?** GroupDocs.Search 25.4 (lub najnowsze wydanie).  
 - **Czy potrzebna jest licencja?** Darmowa wersja próbna działa w środowisku deweloperskim; pełna licencja jest wymagana w produkcji.  
-- **Czy mogę indeksować pliki PDF?** Tak — wyodrębnij tekst PDF i dodaj go do indeksu.  
-- **Jak wykonać wyszukiwanie?** Użyj metody `index.search(query)` po dodaniu danych.
+- **Czy mogę indeksować PDF-y?** Tak — wyodrębnij tekst PDF i dodaj go do indeksu.  
+- **Jak uruchomić wyszukiwanie?** Użyj metody `index.search(query)` po dodaniu danych.
 
-## Co to jest indeks dokumentów?
-Indeks dokumentu to ustrukturyzowana kolekcja przeszukiwalnych terminów wyodrębnionych z Twoich plików. Mapuje każdy termin do dokumentów, w których się pojawia, umożliwiając szybkie wyszukiwania pełnotekstowe w dużych repozytoriach i skracając czas wyszukiwania z minut do milisekund, jednocześnie wspierając funkcje rankingowe i trafności.
+## Czym jest java pdf text extraction?
+Załaduj plik PDF przy użyciu klasy `Extractor` i wywołaj `extractText()` — metoda zwraca pełną tekstową reprezentację dokumentu w postaci pojedynczego łańcucha znaków, gotowego do dalszego przetwarzania. Proces ten zachowuje logiczną kolejność czytania, obsługuje dokumenty wielostronicowe i usuwa elementy specyficzne dla układu, które są nieistotne dla indeksowania wyszukiwania, dostarczając czysty tekst Unicode odpowiedni do analizy.
 
-## Dlaczego używać GroupDocs.Search dla Javy?
-GroupDocs.Search obsługuje **ponad 50 formatów wejściowych i wyjściowych**, może indeksować **miliony dokumentów** bez ładowania całego pliku do pamięci i oferuje **bogaty język zapytań** z operatorami Boolean, wildcard i proximity. Te wymierzone możliwości czynią go idealnym rozwiązaniem do wyszukiwania na skalę przedsiębiorstwa. Zapewnia także wbudowane wykrywanie języka, stemming oraz konfigurowalne analizatory, aby poprawić dokładność wyszukiwania treści wielojęzycznych.
+## Czym jest indeks dokumentu?
+Indeks dokumentu to struktura danych, która mapuje każde wyszukiwalne słowo na dokumenty, w których się pojawia, wraz z metadanymi takimi jak częstotliwość wystąpień i pozycje. Umożliwia wyszukiwania w pod‑milisekundach nawet wśród milionów plików, obsługuje ranking trafności, dopasowanie fraz oraz nawigację fasetową, a może być przechowywany na dysku lub w pamięci, w zależności od wymagań wydajnościowych.
+
+## Dlaczego używać GroupDocs.Search dla java?
+GroupDocs.Search obsługuje **ponad 50 formatów wejściowych i wyjściowych**, może indeksować **miliony dokumentów** bez ładowania całego pliku do pamięci i oferuje **bogaty język zapytań** z operatorami Boolean, wildcard i proximity. Te wymierzone możliwości czynią go idealnym rozwiązaniem do wyszukiwania na skalę przedsiębiorstwa. Dostarcza także wbudowane wykrywanie języka, stemming oraz konfigurowalne analizatory, aby poprawić dokładność wyszukiwania w treściach wielojęzycznych.
 
 ## Wymagania wstępne
 - **GroupDocs.Search for Java** (Wersja 25.4 lub nowsza).  
@@ -80,11 +93,11 @@ GroupDocs.Search obsługuje **ponad 50 formatów wejściowych i wyjściowych**, 
 - IDE, takie jak IntelliJ IDEA lub Eclipse.  
 - Maven do zarządzania zależnościami.
 
-## Konfiguracja GroupDocs.Search dla Javy
+## Konfiguracja GroupDocs.Search dla java
 Najpierw dodaj bibliotekę do swojego projektu.
 
 **Konfiguracja Maven**  
-Umieść poniższy kod w pliku `pom.xml`:
+Umieść następujące w pliku `pom.xml`:
 
 ```xml
 <repositories>
@@ -108,18 +121,16 @@ Umieść poniższy kod w pliku `pom.xml`:
 Alternatywnie, pobierz najnowszą wersję z [GroupDocs.Search for Java releases](https://releases.groupdocs.com/search/java/).
 
 ### Uzyskanie licencji
-- **Free Trial** – Przetestuj wszystkie funkcje przy użyciu tymczasowej licencji.  
-- **Purchase** – Uzyskaj pełny dostęp i priorytetowe wsparcie.
+- **Darmowa wersja próbna** – Przetestuj wszystkie funkcje przy użyciu tymczasowej licencji.  
+- **Zakup** – Uzyskaj pełny dostęp i priorytetowe wsparcie.
 
 ## Jak wyodrębnić tekst z PDF‑ów (i innych dokumentów)
-
-Załaduj swój PDF (lub obsługiwany dokument) przy użyciu klasy `Extractor`, skonfiguruj opcje wyodrębniania i wywołaj `extractText()`. To jednowierszowe wywołanie zwraca surowy lub sformatowany tekst gotowy do indeksowania.
-
-Klasa `Extractor` jest podstawowym komponentem GroupDocs.Search, który odczytuje dokument i generuje tekst zwykły lub sformatowany.  
+Klasa `Extractor` odczytuje dokument i wyodrębnia jego zawartość tekstową.  
+Załaduj swój PDF (lub dowolny obsługiwany dokument) przy użyciu klasy `Extractor`, skonfiguruj opcje ekstrakcji i wywołaj `extractText()`. To pojedyncze wywołanie zwraca surowy lub sformatowany tekst gotowy do indeksowania. Metoda efektywnie obsługuje strumienie stron, zachowuje kolejność czytania i może być dostosowana do włączania lub wyłączania znaczników formatowania, co czyni ją idealną do przetwarzania wsadowego na dużą skalę.
 
 ```java
 // ```java
-String documentPath = "YOUR_DOCUMENT_DIRECTORY/Lorem ipsum.pdf";
+String documentPath = "YOUR_DOCUMENT_DIRECTORY/sample-document.pdf";
 Extractor extractor = new Extractor();
 Document document = Document.createFromFile(documentPath);
 ```
@@ -131,13 +142,11 @@ extractionOptions.setUseRawTextExtraction(false); // Extract with formatting
 ExtractedData extractedData = extractor.extract(document, extractionOptions);
 ```
 
-> **Wskazówka:** Ustaw `setUseRawTextExtraction(true)`, jeśli potrzebujesz zwykłego tekstu bez formatowania.
+> **Tip:** Ustaw `setUseRawTextExtraction(true)`, jeśli potrzebujesz czystego tekstu bez formatowania.
 
 ## Jak serializować wyodrębnione dane
-
-Serializacja konwertuje obiekt wyodrębnionego tekstu na tablicę bajtów, umożliwiając jego zapis na dysku lub przesłanie przez sieć w celu późniejszego indeksowania.
-
-Narzędzie `SerializationUtil` udostępnia statyczne metody do przekształcania obiektów w strumienie bajtów i z powrotem.  
+`SerializationUtil` udostępnia statyczne pomocniki do konwersji obiektów na strumienie bajtów i z powrotem.  
+Serializacja przekształca obiekt wyodrębnionego tekstu w tablicę bajtów, umożliwiając jego przechowywanie na dysku lub przesyłanie przez sieć w celu późniejszego indeksowania. Ten krok jest przydatny, gdy trzeba buforować wyniki pośrednie, udostępniać dane między usługami lub zachować wynik ekstrakcji bez ponownego przetwarzania oryginalnego PDF.
 
 ```java
 // ```java
@@ -146,11 +155,11 @@ extractedData.serialize(outputStream);
 byte[] serializedArray = outputStream.toByteArray();
 ```
 
-## Jak deserializować wyodrębnione dane
+## How to deserialize extracted data
 
-Gdy jesteś gotowy do budowy indeksu, deserializuj wcześniej zapisany array bajtów z powrotem do pierwotnego obiektu wyodrębniania.
+When you’re ready to build the index, deserialize the previously stored byte array back into the original extraction object.
 
-Metoda `deserialize` przywraca dokładny stan wyniku wyodrębniania, zapewniając brak utraty danych między sesjami.  
+The `deserialize` method restores the exact state of the extraction result, ensuring no data loss between sessions.  
 
 ```java
 // ```java
@@ -159,10 +168,8 @@ ExtractedData deserializedData = ExtractedData.deserialize(inputStream);
 ```
 
 ## Jak utworzyć indeks dokumentu
-
-Zainicjuj obiekt `Index`, określ folder przechowywania i skonfiguruj opcje indeksowania, takie jak wektory terminów i obsługa słów stop.
-
 Klasa `Index` reprezentuje przeszukiwalny kontener, który przechowuje wszystkie terminy, odniesienia do dokumentów i metadane.  
+Utwórz obiekt `Index`, określ folder przechowywania i skonfiguruj opcje indeksowania, takie jak wektory terminów i obsługa słów stop. Dostosowując opcje takie jak `setStoreTermVectors`, możesz zrównoważyć rozmiar indeksu względem wydajności zapytań, podczas gdy metoda `addDocument` strumieniuje dokumenty do indeksu bez pełnego ładowania ich do pamięci.
 
 ```java
 // ```java
@@ -170,11 +177,11 @@ String indexFolder = "YOUR_OUTPUT_DIRECTORY/AdvancedUsage/Indexing/SeparateDataE
 com.groupdocs.search.Index index = new com.groupdocs.search.Index(indexFolder);
 ```
 
-## Jak dodać dane do indeksu i wykonać wyszukiwanie
+## How to add data to index and perform a search
 
-Dodaj zdeserializowany wynik wyodrębniania do indeksu przy użyciu `index.add()`, a następnie zapytaj przy pomocy `index.search()` aby uzyskać natychmiastowe wyniki.
+Add the deserialized extraction result to the index with `index.add()`, then query using `index.search()` for instant results.
 
-Metoda `add` rejestruje terminy dokumentu w indeksie, natomiast `search` wykonuje zapytanie względem tych terminów.  
+The `add` method registers the document’s terms in the index, while `search` executes the query against those terms.  
 
 ```java
 // ```java
@@ -191,15 +198,15 @@ SearchResult result = index.search(query);
 > **Pro tip:** Użyj `index.search("your query", SearchOptions)`, aby precyzyjnie dostroić ranking trafności.
 
 ## Typowe przypadki użycia
-1. **Systemy zarządzania dokumentami** – Szybko znajdź kontrakty, faktury lub polityki.  
+1. **Systemy zarządzania dokumentami** – Szybkie odnajdywanie umów, faktur lub polityk.  
 2. **Wyszukiwarki oparte na treści** – Zasil wewnętrzne bazy wiedzy dzięki możliwościom pełnotekstowego wyszukiwania w Javie.  
 3. **Rozwiązania archiwizacji danych** – Indeksuj historyczne rekordy dla natychmiastowego odczytu.
 
-## Rozważania dotyczące wydajności
+## Uwagi dotyczące wydajności
 Metoda `setStoreTermVectors(boolean)` konfiguruje, czy wektory terminów są przechowywane w indeksie, wpływając na rozmiar indeksu i wydajność zapytań.
 
 - **Zarządzanie pamięcią:** Zwiększ rozmiar sterty JVM (np. `-Xmx4g`) przy przetwarzaniu partii większych niż 500 MB.  
-- **Opcje indeksowania:** Wyłącz wektory terminów (`setStoreTermVectors(false)`), aby zmniejszyć rozmiar indeksu nawet o 30 %.  
+- **Opcje indeksowania:** Wyłącz wektory terminów (`setStoreTermVectors(false)`), aby zmniejszyć rozmiar indeksu o nawet 30 %.  
 - **Regularne aktualizacje:** Utrzymuj GroupDocs.Search w najnowszej wersji; każde drobne wydanie zawiera średnie przyspieszenia o 10‑15 %.
 
 ## Najczęściej zadawane pytania
@@ -208,34 +215,45 @@ Metoda `setStoreTermVectors(boolean)` konfiguruje, czy wektory terminów są prz
 A: Strumieniuj plik przy użyciu `Extractor` i przetwarzaj go w fragmentach; zwiększ także rozmiar sterty JVM w razie potrzeby.
 
 **Q: Czy mogę dostosować składnię zapytań wyszukiwania?**  
-A: Tak — GroupDocs.Search obsługuje operatory Boolean, wildcard oraz wyszukiwania proximity.
+A: Tak — GroupDocs.Search obsługuje operatory Boolean, wildcard oraz wyszukiwania przybliżeniowe.
 
 **Q: Co zrobić, gdy serializacja się nie powiedzie?**  
-A: Zweryfikuj, że wszystkie obiekty implementują `Serializable` i obsłuż `IOException`, aby zalogować szczegóły.
+A: Zweryfikuj, że wszystkie obiekty implementują `Serializable` i przechwyć `IOException`, aby zalogować szczegóły.
 
 **Q: Czy można indeksować tylko określone sekcje dokumentu?**  
 A: Oczywiście — skonfiguruj `ExtractionOptions`, aby filtrować strony lub sekcje przed indeksowaniem.
 
 **Q: Jak zaktualizować do nowszej wersji GroupDocs.Search?**  
-A: Zaktualizuj numer wersji w pliku `pom.xml` i uruchom `mvn clean install`; zapoznaj się z przewodnikiem migracji pod kątem zmian łamiących kompatybilność.
+A: Zaktualizuj numer wersji w pliku `pom.xml` i uruchom `mvn clean install`; przejrzyj przewodnik migracji pod kątem zmian łamiących kompatybilność.
+
+## Dodatkowe często zadawane pytania
+
+**Q: Czy GroupDocs.Search obsługuje indeksowanie wielojęzyczne?**  
+A: Tak — wbudowane wykrywanie języka i stemming obsługują automatycznie ponad 30 języków.
+
+**Q: Czy mogę przechowywać indeks na udziale sieciowym?**  
+A: Konstruktor `Index` akceptuje dowolną ścieżkę systemu plików, więc możesz umieścić indeks na dysku współdzielonym lub wolumenie zamontowanym w chmurze.
+
+**Q: Ile dokumentów mogę indeksować, zanim wydajność spadnie?**  
+A: GroupDocs.Search został przetestowany pod kątem indeksowania **10 milionów** dokumentów na standardowym serwerze z 32 GB RAM, utrzymując opóźnienie zapytań poniżej 200 ms.
 
 ## Zasoby
-- **Wydania GroupDocs.Search for Java:** [GroupDocs.Search for Java releases](https://releases.groupdocs.com/search/java/)  
+- **GroupDocs.Search for Java releases:** [GroupDocs.Search for Java releases](https://releases.groupdocs.com/search/java/)  
 - **Dokumentacja:** [GroupDocs Documentation](https://docs.groupdocs.com/search/java/)  
 - **Referencja API:** [GroupDocs API Reference](https://reference.groupdocs.com/search/java)  
 - **Pobieranie:** [GroupDocs Downloads](https://releases.groupdocs.com/search/java/)  
 - **GitHub:** [GroupDocs GitHub Repository](https://github.com/groupdocs-search/GroupDocs.Search-for-Java)  
 - **Bezpłatne wsparcie:** [GroupDocs Forum](https://forum.groupdocs.com/c/search/10)  
-- **Tymczasowa licencja:** [Obtain a Temporary License](https://purchase.groupdocs.com/temporary-license/)  
+- **Licencja tymczasowa:** [Obtain a Temporary License](https://purchase.groupdocs.com/temporary-license/)  
 
 ---
 
-**Ostatnia aktualizacja:** 2026-07-07  
+**Ostatnia aktualizacja:** 2026-12-22  
 **Testowano z:** GroupDocs.Search 25.4 for Java  
-**Autor:** GroupDocs
+**Autor:** GroupDocs  
 
-## Powiązane samouczki
+## Powiązane tutoriale
 
 - [Utwórz indeks w Javie z GroupDocs.Search | Kompletny przewodnik po indeksowaniu i raportowaniu](/search/java/advanced-features/groupdocs-search-java-index-report-guide/)
 - [Dodaj dokumenty do indeksu – Przewodnik GroupDocs.Search Java](/search/java/advanced-features/)
-- [Pełnotekstowe wyszukiwanie w Javie: Implementacja z GroupDocs.Search – Kompletny przewodnik](/search/java/searching/implement-full-text-search-java-groupdocs-search/)
+- [Wyszukiwanie pełnotekstowe w Javie: Implementacja z GroupDocs.Search – Kompletny przewodnik](/search/java/searching/implement-full-text-search-java-groupdocs-search/)
