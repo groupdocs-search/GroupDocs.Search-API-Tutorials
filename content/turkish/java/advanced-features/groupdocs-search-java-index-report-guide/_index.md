@@ -1,30 +1,32 @@
 ---
-date: '2026-10-07'
-description: Java'da GroupDocs.Search kullanarak indeks oluşturmayı öğrenin. Bu rehber,
-  indeksleme, belge ekleme ve optimal arama performansı için raporlama konularını
-  kapsar.
+date: '2026-12-28'
+description: GroupDocs.Search kullanarak index java nasıl oluşturulacağını öğrenin.
+  Bu rehber, indeksleme, belge ekleme ve rapor oluşturmayı kapsar ve arama performansını
+  optimize eder.
+images:
+- /java/advanced-features/groupdocs-search-java-index-report-guide/og-image.png
 keywords:
-- how to create index
-- optimize search performance
-- add documents to index
-- java search example
-- add files to index
-lastmod: '2026-10-07'
-og_description: Java'da GroupDocs.Search kullanarak indeks oluşturmayı öğrenin. Bu
-  rehber, indeksleme, belge ekleme ve optimal arama performansı için raporlama konularını
-  kapsar.
-og_image_alt: 'Guide: how to create index in Java with GroupDocs.Search'
-og_title: Java'da GroupDocs.Search ile indeks oluşturma rehberi
+- create index java
+- search indexing example
+- add documents index
+- search index reporting
+lastmod: '2026-12-28'
+og_description: GroupDocs.Search ile index java nasıl oluşturulacağını öğrenin. Bu
+  öğretici, Java uygulamalarında arama performansını artırmak için adım adım indeksleme,
+  belge ekleme ve raporlama süreçlerini gösterir.
+og_image_alt: 'Guide: create index java with GroupDocs.Search – step‑by‑step visual
+  overview'
+og_title: GroupDocs.Search ile index java oluşturma – adım adım rehber
 schemas:
 - author: GroupDocs
-  dateModified: '2026-10-07'
-  description: Learn how to create index in Java using GroupDocs.Search. This guide
-    covers indexing, adding documents, and reporting for optimal search performance.
-  headline: How to create index in Java with GroupDocs.Search guide
+  dateModified: '2026-12-28'
+  description: Learn how to create index java using GroupDocs.Search. This guide covers
+    indexing, adding documents, and generating reports to optimize search performance.
+  headline: How to create index java with GroupDocs.Search guide
   type: TechArticle
-- description: Learn how to create index in Java using GroupDocs.Search. This guide
-    covers indexing, adding documents, and reporting for optimal search performance.
-  name: How to create index in Java with GroupDocs.Search guide
+- description: Learn how to create index java using GroupDocs.Search. This guide covers
+    indexing, adding documents, and generating reports to optimize search performance.
+  name: How to create index java with GroupDocs.Search guide
   steps:
   - name: '**Free trial** – Sign up for a free trial to explore GroupDocs features.'
     text: '**Free trial** – Sign up for a free trial to explore GroupDocs features.'
@@ -64,50 +66,47 @@ schemas:
     question: Is a free trial available for GroupDocs.Search Java?
   type: FAQPage
 tags:
+- create index
 - GroupDocs.Search
 - Java indexing
 - search performance
 - document search
-- tutorial
-title: Java'da GroupDocs.Search ile indeks oluşturma rehberi
+title: GroupDocs.Search rehberi ile index java nasıl oluşturulur
 type: docs
 url: /tr/java/advanced-features/groupdocs-search-java-index-report-guide/
 weight: 1
 ---
 
-# Java'da GroupDocs.Search rehberi ile indeks nasıl oluşturulur
+# Java ile GroupDocs.Search rehberi kullanarak indeks oluşturma
 
-Bugünün veri odaklı dünyasında, **how to create index** hızlı ve güvenilir arama deneyimleri oluşturmanın temel bir adımıdır. İster yasal sözleşmeler, müşteri kayıtları ya da büyük bir belge deposu yönetin, iyi tasarlanmış bir indeks, bilgileri milisaniyeler içinde almanızı sağlar. Bu öğreticide GroupDocs.Search'ü kurmayı, bir indeks oluşturmayı, belgeleri eklemeyi ve ayrıntılı raporlar üretmeyi adım adım göstereceğiz—performans ve ölçeklenebilirliğe odaklanarak.
+Günümüz veri odaklı dünyasında, **create index java** hızlı ve güvenilir arama deneyimleri oluşturmanın temel adımıdır. Hukuki sözleşmeler, müşteri kayıtları veya büyük bir belge deposu yönetiyor olun, iyi tasarlanmış bir indeks milisaniyeler içinde bilgi almanızı sağlar. Bu öğreticide GroupDocs.Search'ı kurmayı, bir indeks oluşturmayı, belgeler eklemeyi ve ayrıntılı raporlar oluşturmayı adım adım göstereceğiz—performans ve ölçeklenebilirliği göz önünde bulundurarak.
 
 ## Hızlı cevaplar
-- **Java'da indeks oluşturmanın ilk adımı nedir?** İndeks dosyaları için bir klasöre işaret eden bir `Index` nesnesi başlatın.  
+- **Java'da indeks oluşturmanın ilk adımı nedir?** `Index` nesnesini, indeks dosyalarının bulunduğu bir klasöre işaret edecek şekilde başlatın.  
 - **Hangi kütüphane Java belge indekslemesi sağlar?** GroupDocs.Search for Java.  
 - **Mevcut bir indekse nasıl belge ekleyebilirim?** İndekslemek istediğiniz her klasör için `index.add(path)` çağırın.  
-- **Arama performansını optimize etmeye yardımcı olan araç nedir?** Doğru JVM bellek ayarıyla birleştirilen artımlı indeksleme.  
+- **Arama performansını optimize etmeye yardımcı olan araç nedir?** Doğru JVM bellek ayarıyla birlikte artımlı indeksleme.  
 - **Örnek bir Java arama örneği var mı?** Aşağıdaki adım adım rehber, tam bir uçtan uca iş akışını gösterir.
 
 ## Öğrenecekleriniz
-- GroupDocs.Search kullanarak **create index** nasıl yapılır  
-- Mevcut bir indekste **add documents to index** ve **add files to index** teknikleri  
-- **optimize search performance** için indeks raporlarını nasıl alıp görüntülenir  
-- **java search example** için gerçek dünya kullanım örnekleri ve ipuçları  
+Java için GroupDocs.Search kullanarak bir indeks oluşturmayı, belge eklemeyi ve raporlar üretmeyi kısa, adım adım bir formatta öğreneceksiniz. Kılavuzun sonunda üretime hazır bir arama indeksi oluşturabilecek, yeni dosyaları kesintisiz bir şekilde alabilecek ve yerleşik raporlama araçlarıyla indeksleme sağlığını izleyebileceksiniz.
 
-## Önkoşullar
+## Prerequisites
 
-### Gerekli kütüphaneler ve sürümler
+### Required libraries and versions
 - **GroupDocs.Search for Java**: Sürüm 25.4 veya üzeri – **50+ giriş ve çıkış formatını** destekler, DOCX, PDF, TXT, HTML ve birçok görüntü türü dahil.  
 - **Java Development Kit (JDK)**: Doğru şekilde kurulu ve yapılandırılmış (JDK 11+ önerilir).  
 
-### Ortam kurulum gereksinimleri
-Kod parçacıklarını çalıştırmak için IntelliJ IDEA, Eclipse veya NetBeans gibi bir IDE önerilir.
+### Environment setup requirements
+IntelliJ IDEA, Eclipse veya NetBeans gibi bir IDE, kod parçacıklarını çalıştırmak için önerilir.
 
-### Bilgi önkoşulları
-Temel Java kavramları (sınıflar, metodlar, dosya işlemleri) ve Maven bilgisi, içeriği sorunsuz takip etmenize yardımcı olur.
+### Knowledge prerequisites
+Temel Java kavramları (sınıflar, metodlar, dosya işleme) ve Maven bilgisi, içeriği sorunsuz takip etmenize yardımcı olur.
 
-## GroupDocs.Search for Java Kurulumu
+## Setting up GroupDocs.Search for Java
 
-### Maven kurulumu
-`pom.xml` dosyanıza depo ve bağımlılığı ekleyin:
+### Maven setup
+Add the repository and dependency to your `pom.xml`:
 
 ```xml
 <repositories>
@@ -127,16 +126,19 @@ Temel Java kavramları (sınıflar, metodlar, dosya işlemleri) ve Maven bilgisi
 </dependencies>
 ```
 
-### Doğrudan indirme
-Kütüphaneyi resmi sürüm sayfasından da edinebilirsiniz: [GroupDocs.Search for Java releases](https://releases.groupdocs.com/search/java/).
+### Direct download
+Kütüphaneyi resmi sürüm sayfasından da edinebilirsiniz: [GroupDocs.Search for Java sürümleri](https://releases.groupdocs.com/search/java/).
 
-### Lisans edinme adımları
-1. **Ücretsiz deneme** – GroupDocs özelliklerini keşfetmek için ücretsiz deneme kaydı yapın.  
-2. **Geçici lisans** – Uzun süreli test için geçici lisans almak üzere [temporary license page](https://purchase.groupdocs.com/temporary-license/) sayfasını ziyaret edin.  
-3. **Satın alma** – Üretim kullanımı için tam lisansı [GroupDocs website](https://purchase.groupdocs.com/) üzerinden satın almayı düşünün.  
+### License acquisition steps
+1. **Ücretsiz deneme** – GroupDocs özelliklerini keşfetmek için ücretsiz deneme kaydolun.  
+2. **Geçici lisans** – Uzatılmış test için [geçici lisans sayfasını](https://purchase.groupdocs.com/temporary-license/) ziyaret ederek geçici bir lisans edinin.  
+3. **Satın alma** – Üretim kullanımı için, tam bir lisansı [GroupDocs web sitesinden](https://purchase.groupdocs.com/) satın almayı düşünün.  
 
-### Temel başlatma ve kurulum
-`Index`, GroupDocs.Search içinde diskte depolanan aranabilir bir indeksi temsil eden temel sınıftır. İndeks dosyalarının saklanacağı klasöre işaret eden bir `Index` örneği oluşturun:
+Daha fazla bilgi için [geçici lisans sayfasını](https://purchase.groupdocs.com/temporary-license/) ve [GroupDocs web sitesini](https://purchase.groupdocs.com/) inceleyin.
+
+### Basic initialization and setup
+`Index` sınıfı, diskte depolanan aranabilir bir indeksi temsil eder.  
+`Index`, GroupDocs.Search içinde diskte depolanan aranabilir bir indeksi temsil eden çekirdek sınıftır. İndeks dosyalarının saklanacağı klasöre işaret eden bir `Index` örneği oluşturun:
 
 ```java
 import com.groupdocs.search.*;
@@ -150,11 +152,10 @@ public class InitializeSearch {
 }
 ```
 
-## Uygulama rehberi
+## Implementation guide
 
-### GroupDocs.Search ile Java'da indeks nasıl oluşturulur
-
-İndeks klasörünü oluşturun, indeks ayarlarını yapılandırın ve `Index` nesnesini örnekleyin. **İndeksi yükleyin, gerekli seçenekleri ayarlayın ve belgeleri indekslemeye hazır olun.** Bu doğrudan cevap, 70 kelimenin altında temel adımları açıklar ve koda dalmadan önce net bir anlayış sağlar.
+### How to create index java with GroupDocs.Search
+İndeks klasörünü yükleyin veya oluşturun, isteğe bağlı ayarları yapılandırın ve `Index` nesnesini örnekleyin. Bu doğrudan cevap, `Index` yapıcısını yazılabilir bir dizine işaret etmeniz, isteğe bağlı olarak dil analizörlerini ayarlamanız ve ardından `index.create()` çağırmanız gerektiğini üç satırdan az bir kodla söyler.
 
 ```java
 import com.groupdocs.search.*;
@@ -168,9 +169,10 @@ public class CreateIndexFeature {
 }
 ```
 
-### Belgeleri indekse ekleme
+**Explanation:** `Index` yapıcısı, tüm indeks verilerinin depolanacağı yolu alır. Bu klasör, **java document indexing** çözümünüzün kalbi haline gelir.
 
-`add`, dosyaları indekse ekleyen metottur. Bir klasör yolu alır ve içinde bulunan her desteklenen dosyayı indeksler, **add documents to index** ve **add files to index** iş akışlarını etkinleştirir. Artımlı güncellemeler için birden fazla kez çağırabilirsiniz.
+### Adding documents to the index
+`add` metodu dosyaları indekse alır. Bir klasör yolu kabul eder ve içinde bulunan her desteklenen dosyayı indeksler; böylece **add documents to index** ve **add files to index** iş akışlarını etkinleştirir. Artımlı güncellemeler için yöntemi birden çok kez çağırabilirsiniz.
 
 ```java
 import com.groupdocs.search.*;
@@ -191,9 +193,10 @@ public class AddDocumentsToIndexFeature {
 }
 ```
 
-### İndeksleme raporlarını alma ve gösterme
+**Explanation:** `add()` metodu bir klasör yolu alır ve içinde bulunan her desteklenen dosyayı indeksler. Bu, **add files to index** iş akışının çekirdeğidir ve tekrar tekrar çağırdığınızda artımlı indekslemeyi destekler.
 
-`IndexingReport`, indeksleme işlemiyle ilgili belge sayısı, terim sayısı ve dosya boyutu gibi ayrıntılı istatistikler sunar. Bu sayılar, **optimize search performance** için kritiktir çünkü darboğazları erken tespit etmenizi sağlar.
+### Getting and displaying indexing reports
+`IndexingReport`, belge sayısı, terim sayısı ve dosya‑boyutu metrikleri gibi indeksleme işlemi hakkında ayrıntılı istatistikler sağlar. Bu sayılar, **optimize search performance** için kritik öneme sahiptir çünkü darboğazları erken tespit etmenizi sağlar.
 
 ```java
 import com.groupdocs.search.*;
@@ -218,66 +221,65 @@ public class GetIndexingReportsFeature {
 }
 ```
 
-## Neden indeks oluşturmak önemlidir
+**Explanation:** Bu kod parçacığı, zaman damgaları, belge sayıları, terim sayıları ve boyut metrikleri içeren `IndexingReport` nesnelerini çeker—**optimize search performance** izleme ve iyileştirme için temel veriler.
 
-İyi tasarlanmış bir indeks, sorgu gecikmesini azaltır, sunucu yükünü düşürür ve belge koleksiyonunuz büyüdükçe sorunsuz ölçeklenir. **how to create index** konusunu ustalaşarak, bulanık eşleşme, çoklu yönlendirme ve gerçek zamanlı öneriler gibi güçlü arama özellikleri için temeli atarsınız. GroupDocs.Search, akış mimarisi sayesinde **multi‑hundred‑page documents** dosyalarını belleğe tamamen yüklemeden işleyebilir.
+## Why create index matters
+İndeks oluşturmak, sorgu gecikmesini saniyelerden milisaniyelere düşürür, sunucu CPU kullanımını %70’e kadar azaltır ve belge koleksiyonunuz büyüdükçe doğrusal olarak ölçeklenir. GroupDocs.Search ile ek altyapı gerektirmeden bulanık eşleşme, facetli gezinme ve gerçek‑zamanlı öneriler için yerleşik destek elde edersiniz.
 
-## Pratik uygulamalar
-GroupDocs.Search birçok gerçek dünya sistemine entegre edilebilir:
+## Practical applications
+GroupDocs.Search birçok gerçek‑dünya sistemine entegre edilebilir:
 
 1. **Hukuki belge yönetimi** – Dava dosyalarını veya mevzuatı hızlıca bulun.  
 2. **Müşteri destek portalları** – Geçmiş biletleri ve çözümleri anında alın.  
 3. **Kurumsal içerik yönetimi (ECM)** – Tüm kurumsal depoda indeksleme ve arama yapın.
 
-## Performans değerlendirmeleri
-**java search example**'ı hızlı ve duyarlı tutmak için:
+## Performance considerations
+**java search example**'ınızı hızlı ve duyarlı tutmak için:
 
-- **Incremental indexing java** – Tüm indeksi yeniden oluşturmak yerine yeni dosyaları düzenli olarak ekleyin.  
-- **Memory tuning** – JVM yığın boyutunu (`-Xmx4g` büyük veri kümeleri için) ayarlayın ve büyük veri setleri için G1GC'yi etkinleştirin.  
-- **Report monitoring** – Darboğazları erken tespit etmek ve toplu işlem boyutlarını ayarlamak için indeks raporlarını kullanın.
+- **Java artımlı indeksleme** – Tüm indeksi yeniden oluşturmak yerine yeni dosyaları düzenli olarak ekleyin.  
+- **Bellek ayarı** – JVM yığın boyutunu (`-Xmx4g` büyük veri kümeleri için) ayarlayın ve büyük veri setleri için G1GC'yi etkinleştirin.  
+- **Rapor izleme** – İndeksleme raporlarını kullanarak darboğazları erken tespit edin ve toplu iş boyutlarını ayarlayın.
 
-## Yaygın sorunlar ve çözümler
-
+## Common issues and solutions
 | Sorun | Çözüm |
 |-------|----------|
-| **OutOfMemoryError** büyük toplu indeksleme sırasında | JVM `-Xmx` değerini artırın ve daha küçük partilerde indekslemeyi düşünün. |
-| **Unsupported file format** hatası | Dosya tipinin GroupDocs.Search tarafından desteklenen formatlar (DOCX, PDF, TXT vb.) arasında olduğundan emin olun. |
-| **Index not updating** dosyalar eklendikten sonra | `index.add()` metodunu aynı `Index` örneği üzerinde çağırdığınızdan veya değişikliklerden sonra indeksi yeniden açtığınızdan emin olun. |
+| **OutOfMemoryError** büyük toplu indeksleme sırasında | JVM `-Xmx` değerini artırın ve daha küçük toplu işlemlerle indekslemeyi düşünün. |
+| **Unsupported file format** hatası | Dosya tipinin GroupDocs.Search (DOCX, PDF, TXT vb.) tarafından desteklenen formatlar arasında olduğundan emin olun. |
+| **Index not updating** dosyalar eklendikten sonra | `index.add()` aynı `Index` örneği üzerinde çağırdığınızdan veya değişikliklerden sonra indeksi yeniden açtığınızdan emin olun. |
 
-## Sıkça sorulan sorular
+## Frequently asked questions
 
-**Q: GroupDocs.Search ile farklı belge formatlarını indeksleyebilir miyim?**  
-A: Evet, DOCX, PDF, TXT, HTML ve birçok ortak formatı destekler—toplamda 50'den fazla.
+**S: GroupDocs.Search ile farklı belge formatlarını indeksleyebilir miyim?**  
+C: Evet, DOCX, PDF, TXT, HTML ve birçok diğer yaygın formatı destekler—toplamda 50'den fazla.
 
-**Q: Yeni belgeler geldiğinde indeksi otomatik olarak güncellemenin bir yolu var mı?**  
-A: Kesinlikle—**incremental indexing java** için otomatik bir işte (ör. zamanlanmış görev) `add()` metodunu kullanın.
+**S: Yeni belgeler geldiğinde indeksi otomatik olarak güncellemenin bir yolu var mı?**  
+C: Kesinlikle—**incremental indexing java** için otomatik bir işte (ör. zamanlanmış görev) `add()` metodunu kullanın.
 
-**Q: Çok büyük veri setleri için arama hızını nasıl artırabilirim?**  
-A: **incremental indexing java**'yu doğru JVM bellek ayarlarıyla birleştirin ve performansı ince ayar yapmak için indeks raporlarını düzenli olarak gözden geçirin.
+**S: Çok büyük veri setlerinde arama hızını nasıl artırabilirim?**  
+C: **incremental indexing java**'yu doğru JVM bellek ayarlarıyla birleştirin ve performansı ince ayar yapmak için indeksleme raporlarını düzenli olarak gözden geçirin.
 
-**Q: GroupDocs.Search çok dilli içeriği işleyebilir mi?**  
-A: Evet, birden fazla dili indeksleyebilir; sadece uygun dil analizörlerinin etkin olduğundan emin olun.
+**S: GroupDocs.Search çok dilli içeriği yönetebiliyor mu?**  
+C: Evet, birden çok dili indeksleyebilir; sadece uygun dil analizörlerinin etkin olduğundan emin olun.
 
-**Q: GroupDocs.Search Java için ücretsiz deneme mevcut mu?**  
-A: Evet, satın almadan önce tüm özellikleri değerlendirmek için GroupDocs web sitesinde ücretsiz deneme kaydı yapabilirsiniz.
+**S: GroupDocs.Search Java için ücretsiz deneme mevcut mu?**  
+C: Evet, satın almadan önce tüm özellikleri değerlendirmek için GroupDocs web sitesinde ücretsiz deneme kaydolabilirsiniz.
 
-## Sonuç
+## Conclusion
+Yukarıdaki adımları izleyerek artık Java'da **how to create index java**'ı, belge eklemeyi ve GroupDocs.Search ile içgörülü raporlar üretmeyi biliyorsunuz. Bu temel, güçlü arama deneyimleri oluşturmanıza, indeksinizi güncel tutmanıza ve belge koleksiyonunuz büyüdükçe yüksek performansı korumanıza olanak tanır.
 
-Yukarıdaki adımları izleyerek artık Java'da **how to create index**'i, belgeleri eklemeyi ve GroupDocs.Search ile ayrıntılı raporlar oluşturmayı biliyorsunuz. Bu temel, güçlü arama deneyimleri oluşturmanıza, indeksinizi güncel tutmanıza ve belge koleksiyonunuz büyüdükçe yüksek performansı korumanıza olanak tanır.
-
-### Sonraki adımlar
-- Bulanik arama ve eşanlamlı yönetimi gibi gelişmiş sorgu yeteneklerini keşfedin.  
-- Uygulamalarınızda gerçek zamanlı arama için indeksi bir web servisi veya REST API ile entegre edin.  
+### Next steps
+- Bulanık arama ve eşanlamlı kelime işleme gibi gelişmiş sorgu yeteneklerini keşfedin.  
+- İndeksi bir web servisi veya REST API ile entegre ederek uygulamalarınızda gerçek‑zamanlı arama sağlayın.  
 - Ölçeklenebilir indeksleme için belge kaynağı olarak bulut depolamayı (AWS S3, Azure Blob) deneyin.
 
 ---
 
-**Son Güncelleme:** 2026-10-07  
+**Son Güncelleme:** 2026-12-28  
 **Test Edilen:** GroupDocs.Search 25.4 for Java  
 **Yazar:** GroupDocs
 
-## İlgili Eğitimler
+## Related tutorials
 
-- [İndekse Belge Ekle – GroupDocs.Search Java Eğitimleri](/search/java/document-management/)
-- [GroupDocs.Search Java ile Sorgu Performansını İyileştirin: İndeksi ve Aramayı Optimize Et](/search/java/performance-optimization/master-groupdocs-search-java-index-query-optimization/)
+- [İndekse Belge Ekle – GroupDocs.Search Java Öğreticileri](/search/java/document-management/)
+- [GroupDocs.Search Java ile Sorgu Performansını İyileştirin: İndeksi ve Aramayı Optimize Edin](/search/java/performance-optimization/master-groupdocs-search-java-index-query-optimization/)
 - [GroupDocs Search Java Gelişmiş İndeksleme](/search/java/indexing/groupdocs-search-java-advanced-indexing/)

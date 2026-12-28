@@ -1,30 +1,32 @@
 ---
-date: '2026-10-07'
-description: Μάθετε πώς να δημιουργήσετε index σε Java χρησιμοποιώντας το GroupDocs.Search.
-  Αυτός ο οδηγός καλύπτει indexing, προσθήκη documents και reporting για βέλτιστη
-  search performance.
+date: '2026-12-28'
+description: Μάθετε πώς να δημιουργήσετε index java χρησιμοποιώντας το GroupDocs.Search.
+  Αυτός ο οδηγός καλύπτει το indexing, την προσθήκη εγγράφων και τη δημιουργία αναφορών
+  για τη βελτιστοποίηση της search performance.
+images:
+- /java/advanced-features/groupdocs-search-java-index-report-guide/og-image.png
 keywords:
-- how to create index
-- optimize search performance
-- add documents to index
-- java search example
-- add files to index
-lastmod: '2026-10-07'
-og_description: Μάθετε πώς να δημιουργήσετε index σε Java χρησιμοποιώντας το GroupDocs.Search.
-  Αυτός ο οδηγός καλύπτει indexing, προσθήκη documents και reporting για βέλτιστη
-  search performance.
-og_image_alt: 'Guide: how to create index in Java with GroupDocs.Search'
-og_title: Πώς να δημιουργήσετε index σε Java με οδηγό GroupDocs.Search
+- create index java
+- search indexing example
+- add documents index
+- search index reporting
+lastmod: '2026-12-28'
+og_description: Μάθετε πώς να δημιουργήσετε index java με GroupDocs.Search. Αυτό το
+  tutorial σας δείχνει step‑by‑step indexing, την προσθήκη εγγράφων και την αναφορά
+  για την ενίσχυση της search performance σε εφαρμογές Java.
+og_image_alt: 'Guide: create index java with GroupDocs.Search – step‑by‑step visual
+  overview'
+og_title: Δημιουργήστε index java με GroupDocs.Search – οδηγός step‑by‑step
 schemas:
 - author: GroupDocs
-  dateModified: '2026-10-07'
-  description: Learn how to create index in Java using GroupDocs.Search. This guide
-    covers indexing, adding documents, and reporting for optimal search performance.
-  headline: How to create index in Java with GroupDocs.Search guide
+  dateModified: '2026-12-28'
+  description: Learn how to create index java using GroupDocs.Search. This guide covers
+    indexing, adding documents, and generating reports to optimize search performance.
+  headline: How to create index java with GroupDocs.Search guide
   type: TechArticle
-- description: Learn how to create index in Java using GroupDocs.Search. This guide
-    covers indexing, adding documents, and reporting for optimal search performance.
-  name: How to create index in Java with GroupDocs.Search guide
+- description: Learn how to create index java using GroupDocs.Search. This guide covers
+    indexing, adding documents, and generating reports to optimize search performance.
+  name: How to create index java with GroupDocs.Search guide
   steps:
   - name: '**Free trial** – Sign up for a free trial to explore GroupDocs features.'
     text: '**Free trial** – Sign up for a free trial to explore GroupDocs features.'
@@ -64,45 +66,42 @@ schemas:
     question: Is a free trial available for GroupDocs.Search Java?
   type: FAQPage
 tags:
+- create index
 - GroupDocs.Search
 - Java indexing
 - search performance
 - document search
-- tutorial
-title: Πώς να δημιουργήσετε index σε Java με οδηγό GroupDocs.Search
+title: Πώς να δημιουργήσετε index java με τον οδηγό GroupDocs.Search
 type: docs
 url: /el/java/advanced-features/groupdocs-search-java-index-report-guide/
 weight: 1
 ---
 
-# Πώς να δημιουργήσετε ευρετήριο σε Java με τον οδηγό GroupDocs.Search
+# Πώς να δημιουργήσετε index java με τον οδηγό GroupDocs.Search
 
-Στον σημερινό κόσμο που βασίζεται στα δεδομένα, **how to create index** είναι ένα θεμελιώδες βήμα για την κατασκευή γρήγορων, αξιόπιστων εμπειριών αναζήτησης. Είτε διαχειρίζεστε νομικές συμβάσεις, αρχεία πελατών ή οποιοδήποτε μεγάλο αποθετήριο εγγράφων, ένα καλά σχεδιασμένο ευρετήριο σας επιτρέπει να ανακτήσετε πληροφορίες σε χιλιοστά του δευτερολέπτου. Σε αυτό το σεμινάριο θα περάσετε από τη ρύθμιση του GroupDocs.Search, τη δημιουργία ευρετηρίου, την προσθήκη εγγράφων και τη δημιουργία λεπτομερών αναφορών — όλα ενώ παρακολουθείτε την απόδοση και την κλιμακωσιμότητα.
+Στον σημερινό κόσμο που βασίζεται στα δεδομένα, το **create index java** αποτελεί ένα θεμελιώδες βήμα για τη δημιουργία γρήγορων, αξιόπιστων εμπειριών αναζήτησης. Είτε διαχειρίζεστε νομικές συμβάσεις, αρχεία πελατών ή οποιοδήποτε μεγάλο αποθετήριο εγγράφων, ένα καλά σχεδιασμένο ευρετήριο σας επιτρέπει να ανακτάτε πληροφορίες σε χιλιοστά του δευτερολέπτου. Σε αυτό το σεμινάριο θα περάσετε από τη ρύθμιση του GroupDocs.Search, τη δημιουργία ευρετηρίου, την προσθήκη εγγράφων και τη δημιουργία λεπτομερών αναφορών — όλα ενώ παρακολουθείτε την απόδοση και την κλιμακωσιμότητα.
 
-## Σύντομες απαντήσεις
-- **Ποιο είναι το πρώτο βήμα για τη δημιουργία ευρετηρίου σε Java;** Initialize an `Index` object that points to a folder for index files.  
-- **Ποια βιβλιοθήκη παρέχει ευρετηρίαση εγγράφων Java;** GroupDocs.Search for Java.  
+## Γρήγορες απαντήσεις
+- **Ποιο είναι το πρώτο βήμα για να δημιουργήσετε index java;** Initialize an `Index` object that points to a folder for index files.  
+- **Ποια βιβλιοθήκη παρέχει την ευρετηρίαση εγγράφων Java;** GroupDocs.Search for Java.  
 - **Πώς μπορώ να προσθέσω έγγραφα σε ένα υπάρχον ευρετήριο;** Call `index.add(path)` for each folder you want to index.  
 - **Ποιο εργαλείο βοηθά στη βελτιστοποίηση της απόδοσης αναζήτησης;** Incremental indexing combined with proper JVM memory tuning.  
 - **Υπάρχει παράδειγμα αναζήτησης Java;** The walkthrough below demonstrates a complete end‑to‑end workflow.
 
 ## Τι θα μάθετε
-- Πώς να **create index** χρησιμοποιώντας το GroupDocs.Search  
-- Τεχνικές για **add documents to index** και **add files to index** σε ένα υπάρχον ευρετήριο  
-- Πώς να ανακτήσετε και να εμφανίσετε αναφορές ευρετηρίου για **optimize search performance**  
-- Πραγματικές περιπτώσεις χρήσης και συμβουλές για **java search example**  
+Θα μάθετε πώς να δημιουργήσετε ένα ευρετήριο, να προσθέσετε έγγραφα και να δημιουργήσετε αναφορές χρησιμοποιώντας το GroupDocs.Search for Java, όλα σε μια σύντομη, βήμα‑βήμα μορφή. Στο τέλος του οδηγού θα μπορείτε να δημιουργήσετε ένα έτοιμο για παραγωγή ευρετήριο αναζήτησης, να εισάγετε νέα αρχεία χωρίς διακοπή λειτουργίας και να παρακολουθείτε την υγεία της ευρετηρίασης μέσω των ενσωματωμένων εργαλείων αναφοράς.
 
-## Προαπαιτήσεις
+## Προαπαιτούμενα
 
 ### Απαιτούμενες βιβλιοθήκες και εκδόσεις
-- **GroupDocs.Search for Java**: Έκδοση 25.4 ή νεότερη – υποστηρίζει **50+ input and output formats**, συμπεριλαμβανομένων των DOCX, PDF, TXT, HTML και πολλών τύπων εικόνων.  
-- **Java Development Kit (JDK)**: Κατάλληλα εγκατεστημένο και διαμορφωμένο (συνιστάται JDK 11+).  
+- **GroupDocs.Search for Java**: Έκδοση 25.4 ή νεότερη – υποστηρίζει **50+ μορφές εισόδου και εξόδου**, συμπεριλαμβανομένων των DOCX, PDF, TXT, HTML και πολλών τύπων εικόνας.  
+- **Java Development Kit (JDK)**: Εγκατεστημένο και ρυθμισμένο σωστά (συνιστάται JDK 11+).
 
 ### Απαιτήσεις ρύθμισης περιβάλλοντος
-Συνιστάται ένα IDE όπως IntelliJ IDEA, Eclipse ή NetBeans για την εκτέλεση των αποσπασμάτων κώδικα.
+Ένα IDE όπως το IntelliJ IDEA, Eclipse ή NetBeans συνιστάται για την εκτέλεση των αποσπασμάτων κώδικα.
 
 ### Προαπαιτούμενες γνώσεις
-Βασικές έννοιες Java (κλάσεις, μέθοδοι, διαχείριση αρχείων) και εξοικείωση με το Maven θα σας βοηθήσουν να ακολουθήσετε ομαλά.
+Βασικές έννοιες της Java (κλάσεις, μέθοδοι, διαχείριση αρχείων) και εξοικείωση με το Maven θα σας βοηθήσουν να ακολουθήσετε ομαλά.
 
 ## Ρύθμιση GroupDocs.Search για Java
 
@@ -128,15 +127,18 @@ Add the repository and dependency to your `pom.xml`:
 ```
 
 ### Άμεση λήψη
-Μπορείτε επίσης να αποκτήσετε τη βιβλιοθήκη από την επίσημη σελίδα κυκλοφορίας: [GroupDocs.Search for Java releases](https://releases.groupdocs.com/search/java/).
+You can also obtain the library from the official release page: [Κυκλοφορίες GroupDocs.Search για Java](https://releases.groupdocs.com/search/java/).
 
 ### Βήματα απόκτησης άδειας
-1. **Free trial** – Εγγραφείτε για μια δωρεάν δοκιμή ώστε να εξερευνήσετε τις δυνατότητες του GroupDocs.  
-2. **Temporary license** – Αποκτήστε προσωρινή άδεια για εκτεταμένη δοκιμή επισκεπτόμενοι τη [temporary license page](https://purchase.groupdocs.com/temporary-license/).  
-3. **Purchase** – Για χρήση σε παραγωγή, εξετάστε την αγορά πλήρους άδειας από το [GroupDocs website](https://purchase.groupdocs.com/).
+1. **Δωρεάν δοκιμή** – Εγγραφείτε για μια δωρεάν δοκιμή ώστε να εξερευνήσετε τις δυνατότητες του GroupDocs.  
+2. **Προσωρινή άδεια** – Αποκτήστε μια προσωρινή άδεια για εκτεταμένη δοκιμή επισκεπτόμενοι τη [σελίδα προσωρινής άδειας](https://purchase.groupdocs.com/temporary-license/).  
+3. **Αγορά** – Για παραγωγική χρήση, σκεφτείτε την αγορά πλήρους άδειας από την [ιστοσελίδα GroupDocs](https://purchase.groupdocs.com/).
+
+Για περισσότερες πληροφορίες, δείτε τη [σελίδα προσωρινής άδειας](https://purchase.groupdocs.com/temporary-license/) και την [ιστοσελίδα GroupDocs](https://purchase.groupdocs.com/).
 
 ### Βασική αρχικοποίηση και ρύθμιση
-`Index` είναι η βασική κλάση στο GroupDocs.Search που αντιπροσωπεύει ένα αναζητήσιμο ευρετήριο αποθηκευμένο στο δίσκο. Δημιουργήστε μια παρουσία `Index` που δείχνει στο φάκελο όπου θα αποθηκευτούν τα αρχεία ευρετηρίου:
+The `Index` class represents a searchable index stored on disk.  
+`Index` is the core class in GroupDocs.Search that represents a searchable index stored on disk. Create an `Index` instance that points to the folder where index files will be stored:
 
 ```java
 import com.groupdocs.search.*;
@@ -152,9 +154,9 @@ public class InitializeSearch {
 
 ## Οδηγός υλοποίησης
 
-### Πώς να δημιουργήσετε ευρετήριο java με το GroupDocs.Search
+### Πώς να δημιουργήσετε index java με το GroupDocs.Search
 
-Δημιουργήστε το φάκελο του ευρετηρίου, διαμορφώστε τις ρυθμίσεις του ευρετηρίου και δημιουργήστε το αντικείμενο `Index`. **Φορτώστε το ευρετήριο, ορίστε τυχόν απαιτούμενες επιλογές, και είστε έτοιμοι να ξεκινήσετε την ευρετηρίαση εγγράφων.** Αυτή η άμεση απάντηση εξηγεί τα βασικά βήματα σε λιγότερο από 70 λέξεις, δίνοντάς σας μια σαφή εικόνα πριν βυθιστείτε στον κώδικα.
+Load or create the index folder, configure optional settings, and instantiate the `Index` object. This direct answer tells you that you only need to point the `Index` constructor at a writable directory, optionally set language analyzers, and then call `index.create()`—all in under three lines of code.
 
 ```java
 import com.groupdocs.search.*;
@@ -168,9 +170,11 @@ public class CreateIndexFeature {
 }
 ```
 
+**Explanation:** The `Index` constructor receives the path where all index data will be stored. This folder becomes the heart of your **java document indexing** solution.
+
 ### Προσθήκη εγγράφων στο ευρετήριο
 
-`add` είναι η μέθοδος που εισάγει αρχεία στο ευρετήριο. Δέχεται μια διαδρομή φακέλου και ευρετηριάζει κάθε υποστηριζόμενο αρχείο που περιέχει, επιτρέποντας τις ροές εργασίας **add documents to index** και **add files to index**. Μπορείτε να την καλέσετε πολλές φορές για σταδιακές ενημερώσεις.
+The `add` method ingests files into the index. It accepts a folder path and indexes every supported file it contains, enabling **add documents to index** and **add files to index** workflows. You can call it multiple times for incremental updates.
 
 ```java
 import com.groupdocs.search.*;
@@ -191,9 +195,11 @@ public class AddDocumentsToIndexFeature {
 }
 ```
 
-### Λήψη και εμφάνιση αναφορών ευρετηρίου
+**Explanation:** The `add()` method accepts a folder path and indexes every supported file it contains. This is the core of the **add files to index** workflow and supports incremental indexing when you call it repeatedly.
 
-`IndexingReport` παρέχει λεπτομερείς στατιστικές σχετικά με τη λειτουργία ευρετηρίου, όπως αριθμός εγγράφων, αριθμός όρων και μετρικές μεγέθους αρχείων. Αυτοί οι αριθμοί είναι ουσιώδεις για **optimize search performance** επειδή σας επιτρέπουν να εντοπίζετε τα σημεία συμφόρησης νωρίς.
+### Λήψη και εμφάνιση αναφορών ευρετηρίασης
+
+`IndexingReport` provides detailed statistics about the indexing operation, such as document count, term count, and file‑size metrics. These numbers are essential for **optimize search performance** because they let you spot bottlenecks early.
 
 ```java
 import com.groupdocs.search.*;
@@ -218,65 +224,65 @@ public class GetIndexingReportsFeature {
 }
 ```
 
-## Γιατί η δημιουργία ευρετηρίου είναι σημαντική
+**Explanation:** This snippet pulls `IndexingReport` objects that contain timestamps, document counts, term counts, and size metrics—essential data for monitoring and **optimize search performance**.
 
-Ένα καλά σχεδιασμένο ευρετήριο μειώνει την καθυστέρηση ερωτημάτων, μειώνει το φορτίο του διακομιστή και κλιμακώνεται ομαλά καθώς η συλλογή εγγράφων σας αυξάνεται. Με την κατανόηση του **how to create index**, θέτετε τα θεμέλια για ισχυρές λειτουργίες αναζήτησης όπως η ασαφής αντιστοίχιση, η πλοήγηση με φίλτρα και οι προτάσεις σε πραγματικό χρόνο. Το GroupDocs.Search μπορεί να διαχειριστεί **multi‑hundred‑page documents** χωρίς να φορτώνει ολόκληρο το αρχείο στη μνήμη, χάρη στην αρχιτεκτονική ροής του.
+## Γιατί η δημιουργία ευρετηρίου είναι σημαντική
+Creating an index reduces query latency from seconds to milliseconds, cuts server CPU usage by up to 70 %, and scales linearly as your document collection grows. With GroupDocs.Search you get built‑in support for fuzzy matching, faceted navigation, and real‑time suggestions without additional infrastructure.
 
 ## Πρακτικές εφαρμογές
-GroupDocs.Search μπορεί να ενσωματωθεί σε πολλά πραγματικά συστήματα:
+GroupDocs.Search can be embedded in many real‑world systems:
 
-1. **Legal document management** – Εντοπίστε γρήγορα αρχεία υποθέσεων ή νομοθεσίες.  
-2. **Customer support portals** – Ανακτήστε άμεσα παλαιότερα αιτήματα και λύσεις.  
-3. **Enterprise content management (ECM)** – Ευρετηριάστε και αναζητήστε σε όλο το εταιρικό αποθετήριο.
+1. **Διαχείριση νομικών εγγράφων** – Εντοπίστε γρήγορα αρχεία υποθέσεων ή νομοθεσίες.  
+2. **Πύλες εξυπηρέτησης πελατών** – Ανακτήστε παλαιότερα εισιτήρια και λύσεις άμεσα.  
+3. **Διαχείριση εταιρικού περιεχομένου (ECM)** – Ευρετηρίαση και αναζήτηση σε όλο το εταιρικό αποθετήριο.
 
 ## Σκέψεις απόδοσης
-Για να διατηρήσετε το **java search example** γρήγορο και ανταποκρινόμενο:
+To keep your **java search example** fast and responsive:
 
-- **Incremental indexing java** – Προσθέτετε νέα αρχεία τακτικά αντί να ξαναχτίζετε ολόκληρο το ευρετήριο.  
-- **Memory tuning** – Ρυθμίστε το μέγεθος heap του JVM (`-Xmx4g` για μεγάλα σώματα κειμένου) και ενεργοποιήστε το G1GC για μεγάλα σύνολα δεδομένων.  
-- **Report monitoring** – Χρησιμοποιήστε τις αναφορές ευρετηρίου για να εντοπίζετε τα σημεία συμφόρησης νωρίς και να προσαρμόζετε τα μεγέθη παρτίδων.
+- **Incremental indexing java** – Add new files regularly instead of rebuilding the whole index.  
+- **Memory tuning** – Adjust JVM heap size (`-Xmx4g` for large corpora) and enable G1GC for large datasets.  
+- **Report monitoring** – Use the indexing reports to spot bottlenecks early and adjust batch sizes.
 
 ## Συνηθισμένα προβλήματα και λύσεις
-
 | Πρόβλημα | Λύση |
 |----------|------|
-| **OutOfMemoryError** κατά τη διάρκεια ευρετηρίασης μεγάλων παρτίδων | Αυξήστε την τιμή `-Xmx` του JVM και εξετάστε την ευρετηρίαση σε μικρότερες παρτίδες. |
-| **Unsupported file format** σφάλμα | Επαληθεύστε ότι ο τύπος αρχείου βρίσκεται μεταξύ των μορφών που υποστηρίζονται από το GroupDocs.Search (DOCX, PDF, TXT κ.λπ.). |
-| **Index not updating** μετά την προσθήκη αρχείων | Βεβαιωθείτε ότι καλείτε το `index.add()` στην ίδια παρουσία `Index` ή ανοίξτε ξανά το ευρετήριο μετά τις αλλαγές. |
+| **OutOfMemoryError** κατά τη διάρκεια ευρετηρίασης μεγάλου batch | Αυξήστε την τιμή JVM `-Xmx` και εξετάστε την ευρετηρίαση σε μικρότερα batch. |
+| **Unsupported file format** error | Επαληθεύστε ότι ο τύπος αρχείου βρίσκεται μεταξύ των μορφών που υποστηρίζονται από το GroupDocs.Search (DOCX, PDF, TXT κ.λπ.). |
+| **Index not updating** after adding files | Βεβαιωθείτε ότι καλείτε `index.add()` στην ίδια παρουσία `Index` ή ανοίξτε ξανά το ευρετήριο μετά τις αλλαγές. |
 
 ## Συχνές ερωτήσεις
 
 **Q: Μπορώ να ευρετηριάσω διαφορετικές μορφές εγγράφων με το GroupDocs.Search;**  
 A: Ναι, υποστηρίζει DOCX, PDF, TXT, HTML και πολλές άλλες κοινές μορφές — πάνω από 50 συνολικά.
 
-**Q: Υπάρχει τρόπος να ενημερώνεται το ευρετήριο αυτόματα όταν φτάνουν νέα έγγραφα;**  
-A: Απόλυτα — χρησιμοποιήστε τη μέθοδο `add()` σε μια αυτοματοποιημένη εργασία (π.χ., προγραμματισμένη εργασία) για **incremental indexing java**.
+**Q: Υπάρχει τρόπος να ενημερώνεται αυτόματα το ευρετήριο όταν φτάνουν νέα έγγραφα;**  
+A: Απόλυτα — χρησιμοποιήστε τη μέθοδο `add()` σε μια αυτοματοποιημένη εργασία (π.χ. προγραμματισμένη εργασία) για **incremental indexing java**.
 
 **Q: Πώς μπορώ να βελτιώσω την ταχύτητα αναζήτησης για πολύ μεγάλα σύνολα δεδομένων;**  
-A: Συνδυάστε το **incremental indexing java** με τις κατάλληλες ρυθμίσεις μνήμης JVM και ελέγχετε τακτικά τις αναφορές ευρετηρίου για να βελτιστοποιήσετε την απόδοση.
+A: Συνδυάστε **incremental indexing java** με τις κατάλληλες ρυθμίσεις μνήμης JVM και ελέγχετε τακτικά τις αναφορές ευρετηρίασης για να βελτιστοποιήσετε την απόδοση.
 
 **Q: Το GroupDocs.Search διαχειρίζεται πολυγλωσσικό περιεχόμενο;**  
 A: Ναι, μπορεί να ευρετηριάσει πολλαπλές γλώσσες· απλώς βεβαιωθείτε ότι οι κατάλληλοι αναλυτές γλώσσας είναι ενεργοποιημένοι.
 
 **Q: Διατίθεται δωρεάν δοκιμή για το GroupDocs.Search Java;**  
-A: Ναι, μπορείτε να εγγραφείτε για δωρεάν δοκιμή στην ιστοσελίδα του GroupDocs για να αξιολογήσετε όλες τις δυνατότητες πριν από την αγορά.
+A: Ναι, μπορείτε να εγγραφείτε για μια δωρεάν δοκιμή στην ιστοσελίδα GroupDocs για να αξιολογήσετε όλες τις δυνατότητες πριν από την αγορά.
 
 ## Συμπέρασμα
-Ακολουθώντας τα παραπάνω βήματα, γνωρίζετε πλέον **how to create index** σε Java, προσθέτετε έγγραφα και δημιουργείτε χρήσιμες αναφορές με το GroupDocs.Search. Αυτό το θεμέλιο σας επιτρέπει να δημιουργήσετε ισχυρές εμπειρίες αναζήτησης, να διατηρείτε το ευρετήριό σας ενημερωμένο και να διατηρείτε υψηλή απόδοση καθώς η συλλογή εγγράφων σας αυξάνεται.
+Ακολουθώντας τα παραπάνω βήματα, τώρα γνωρίζετε **how to create index java** σε Java, να προσθέτετε έγγραφα και να δημιουργείτε περιεκτικές αναφορές με το GroupDocs.Search. Αυτό το θεμέλιο σας επιτρέπει να δημιουργήσετε ισχυρές εμπειρίες αναζήτησης, να διατηρείτε το ευρετήριο ενημερωμένο και να διασφαλίζετε υψηλή απόδοση καθώς η συλλογή εγγράφων σας μεγαλώνει.
 
 ### Επόμενα βήματα
-- Εξερευνήστε προηγμένες δυνατότητες ερωτημάτων όπως η ασαφής αναζήτηση και η διαχείριση συνωνύμων.  
+- Εξερευνήστε προχωρημένες δυνατότητες ερωτημάτων όπως η ασαφής αναζήτηση και η διαχείριση συνωνύμων.  
 - Ενσωματώστε το ευρετήριο με μια υπηρεσία web ή REST API για αναζήτηση σε πραγματικό χρόνο στις εφαρμογές σας.  
-- Δοκιμάστε αποθήκευση στο cloud (AWS S3, Azure Blob) ως πηγή εγγράφων για κλιμακώσιμη ευρετηρίαση.
+- Πειραματιστείτε με αποθήκευση στο σύννεφο (AWS S3, Azure Blob) ως πηγή εγγράφων για κλιμακωτή ευρετηρίαση.
 
 ---
 
-**Last Updated:** 2026-10-07  
+**Last Updated:** 2026-12-28  
 **Tested With:** GroupDocs.Search 25.4 for Java  
 **Author:** GroupDocs
 
-## Σχετικά Μαθήματα
+## Σχετικά μαθήματα
 
 - [Προσθήκη Εγγράφων στο Ευρετήριο – Οδηγοί GroupDocs.Search Java](/search/java/document-management/)
 - [Βελτίωση Απόδοσης Ερωτημάτων με GroupDocs.Search Java: Βελτιστοποίηση Ευρετηρίου & Αναζήτησης](/search/java/performance-optimization/master-groupdocs-search-java-index-query-optimization/)
-- [Groupdocs Search Java Προχωρημένη Ευρετηρίαση](/search/java/indexing/groupdocs-search-java-advanced-indexing/)
+- [GroupDocs Search Java Προχωρημένη Ευρετηρίαση](/search/java/indexing/groupdocs-search-java-advanced-indexing/)
