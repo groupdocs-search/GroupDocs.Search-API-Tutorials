@@ -1,30 +1,33 @@
 ---
-date: '2026-10-07'
-description: Erfahren Sie, wie Sie in Java mit GroupDocs.Search einen Index erstellen.
-  Dieser Leitfaden behandelt Indizierung, das Hinzufügen von Dokumenten und die Berichterstellung
-  für optimale Suchleistung.
+date: '2026-12-28'
+description: Erfahren Sie, wie Sie mit GroupDocs.Search einen Java-Index erstellen.
+  Diese Anleitung behandelt das Indexieren, das Hinzufügen von Dokumenten und das
+  Erstellen von Berichten, um die Suchleistung zu optimieren.
+images:
+- /java/advanced-features/groupdocs-search-java-index-report-guide/og-image.png
 keywords:
-- how to create index
-- optimize search performance
-- add documents to index
-- java search example
-- add files to index
-lastmod: '2026-10-07'
-og_description: Erfahren Sie, wie Sie in Java mit GroupDocs.Search einen Index erstellen.
-  Dieses Tutorial zeigt die Indizierung, das Hinzufügen von Dokumenten und die Generierung
-  von Berichten zur Optimierung der Suchleistung.
-og_image_alt: 'Guide: how to create index in Java with GroupDocs.Search'
-og_title: Leitfaden zur Erstellung eines Index in Java mit GroupDocs.Search
+- create index java
+- search indexing example
+- add documents index
+- search index reporting
+lastmod: '2026-12-28'
+og_description: Erfahren Sie, wie Sie mit GroupDocs.Search einen Java-Index erstellen.
+  Dieses Tutorial zeigt Ihnen Schritt für Schritt das Indexieren, das Hinzufügen von
+  Dokumenten und das Erstellen von Berichten, um die Suchleistung in Java‑Anwendungen
+  zu steigern.
+og_image_alt: 'Guide: create index java with GroupDocs.Search – step‑by‑step visual
+  overview'
+og_title: Java-Index mit GroupDocs.Search erstellen – Schritt‑für‑Schritt‑Anleitung
 schemas:
 - author: GroupDocs
-  dateModified: '2026-10-07'
-  description: Learn how to create index in Java using GroupDocs.Search. This guide
-    covers indexing, adding documents, and reporting for optimal search performance.
-  headline: How to create index in Java with GroupDocs.Search guide
+  dateModified: '2026-12-28'
+  description: Learn how to create index java using GroupDocs.Search. This guide covers
+    indexing, adding documents, and generating reports to optimize search performance.
+  headline: How to create index java with GroupDocs.Search guide
   type: TechArticle
-- description: Learn how to create index in Java using GroupDocs.Search. This guide
-    covers indexing, adding documents, and reporting for optimal search performance.
-  name: How to create index in Java with GroupDocs.Search guide
+- description: Learn how to create index java using GroupDocs.Search. This guide covers
+    indexing, adding documents, and generating reports to optimize search performance.
+  name: How to create index java with GroupDocs.Search guide
   steps:
   - name: '**Free trial** – Sign up for a free trial to explore GroupDocs features.'
     text: '**Free trial** – Sign up for a free trial to explore GroupDocs features.'
@@ -64,50 +67,47 @@ schemas:
     question: Is a free trial available for GroupDocs.Search Java?
   type: FAQPage
 tags:
+- create index
 - GroupDocs.Search
 - Java indexing
 - search performance
 - document search
-- tutorial
-title: Leitfaden zur Erstellung eines Index in Java mit GroupDocs.Search
+title: Wie man einen Java-Index mit GroupDocs.Search erstellt – Anleitung
 type: docs
 url: /de/java/advanced-features/groupdocs-search-java-index-report-guide/
 weight: 1
 ---
 
-# Wie man einen Index in Java mit GroupDocs.Search erstellt
+# Wie man einen Index in Java mit GroupDocs.Search erstellt – Anleitung
 
-In der heutigen datengetriebenen Welt ist **how to create index** ein grundlegender Schritt zum Aufbau schneller, zuverlässiger Sucherlebnisse. Ob Sie rechtliche Verträge, Kundendaten oder ein großes Dokumenten‑Repository verwalten, ein gut gestalteter Index ermöglicht das Abrufen von Informationen in Millisekunden. In diesem Tutorial führen wir Sie durch die Einrichtung von GroupDocs.Search, das Erstellen eines Index, das Hinzufügen von Dokumenten und das Erzeugen detaillierter Berichte – stets mit Blick auf Leistung und Skalierbarkeit.
+In der heutigen datengetriebenen Welt ist **create index java** ein grundlegender Schritt zum Aufbau schneller, zuverlässiger Sucherlebnisse. Egal, ob Sie juristische Verträge, Kundendaten oder ein großes Dokumentenarchiv verwalten, ein gut gestalteter Index ermöglicht das Abrufen von Informationen in Millisekunden. In diesem Tutorial führen wir Sie durch die Einrichtung von GroupDocs.Search, das Erstellen eines Index, das Hinzufügen von Dokumenten und das Erzeugen detaillierter Berichte – stets mit Blick auf Leistung und Skalierbarkeit.
 
 ## Schnelle Antworten
-- **Was ist der erste Schritt, um einen Index in Java zu erstellen?** Initialisieren Sie ein `Index`‑Objekt, das auf einen Ordner für Indexdateien zeigt.  
-- **Welche Bibliothek bietet Java‑Dokumentenindizierung?** GroupDocs.Search for Java.  
-- **Wie kann ich Dokumente zu einem bestehenden Index hinzufügen?** Rufen Sie `index.add(path)` für jeden Ordner auf, den Sie indizieren möchten.  
-- **Welches Werkzeug hilft, die Suchleistung zu optimieren?** Inkrementelles Indexieren kombiniert mit richtiger JVM‑Speicherabstimmung.  
-- **Gibt es ein Beispiel für die Java‑Suche?** Der untenstehende Durchlauf demonstriert einen vollständigen End‑to‑End‑Workflow.
+- **Was ist der erste Schritt, um **create index java** zu erstellen?** Initialisieren Sie ein `Index`‑Objekt, das auf einen Ordner für Indexdateien zeigt.  
+- **Welche Bibliothek bietet die Java‑Dokumentenindizierung?** GroupDocs.Search for Java.  
+- **Wie kann ich Dokumente zu einem bestehenden Index hinzufügen?** Rufen Sie `index.add(path)` für jeden zu indizierenden Ordner auf.  
+- **Welches Werkzeug hilft, die Suchleistung zu optimieren?** Inkrementelles Indexieren kombiniert mit richtiger JVM‑Speicheroptimierung.  
+- **Gibt es ein Beispiel für die Java‑Suche?** Der nachstehende Durchlauf demonstriert einen vollständigen End‑to‑End‑Workflow.
 
 ## Was Sie lernen werden
-- Wie man **create index** mit GroupDocs.Search verwendet  
-- Techniken zum **add documents to index** und **add files to index** in einem bestehenden Index  
-- Wie man Indexierungsberichte abruft und anzeigt für **optimize search performance**  
-- Praxisnahe Anwendungsfälle und Tipps für **java search example**  
+Sie lernen, wie Sie einen Index erstellen, Dokumente hinzufügen und Berichte mit GroupDocs.Search for Java generieren, und das alles in einem kompakten Schritt‑für‑Schritt‑Format. Am Ende der Anleitung können Sie einen produktionsreifen Such‑Index bereitstellen, neue Dateien ohne Ausfallzeit einbinden und die Index‑Gesundheit über integrierte Reporting‑Tools überwachen.
 
 ## Voraussetzungen
 
 ### Erforderliche Bibliotheken und Versionen
-- **GroupDocs.Search for Java**: Version 25.4 oder neuer – unterstützt **50+ Eingabe‑ und Ausgabeformate**, einschließlich DOCX, PDF, TXT, HTML und vielen Bildtypen.  
-- **Java Development Kit (JDK)**: Ordentlich installiert und konfiguriert (JDK 11+ empfohlen).  
+- **GroupDocs.Search for Java**: Version 25.4 oder später – unterstützt **50+ Eingabe‑ und Ausgabeformate**, darunter DOCX, PDF, TXT, HTML und viele Bildformate.  
+- **Java Development Kit (JDK)**: Richtig installiert und konfiguriert (JDK 11+ empfohlen).  
 
-### Anforderungen an die Umgebung
+### Anforderungen an die Umgebungseinrichtung
 Eine IDE wie IntelliJ IDEA, Eclipse oder NetBeans wird für das Ausführen der Code‑Beispiele empfohlen.
 
-### Vorkenntnisse
-Grundlegende Java‑Konzepte (Klassen, Methoden, Dateiverarbeitung) und Vertrautheit mit Maven helfen Ihnen, dem Tutorial reibungslos zu folgen.
+### Wissensvoraussetzungen
+Grundlegende Java‑Konzepte (Klassen, Methoden, Dateiverarbeitung) und Vertrautheit mit Maven helfen Ihnen, dem Tutorial problemlos zu folgen.
 
 ## Einrichtung von GroupDocs.Search für Java
 
 ### Maven‑Einrichtung
-Add the repository and dependency to your `pom.xml`:
+Fügen Sie das Repository und die Abhängigkeit zu Ihrer `pom.xml` hinzu:
 
 ```xml
 <repositories>
@@ -135,8 +135,11 @@ Sie können die Bibliothek auch von der offiziellen Release‑Seite beziehen: [G
 2. **Temporary license** – Erhalten Sie eine temporäre Lizenz für erweiterte Tests, indem Sie die [temporary license page](https://purchase.groupdocs.com/temporary-license/) besuchen.  
 3. **Purchase** – Für den Produktionseinsatz sollten Sie den Kauf einer Voll‑Lizenz über die [GroupDocs website](https://purchase.groupdocs.com/) in Betracht ziehen.  
 
+Für weitere Informationen siehe die [temporary license page](https://purchase.groupdocs.com/temporary-license/) und die [GroupDocs website](https://purchase.groupdocs.com/).
+
 ### Grundlegende Initialisierung und Einrichtung
-`Index` ist die Kernklasse in GroupDocs.Search, die einen durchsuchbaren Index auf der Festplatte repräsentiert. Erstellen Sie eine `Index`‑Instanz, die auf den Ordner zeigt, in dem die Indexdateien gespeichert werden:
+Die `Index`‑Klasse repräsentiert einen durchsuchbaren Index, der auf der Festplatte gespeichert wird.  
+`Index` ist die Kernklasse in GroupDocs.Search, die einen durchsuchbaren Index auf der Festplatte darstellt. Erstellen Sie eine `Index`‑Instanz, die auf den Ordner zeigt, in dem die Indexdateien gespeichert werden sollen:
 
 ```java
 import com.groupdocs.search.*;
@@ -153,8 +156,7 @@ public class InitializeSearch {
 ## Implementierungs‑Leitfaden
 
 ### Wie man einen Index in Java mit GroupDocs.Search erstellt
-
-Erstellen Sie den Index‑Ordner, konfigurieren Sie die Indexeinstellungen und instanziieren Sie das `Index`‑Objekt. **Laden Sie den Index, setzen Sie alle erforderlichen Optionen, und Sie sind bereit, Dokumente zu indizieren.** Diese direkte Antwort erklärt die wesentlichen Schritte in weniger als 70 Wörtern und gibt Ihnen ein klares Bild, bevor Sie in den Code eintauchen.
+Laden oder erstellen Sie den Index‑Ordner, konfigurieren Sie optionale Einstellungen und instanziieren Sie das `Index`‑Objekt. Diese direkte Antwort zeigt Ihnen, dass Sie lediglich den `Index`‑Konstruktor auf ein beschreibbares Verzeichnis zeigen, optional Sprach‑Analyser setzen und dann `index.create()` aufrufen müssen – alles in weniger als drei Code‑Zeilen.
 
 ```java
 import com.groupdocs.search.*;
@@ -171,8 +173,7 @@ public class CreateIndexFeature {
 **Erklärung:** Der `Index`‑Konstruktor erhält den Pfad, in dem alle Indexdaten gespeichert werden. Dieser Ordner wird zum Kern Ihrer **java document indexing**‑Lösung.
 
 ### Hinzufügen von Dokumenten zum Index
-
-`add` ist die Methode, die Dateien in den Index einliest. Sie akzeptiert einen Ordnerpfad und indiziert jede unterstützte Datei darin, wodurch **add documents to index** und **add files to index** Arbeitsabläufe ermöglicht werden. Sie können sie mehrmals für inkrementelle Updates aufrufen.
+Die `add`‑Methode verarbeitet Dateien in den Index. Sie akzeptiert einen Ordnerpfad und indiziert jede unterstützte Datei darin, wodurch **add documents to index**‑ und **add files to index**‑Workflows ermöglicht werden. Sie können sie mehrfach für inkrementelle Updates aufrufen.
 
 ```java
 import com.groupdocs.search.*;
@@ -196,8 +197,7 @@ public class AddDocumentsToIndexFeature {
 **Erklärung:** Die `add()`‑Methode akzeptiert einen Ordnerpfad und indiziert jede unterstützte Datei darin. Dies ist der Kern des **add files to index**‑Workflows und unterstützt inkrementelles Indexieren, wenn Sie sie wiederholt aufrufen.
 
 ### Abrufen und Anzeigen von Indexierungsberichten
-
-`IndexingReport` liefert detaillierte Statistiken über den Indexierungsvorgang, wie Dokumenten‑Anzahl, Begriff‑Anzahl und Dateigrößen‑Metriken. Diese Zahlen sind entscheidend für **optimize search performance**, da sie Ihnen ermöglichen, Engpässe frühzeitig zu erkennen.
+`IndexingReport` liefert detaillierte Statistiken zur Indexierungsoperation, wie Dokumenten‑Anzahl, Begriff‑Anzahl und Dateigrößen‑Metriken. Diese Zahlen sind entscheidend für **optimize search performance**, weil sie Engpässe frühzeitig sichtbar machen.
 
 ```java
 import com.groupdocs.search.*;
@@ -222,33 +222,32 @@ public class GetIndexingReportsFeature {
 }
 ```
 
-**Erklärung:** Dieses Snippet holt `IndexingReport`‑Objekte, die Zeitstempel, Dokumentenzahlen, Begriffszahlen und Größenmetriken enthalten – wesentliche Daten zur Überwachung und **optimize search performance**.
+**Erklärung:** Dieses Snippet holt `IndexingReport`‑Objekte, die Zeitstempel, Dokumentenzahlen, Begriffszahlen und Größenmetriken enthalten – essenzielle Daten für das Monitoring und **optimize search performance**.
 
 ## Warum das Erstellen eines Index wichtig ist
+Das Erstellen eines Index reduziert die Abfrage‑Latenz von Sekunden auf Millisekunden, senkt die Server‑CPU‑Auslastung um bis zu 70 % und skaliert linear mit dem Wachstum Ihrer Dokumentensammlung. Mit GroupDocs.Search erhalten Sie integrierte Unterstützung für Fuzzy‑Matching, facettierte Navigation und Echtzeit‑Vorschläge ohne zusätzliche Infrastruktur.
 
-Ein gut gestalteter Index reduziert die Abfrage‑Latenz, senkt die Serverlast und skaliert elegant, wenn Ihre Dokumentensammlung wächst. Durch das Beherrschen von **how to create index** legen Sie die Grundlage für leistungsstarke Suchfunktionen wie Fuzzy‑Matching, facettierte Navigation und Echtzeit‑Vorschläge. GroupDocs.Search kann **multi‑hundred‑page documents** verarbeiten, ohne die gesamte Datei in den Speicher zu laden, dank seiner Streaming‑Architektur.
-
-## Praktische Anwendungen
+## Praktische Anwendungsfälle
 GroupDocs.Search kann in vielen realen Systemen eingebettet werden:
 
 1. **Legal document management** – Schnell Fallakten oder Gesetze finden.  
-2. **Customer support portals** – Abrufen vergangener Tickets und Lösungen sofort.  
-3. **Enterprise content management (ECM)** – Indexieren und durchsuchen des gesamten Unternehmens‑Repositories.
+2. **Customer support portals** – Frühere Tickets und Lösungen sofort abrufen.  
+3. **Enterprise content management (ECM)** – Indexieren und durchsuchen des gesamten Unternehmensarchivs.
 
 ## Leistungsüberlegungen
 Um Ihr **java search example** schnell und reaktionsfähig zu halten:
 
 - **Incremental indexing java** – Neue Dateien regelmäßig hinzufügen, anstatt den gesamten Index neu zu erstellen.  
-- **Memory tuning** – Passen Sie die JVM‑Heap‑Größe (`-Xmx4g` für große Korpora) an und aktivieren Sie G1GC für große Datensätze.  
+- **Memory tuning** – Passen Sie die JVM‑Heap‑Größe an (`-Xmx4g` für große Korpora) und aktivieren Sie G1GC für große Datensätze.  
 - **Report monitoring** – Nutzen Sie die Indexierungsberichte, um Engpässe früh zu erkennen und die Batch‑Größen anzupassen.
 
 ## Häufige Probleme und Lösungen
 
 | Problem | Lösung |
-|-------|----------|
-| **OutOfMemoryError** bei der Indexierung großer Stapel | Erhöhen Sie den JVM `-Xmx`‑Wert und erwägen Sie die Indexierung in kleineren Stapeln. |
-| **Unsupported file format**‑Fehler | Stellen Sie sicher, dass der Dateityp zu den von GroupDocs.Search unterstützten Formaten gehört (DOCX, PDF, TXT usw.). |
-| **Index not updating** nach dem Hinzufügen von Dateien | Stellen Sie sicher, dass Sie `index.add()` auf derselben `Index`‑Instanz aufrufen oder den Index nach Änderungen erneut öffnen. |
+|---------|--------|
+| **OutOfMemoryError** during large batch indexing | Erhöhen Sie den JVM `-Xmx`‑Wert und erwägen Sie das Indexieren in kleineren Batches. |
+| **Unsupported file format** error | Stellen Sie sicher, dass der Dateityp zu den von GroupDocs.Search unterstützten Formaten gehört (DOCX, PDF, TXT usw.). |
+| **Index not updating** after adding files | Stellen Sie sicher, dass Sie `index.add()` auf derselben `Index`‑Instanz aufrufen oder den Index nach Änderungen erneut öffnen. |
 
 ## Häufig gestellte Fragen
 
@@ -259,30 +258,30 @@ A: Ja, es unterstützt DOCX, PDF, TXT, HTML und viele andere gängige Formate �
 A: Absolut – verwenden Sie die `add()`‑Methode in einem automatisierten Job (z. B. ein geplanter Task) für **incremental indexing java**.
 
 **Q: Wie verbessere ich die Suchgeschwindigkeit für sehr große Datensätze?**  
-A: Kombinieren Sie **incremental indexing java** mit richtigen JVM‑Speichereinstellungen und überprüfen Sie regelmäßig die Indexierungsberichte, um die Leistung fein abzustimmen.
+A: Kombinieren Sie **incremental indexing java** mit passenden JVM‑Speichereinstellungen und prüfen Sie regelmäßig die Indexierungsberichte, um die Leistung feinzujustieren.
 
-**Q: Kann GroupDocs.Search mehrsprachige Inhalte verarbeiten?**  
+**Q: Unterstützt GroupDocs.Search mehrsprachige Inhalte?**  
 A: Ja, es kann mehrere Sprachen indizieren; stellen Sie lediglich sicher, dass die entsprechenden Sprach‑Analyser aktiviert sind.
 
-**Q: Ist eine kostenlose Testversion für GroupDocs.Search Java verfügbar?**  
+**Q: Gibt es eine kostenlose Testversion für GroupDocs.Search Java?**  
 A: Ja, Sie können sich auf der GroupDocs‑Website für eine kostenlose Testversion anmelden, um alle Funktionen vor dem Kauf zu evaluieren.
 
 ## Fazit
-Durch das Befolgen der obigen Schritte wissen Sie jetzt, **how to create index** in Java zu erstellen, Dokumente hinzuzufügen und aufschlussreiche Berichte mit GroupDocs.Search zu erzeugen. Diese Grundlage ermöglicht es Ihnen, leistungsstarke Sucherlebnisse zu bauen, Ihren Index aktuell zu halten und hohe Leistung zu bewahren, während Ihre Dokumentensammlung wächst.
+Durch die Befolgung der obigen Schritte wissen Sie jetzt, **wie man einen Index in Java erstellt**, Dokumente hinzufügt und aussagekräftige Berichte mit GroupDocs.Search generiert. Dieses Fundament ermöglicht Ihnen, leistungsstarke Sucherlebnisse zu bauen, Ihren Index aktuell zu halten und hohe Performance zu gewährleisten, während Ihre Dokumentensammlung wächst.
 
 ### Nächste Schritte
 - Erkunden Sie erweiterte Abfragefunktionen wie Fuzzy‑Suche und Synonym‑Verarbeitung.  
 - Integrieren Sie den Index in einen Web‑Service oder eine REST‑API für Echtzeit‑Suche in Ihren Anwendungen.  
-- Experimentieren Sie mit Cloud‑Speicher (AWS S3, Azure Blob) als Dokumentenquelle für skalierbare Indexierung.
+- Experimentieren Sie mit Cloud‑Speicher (AWS S3, Azure Blob) als Quelle für Dokumente für skalierbare Indexierung.
 
 ---
 
-**Zuletzt aktualisiert:** 2026-10-07  
+**Letzte Aktualisierung:** 2026-12-28  
 **Getestet mit:** GroupDocs.Search 25.4 for Java  
 **Autor:** GroupDocs
 
 ## Verwandte Tutorials
 
-- [Dokumente zum Index hinzufügen – GroupDocs.Search Java Tutorials](/search/java/document-management/)
-- [Abfrageleistung mit GroupDocs.Search Java verbessern: Index & Suche optimieren](/search/java/performance-optimization/master-groupdocs-search-java-index-query-optimization/)
-- [Groupdocs Search Java Fortgeschrittenes Indexieren](/search/java/indexing/groupdocs-search-java-advanced-indexing/)
+- [Add Documents to Index – GroupDocs.Search Java Tutorials](/search/java/document-management/)
+- [Improve Query Performance with GroupDocs.Search Java: Optimize Index & Search](/search/java/performance-optimization/master-groupdocs-search-java-index-query-optimization/)
+- [Groupdocs Search Java Advanced Indexing](/search/java/indexing/groupdocs-search-java-advanced-indexing/)
